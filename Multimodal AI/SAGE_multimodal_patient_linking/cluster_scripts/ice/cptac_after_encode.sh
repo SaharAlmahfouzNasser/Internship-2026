@@ -1,0 +1,7 @@
+# when every slide has UNI + KEEP features and the omics download has finished: one aggregate pass, then replication + survival (CPU)
+until [ $(ls /path/to/ice_home/scratch/CPTAC-LUAD/features_none/features/keep 2>/dev/null | wc -l) -ge 229 ] && grep -q "^done;" /path/to/ice_home/scratch/CPTAC-LUAD/logs/cptac_omics_7166630.out 2>/dev/null; do sleep 60; done
+sleep 120
+export HF_HOME=/path/to/ice_home/scratch/stain_ice/hf_cache HF_HUB_OFFLINE=1
+J=$(squeue -u $USER -h -t R -o "%i %b" | grep gpu | head -1 | cut -d" " -f1)
+cd /path/to/ice_home/scratch/scripts && srun --jobid=$J --overlap /path/to/ice_home/scratch/conda_envs/stain_enc/bin/python encode_slides.py --slides-csv /path/to/ice_home/scratch/CPTAC-LUAD/slides_all.csv --coords-root /path/to/ice_home/scratch/CPTAC-LUAD/trident --out-dir /path/to/ice_home/scratch/CPTAC-LUAD/features_none --encoders uni,keep --stain none --max-tiles 20000 --batch-size 128 --num-workers 6
+sbatch -A cse -q coc-ice -p ice-cpu -N1 -c 8 --mem=48G -t 8:00:00 -J cptac_repl -o /path/to/ice_home/scratch/crosscohort/logs/%x_%j.out --wrap "export OMP_NUM_THREADS=8; cd /path/to/ice_home/scratch/sage_code; /path/to/ice_home/scratch/conda_envs/stain_enc/bin/python -u cptac_replication.py /path/to/ice_home/scratch/CPTAC-LUAD/raw /path/to/ice_home/scratch/CPTAC-LUAD/features_none /path/to/ice_home/scratch/CPTAC-LUAD/slide_map.csv /path/to/ice_home/scratch/crosscohort/cptac"

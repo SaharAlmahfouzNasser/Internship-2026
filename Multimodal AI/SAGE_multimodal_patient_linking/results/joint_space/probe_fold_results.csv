@@ -1,0 +1,1121 @@
+fold,label,rep,auc,n_train,n_test
+0,papillary subtype,single raw: gene,0.631578947368421,244,66
+0,papillary subtype,single raw: meth,0.574468085106383,244,66
+0,papillary subtype,single raw: mirna,0.5453527435610303,244,66
+0,papillary subtype,single raw: rppa,0.5151175811870101,244,66
+0,papillary subtype,single raw: slide,0.5912653975363941,244,66
+0,papillary subtype,single aligned: gene,0.604703247480403,244,66
+0,papillary subtype,single aligned: meth,0.553191489361702,244,66
+0,papillary subtype,single aligned: mirna,0.5363941769316909,244,66
+0,papillary subtype,single aligned: rppa,0.5375139977603582,244,66
+0,papillary subtype,single aligned: slide,0.5263157894736842,244,66
+0,papillary subtype,fused raw: all five concatenated,0.5128779395296753,244,66
+0,papillary subtype,fused aligned: all five concatenated,0.5431131019036954,244,66
+0,papillary subtype,fused aligned: one mean vector (all),0.606942889137738,244,66
+0,papillary subtype,fused aligned: one mean vector (omics),0.6103023516237402,244,66
+0,papillary subtype,clinical sentence (reference),1.0,244,66
+0,papillary subtype,ladder raw: gene,0.631578947368421,244,66
+0,papillary subtype,ladder aligned: gene,0.604703247480403,244,66
+0,papillary subtype,ladder raw: gene + meth,0.6047032474804032,244,66
+0,papillary subtype,ladder aligned: gene + meth,0.6035834266517358,244,66
+0,papillary subtype,ladder raw: gene + meth + mirna,0.5699888017917134,244,66
+0,papillary subtype,ladder aligned: gene + meth + mirna,0.5352743561030234,244,66
+0,papillary subtype,ladder raw: gene + meth + mirna + rppa,0.5240761478163494,244,66
+0,papillary subtype,ladder aligned: gene + meth + mirna + rppa,0.5912653975363942,244,66
+0,papillary subtype,ladder raw: gene + meth + mirna + rppa + slide,0.5128779395296753,244,66
+0,papillary subtype,ladder aligned: gene + meth + mirna + rppa + slide,0.5431131019036954,244,66
+0,papillary subtype,CONTROL shuffled labels: single raw: gene,0.36842105263157887,244,66
+0,papillary subtype,CONTROL shuffled labels: fused aligned: all five concatenated,0.3941769316909295,244,66
+0,papillary subtype,CONTROL shuffled labels: fused raw: all five concatenated,0.47032474804031354,244,66
+0,stage III-IV,single raw: gene,0.49239130434782613,246,66
+0,stage III-IV,single raw: meth,0.4489130434782609,246,66
+0,stage III-IV,single raw: mirna,0.4402173913043478,246,66
+0,stage III-IV,single raw: rppa,0.5206521739130434,246,66
+0,stage III-IV,single raw: slide,0.5641304347826087,246,66
+0,stage III-IV,single aligned: gene,0.3565217391304348,246,66
+0,stage III-IV,single aligned: meth,0.33043478260869563,246,66
+0,stage III-IV,single aligned: mirna,0.42608695652173917,246,66
+0,stage III-IV,single aligned: rppa,0.5326086956521741,246,66
+0,stage III-IV,single aligned: slide,0.5782608695652174,246,66
+0,stage III-IV,fused raw: all five concatenated,0.4108695652173913,246,66
+0,stage III-IV,fused aligned: all five concatenated,0.43369565217391304,246,66
+0,stage III-IV,fused aligned: one mean vector (all),0.48695652173913045,246,66
+0,stage III-IV,fused aligned: one mean vector (omics),0.3521739130434782,246,66
+0,stage III-IV,clinical sentence (reference),1.0,246,66
+0,stage III-IV,ladder raw: gene,0.49239130434782613,246,66
+0,stage III-IV,ladder aligned: gene,0.3565217391304348,246,66
+0,stage III-IV,ladder raw: gene + meth,0.4271739130434783,246,66
+0,stage III-IV,ladder aligned: gene + meth,0.3369565217391304,246,66
+0,stage III-IV,ladder raw: gene + meth + mirna,0.4043478260869565,246,66
+0,stage III-IV,ladder aligned: gene + meth + mirna,0.35543478260869565,246,66
+0,stage III-IV,ladder raw: gene + meth + mirna + rppa,0.3967391304347826,246,66
+0,stage III-IV,ladder aligned: gene + meth + mirna + rppa,0.3641304347826087,246,66
+0,stage III-IV,ladder raw: gene + meth + mirna + rppa + slide,0.4108695652173913,246,66
+0,stage III-IV,ladder aligned: gene + meth + mirna + rppa + slide,0.43369565217391304,246,66
+0,stage III-IV,CONTROL shuffled labels: single raw: gene,0.43043478260869567,246,66
+0,stage III-IV,CONTROL shuffled labels: fused aligned: all five concatenated,0.5065217391304347,246,66
+0,stage III-IV,CONTROL shuffled labels: fused raw: all five concatenated,0.4945652173913043,246,66
+0,TP53 mutation,single raw: gene,0.7768518518518518,248,66
+0,TP53 mutation,single raw: meth,0.762962962962963,248,66
+0,TP53 mutation,single raw: mirna,0.6240740740740741,248,66
+0,TP53 mutation,single raw: rppa,0.7046296296296296,248,66
+0,TP53 mutation,single raw: slide,0.5592592592592592,248,66
+0,TP53 mutation,single aligned: gene,0.7453703703703703,248,66
+0,TP53 mutation,single aligned: meth,0.7888888888888889,248,66
+0,TP53 mutation,single aligned: mirna,0.586111111111111,248,66
+0,TP53 mutation,single aligned: rppa,0.6370370370370371,248,66
+0,TP53 mutation,single aligned: slide,0.5370370370370371,248,66
+0,TP53 mutation,fused raw: all five concatenated,0.7064814814814815,248,66
+0,TP53 mutation,fused aligned: all five concatenated,0.7212962962962963,248,66
+0,TP53 mutation,fused aligned: one mean vector (all),0.7296296296296297,248,66
+0,TP53 mutation,fused aligned: one mean vector (omics),0.7564814814814814,248,66
+0,TP53 mutation,clinical sentence (reference),0.6055555555555556,248,66
+0,TP53 mutation,ladder raw: gene,0.7768518518518518,248,66
+0,TP53 mutation,ladder aligned: gene,0.7453703703703703,248,66
+0,TP53 mutation,ladder raw: gene + meth,0.7583333333333333,248,66
+0,TP53 mutation,ladder aligned: gene + meth,0.7851851851851852,248,66
+0,TP53 mutation,ladder raw: gene + meth + mirna,0.7509259259259259,248,66
+0,TP53 mutation,ladder aligned: gene + meth + mirna,0.7518518518518519,248,66
+0,TP53 mutation,ladder raw: gene + meth + mirna + rppa,0.762962962962963,248,66
+0,TP53 mutation,ladder aligned: gene + meth + mirna + rppa,0.7388888888888889,248,66
+0,TP53 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7064814814814815,248,66
+0,TP53 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7212962962962963,248,66
+0,TP53 mutation,CONTROL shuffled labels: single raw: gene,0.6314814814814814,248,66
+0,TP53 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.4472222222222222,248,66
+0,TP53 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.37037037037037035,248,66
+0,FGFR3 mutation,single raw: gene,0.6524590163934426,248,66
+0,FGFR3 mutation,single raw: meth,0.6491803278688524,248,66
+0,FGFR3 mutation,single raw: mirna,0.4950819672131148,248,66
+0,FGFR3 mutation,single raw: rppa,0.6393442622950819,248,66
+0,FGFR3 mutation,single raw: slide,0.540983606557377,248,66
+0,FGFR3 mutation,single aligned: gene,0.5836065573770493,248,66
+0,FGFR3 mutation,single aligned: meth,0.5967213114754099,248,66
+0,FGFR3 mutation,single aligned: mirna,0.580327868852459,248,66
+0,FGFR3 mutation,single aligned: rppa,0.5672131147540984,248,66
+0,FGFR3 mutation,single aligned: slide,0.5836065573770493,248,66
+0,FGFR3 mutation,fused raw: all five concatenated,0.6426229508196721,248,66
+0,FGFR3 mutation,fused aligned: all five concatenated,0.580327868852459,248,66
+0,FGFR3 mutation,fused aligned: one mean vector (all),0.5475409836065573,248,66
+0,FGFR3 mutation,fused aligned: one mean vector (omics),0.5934426229508197,248,66
+0,FGFR3 mutation,clinical sentence (reference),0.5245901639344263,248,66
+0,FGFR3 mutation,ladder raw: gene,0.6524590163934426,248,66
+0,FGFR3 mutation,ladder aligned: gene,0.5836065573770493,248,66
+0,FGFR3 mutation,ladder raw: gene + meth,0.6426229508196721,248,66
+0,FGFR3 mutation,ladder aligned: gene + meth,0.6262295081967213,248,66
+0,FGFR3 mutation,ladder raw: gene + meth + mirna,0.5934426229508196,248,66
+0,FGFR3 mutation,ladder aligned: gene + meth + mirna,0.6229508196721312,248,66
+0,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa,0.6229508196721311,248,66
+0,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa,0.5573770491803278,248,66
+0,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.6426229508196721,248,66
+0,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.580327868852459,248,66
+0,FGFR3 mutation,CONTROL shuffled labels: single raw: gene,0.639344262295082,248,66
+0,FGFR3 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.46229508196721314,248,66
+0,FGFR3 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.639344262295082,248,66
+0,RB1 mutation,single raw: gene,0.8896952104499274,248,66
+0,RB1 mutation,single raw: meth,0.8098693759071118,248,66
+0,RB1 mutation,single raw: mirna,0.7460087082728593,248,66
+0,RB1 mutation,single raw: rppa,0.8345428156748912,248,66
+0,RB1 mutation,single raw: slide,0.602322206095791,248,66
+0,RB1 mutation,single aligned: gene,0.853410740203193,248,66
+0,RB1 mutation,single aligned: meth,0.7518142235123367,248,66
+0,RB1 mutation,single aligned: mirna,0.7445573294629899,248,66
+0,RB1 mutation,single aligned: rppa,0.7518142235123366,248,66
+0,RB1 mutation,single aligned: slide,0.5181422351233672,248,66
+0,RB1 mutation,fused raw: all five concatenated,0.8766328011611031,248,66
+0,RB1 mutation,fused aligned: all five concatenated,0.8359941944847605,248,66
+0,RB1 mutation,fused aligned: one mean vector (all),0.8316400580551524,248,66
+0,RB1 mutation,fused aligned: one mean vector (omics),0.8548621190130624,248,66
+0,RB1 mutation,clinical sentence (reference),0.5137880986937591,248,66
+0,RB1 mutation,ladder raw: gene,0.8896952104499274,248,66
+0,RB1 mutation,ladder aligned: gene,0.853410740203193,248,66
+0,RB1 mutation,ladder raw: gene + meth,0.8751814223512336,248,66
+0,RB1 mutation,ladder aligned: gene + meth,0.8214804063860668,248,66
+0,RB1 mutation,ladder raw: gene + meth + mirna,0.8635703918722787,248,66
+0,RB1 mutation,ladder aligned: gene + meth + mirna,0.8243831640058056,248,66
+0,RB1 mutation,ladder raw: gene + meth + mirna + rppa,0.8795355587808418,248,66
+0,RB1 mutation,ladder aligned: gene + meth + mirna + rppa,0.8330914368650217,248,66
+0,RB1 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8766328011611031,248,66
+0,RB1 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8359941944847605,248,66
+0,RB1 mutation,CONTROL shuffled labels: single raw: gene,0.6240928882438316,248,66
+0,RB1 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.40493468795355586,248,66
+0,RB1 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.4368650217706822,248,66
+0,PIK3CA mutation,single raw: gene,0.6483516483516483,248,66
+0,PIK3CA mutation,single raw: meth,0.510989010989011,248,66
+0,PIK3CA mutation,single raw: mirna,0.4945054945054945,248,66
+0,PIK3CA mutation,single raw: rppa,0.5618131868131869,248,66
+0,PIK3CA mutation,single raw: slide,0.635989010989011,248,66
+0,PIK3CA mutation,single aligned: gene,0.6291208791208792,248,66
+0,PIK3CA mutation,single aligned: meth,0.4835164835164836,248,66
+0,PIK3CA mutation,single aligned: mirna,0.5467032967032966,248,66
+0,PIK3CA mutation,single aligned: rppa,0.5604395604395604,248,66
+0,PIK3CA mutation,single aligned: slide,0.5906593406593407,248,66
+0,PIK3CA mutation,fused raw: all five concatenated,0.6222527472527473,248,66
+0,PIK3CA mutation,fused aligned: all five concatenated,0.5645604395604396,248,66
+0,PIK3CA mutation,fused aligned: one mean vector (all),0.6304945054945055,248,66
+0,PIK3CA mutation,fused aligned: one mean vector (omics),0.6346153846153846,248,66
+0,PIK3CA mutation,clinical sentence (reference),0.6085164835164835,248,66
+0,PIK3CA mutation,ladder raw: gene,0.6483516483516483,248,66
+0,PIK3CA mutation,ladder aligned: gene,0.6291208791208792,248,66
+0,PIK3CA mutation,ladder raw: gene + meth,0.5631868131868132,248,66
+0,PIK3CA mutation,ladder aligned: gene + meth,0.5288461538461539,248,66
+0,PIK3CA mutation,ladder raw: gene + meth + mirna,0.5590659340659341,248,66
+0,PIK3CA mutation,ladder aligned: gene + meth + mirna,0.5508241758241759,248,66
+0,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa,0.581043956043956,248,66
+0,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa,0.5686813186813188,248,66
+0,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa + slide,0.6222527472527473,248,66
+0,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.5645604395604396,248,66
+0,PIK3CA mutation,CONTROL shuffled labels: single raw: gene,0.5041208791208791,248,66
+0,PIK3CA mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.5288461538461539,248,66
+0,PIK3CA mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5934065934065934,248,66
+0,CDKN2A deletion,single raw: gene,0.9099378881987578,245,65
+0,CDKN2A deletion,single raw: meth,0.8747412008281574,245,65
+0,CDKN2A deletion,single raw: mirna,0.5372670807453417,245,65
+0,CDKN2A deletion,single raw: rppa,0.8240165631469979,245,65
+0,CDKN2A deletion,single raw: slide,0.48550724637681164,245,65
+0,CDKN2A deletion,single aligned: gene,0.8219461697722568,245,65
+0,CDKN2A deletion,single aligned: meth,0.7028985507246377,245,65
+0,CDKN2A deletion,single aligned: mirna,0.634575569358178,245,65
+0,CDKN2A deletion,single aligned: rppa,0.7795031055900621,245,65
+0,CDKN2A deletion,single aligned: slide,0.4182194616977225,245,65
+0,CDKN2A deletion,fused raw: all five concatenated,0.8768115942028986,245,65
+0,CDKN2A deletion,fused aligned: all five concatenated,0.81055900621118,245,65
+0,CDKN2A deletion,fused aligned: one mean vector (all),0.7960662525879918,245,65
+0,CDKN2A deletion,fused aligned: one mean vector (omics),0.8229813664596274,245,65
+0,CDKN2A deletion,clinical sentence (reference),0.629399585921325,245,65
+0,CDKN2A deletion,ladder raw: gene,0.9099378881987578,245,65
+0,CDKN2A deletion,ladder aligned: gene,0.8219461697722568,245,65
+0,CDKN2A deletion,ladder raw: gene + meth,0.9285714285714286,245,65
+0,CDKN2A deletion,ladder aligned: gene + meth,0.7908902691511387,245,65
+0,CDKN2A deletion,ladder raw: gene + meth + mirna,0.9037267080745341,245,65
+0,CDKN2A deletion,ladder aligned: gene + meth + mirna,0.7971014492753623,245,65
+0,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa,0.8861283643892339,245,65
+0,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa,0.8043478260869565,245,65
+0,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa + slide,0.8768115942028986,245,65
+0,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa + slide,0.81055900621118,245,65
+0,CDKN2A deletion,CONTROL shuffled labels: single raw: gene,0.536231884057971,245,65
+0,CDKN2A deletion,CONTROL shuffled labels: fused aligned: all five concatenated,0.5424430641821947,245,65
+0,CDKN2A deletion,CONTROL shuffled labels: fused raw: all five concatenated,0.7028985507246377,245,65
+0,E2F3 amplification,single raw: gene,0.896358543417367,245,65
+0,E2F3 amplification,single raw: meth,0.9019607843137255,245,65
+0,E2F3 amplification,single raw: mirna,0.6442577030812324,245,65
+0,E2F3 amplification,single raw: rppa,0.7254901960784315,245,65
+0,E2F3 amplification,single raw: slide,0.6876750700280113,245,65
+0,E2F3 amplification,single aligned: gene,0.8585434173669468,245,65
+0,E2F3 amplification,single aligned: meth,0.876750700280112,245,65
+0,E2F3 amplification,single aligned: mirna,0.6120448179271709,245,65
+0,E2F3 amplification,single aligned: rppa,0.7759103641456583,245,65
+0,E2F3 amplification,single aligned: slide,0.6666666666666666,245,65
+0,E2F3 amplification,fused raw: all five concatenated,0.880952380952381,245,65
+0,E2F3 amplification,fused aligned: all five concatenated,0.8487394957983193,245,65
+0,E2F3 amplification,fused aligned: one mean vector (all),0.8459383753501402,245,65
+0,E2F3 amplification,fused aligned: one mean vector (omics),0.8375350140056023,245,65
+0,E2F3 amplification,clinical sentence (reference),0.4677871148459384,245,65
+0,E2F3 amplification,ladder raw: gene,0.896358543417367,245,65
+0,E2F3 amplification,ladder aligned: gene,0.8585434173669468,245,65
+0,E2F3 amplification,ladder raw: gene + meth,0.9243697478991596,245,65
+0,E2F3 amplification,ladder aligned: gene + meth,0.8991596638655462,245,65
+0,E2F3 amplification,ladder raw: gene + meth + mirna,0.8977591036414566,245,65
+0,E2F3 amplification,ladder aligned: gene + meth + mirna,0.84593837535014,245,65
+0,E2F3 amplification,ladder raw: gene + meth + mirna + rppa,0.8949579831932774,245,65
+0,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa,0.8389355742296919,245,65
+0,E2F3 amplification,ladder raw: gene + meth + mirna + rppa + slide,0.880952380952381,245,65
+0,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa + slide,0.8487394957983193,245,65
+0,E2F3 amplification,CONTROL shuffled labels: single raw: gene,0.45098039215686275,245,65
+0,E2F3 amplification,CONTROL shuffled labels: fused aligned: all five concatenated,0.6638655462184875,245,65
+0,E2F3 amplification,CONTROL shuffled labels: fused raw: all five concatenated,0.47058823529411764,245,65
+1,papillary subtype,single raw: gene,0.65,248,62
+1,papillary subtype,single raw: meth,0.7022727272727274,248,62
+1,papillary subtype,single raw: mirna,0.6977272727272728,248,62
+1,papillary subtype,single raw: rppa,0.6352272727272726,248,62
+1,papillary subtype,single raw: slide,0.6022727272727272,248,62
+1,papillary subtype,single aligned: gene,0.571590909090909,248,62
+1,papillary subtype,single aligned: meth,0.7125,248,62
+1,papillary subtype,single aligned: mirna,0.7693181818181818,248,62
+1,papillary subtype,single aligned: rppa,0.55,248,62
+1,papillary subtype,single aligned: slide,0.5761363636363637,248,62
+1,papillary subtype,fused raw: all five concatenated,0.5931818181818183,248,62
+1,papillary subtype,fused aligned: all five concatenated,0.6931818181818182,248,62
+1,papillary subtype,fused aligned: one mean vector (all),0.7340909090909091,248,62
+1,papillary subtype,fused aligned: one mean vector (omics),0.6886363636363637,248,62
+1,papillary subtype,clinical sentence (reference),1.0,248,62
+1,papillary subtype,ladder raw: gene,0.65,248,62
+1,papillary subtype,ladder aligned: gene,0.571590909090909,248,62
+1,papillary subtype,ladder raw: gene + meth,0.6397727272727273,248,62
+1,papillary subtype,ladder aligned: gene + meth,0.6670454545454545,248,62
+1,papillary subtype,ladder raw: gene + meth + mirna,0.6340909090909091,248,62
+1,papillary subtype,ladder aligned: gene + meth + mirna,0.7215909090909091,248,62
+1,papillary subtype,ladder raw: gene + meth + mirna + rppa,0.6238636363636364,248,62
+1,papillary subtype,ladder aligned: gene + meth + mirna + rppa,0.6715909090909091,248,62
+1,papillary subtype,ladder raw: gene + meth + mirna + rppa + slide,0.5931818181818183,248,62
+1,papillary subtype,ladder aligned: gene + meth + mirna + rppa + slide,0.6931818181818182,248,62
+1,papillary subtype,CONTROL shuffled labels: single raw: gene,0.5704545454545454,248,62
+1,papillary subtype,CONTROL shuffled labels: fused aligned: all five concatenated,0.6431818181818182,248,62
+1,papillary subtype,CONTROL shuffled labels: fused raw: all five concatenated,0.5636363636363636,248,62
+1,stage III-IV,single raw: gene,0.6478260869565217,249,63
+1,stage III-IV,single raw: meth,0.5804347826086956,249,63
+1,stage III-IV,single raw: mirna,0.6945652173913044,249,63
+1,stage III-IV,single raw: rppa,0.75,249,63
+1,stage III-IV,single raw: slide,0.648913043478261,249,63
+1,stage III-IV,single aligned: gene,0.5836956521739131,249,63
+1,stage III-IV,single aligned: meth,0.4913043478260869,249,63
+1,stage III-IV,single aligned: mirna,0.6,249,63
+1,stage III-IV,single aligned: rppa,0.6695652173913044,249,63
+1,stage III-IV,single aligned: slide,0.5619565217391305,249,63
+1,stage III-IV,fused raw: all five concatenated,0.6478260869565218,249,63
+1,stage III-IV,fused aligned: all five concatenated,0.5989130434782609,249,63
+1,stage III-IV,fused aligned: one mean vector (all),0.6260869565217391,249,63
+1,stage III-IV,fused aligned: one mean vector (omics),0.5989130434782608,249,63
+1,stage III-IV,clinical sentence (reference),1.0,249,63
+1,stage III-IV,ladder raw: gene,0.6478260869565217,249,63
+1,stage III-IV,ladder aligned: gene,0.5836956521739131,249,63
+1,stage III-IV,ladder raw: gene + meth,0.6282608695652174,249,63
+1,stage III-IV,ladder aligned: gene + meth,0.5402173913043478,249,63
+1,stage III-IV,ladder raw: gene + meth + mirna,0.6967391304347825,249,63
+1,stage III-IV,ladder aligned: gene + meth + mirna,0.5369565217391303,249,63
+1,stage III-IV,ladder raw: gene + meth + mirna + rppa,0.6782608695652175,249,63
+1,stage III-IV,ladder aligned: gene + meth + mirna + rppa,0.6021739130434782,249,63
+1,stage III-IV,ladder raw: gene + meth + mirna + rppa + slide,0.6478260869565218,249,63
+1,stage III-IV,ladder aligned: gene + meth + mirna + rppa + slide,0.5989130434782609,249,63
+1,stage III-IV,CONTROL shuffled labels: single raw: gene,0.575,249,63
+1,stage III-IV,CONTROL shuffled labels: fused aligned: all five concatenated,0.5597826086956521,249,63
+1,stage III-IV,CONTROL shuffled labels: fused raw: all five concatenated,0.34673913043478266,249,63
+1,TP53 mutation,single raw: gene,0.8448979591836735,251,63
+1,TP53 mutation,single raw: meth,0.7602040816326531,251,63
+1,TP53 mutation,single raw: mirna,0.8091836734693878,251,63
+1,TP53 mutation,single raw: rppa,0.8418367346938775,251,63
+1,TP53 mutation,single raw: slide,0.6081632653061224,251,63
+1,TP53 mutation,single aligned: gene,0.8102040816326531,251,63
+1,TP53 mutation,single aligned: meth,0.7653061224489797,251,63
+1,TP53 mutation,single aligned: mirna,0.7744897959183673,251,63
+1,TP53 mutation,single aligned: rppa,0.7428571428571429,251,63
+1,TP53 mutation,single aligned: slide,0.6989795918367347,251,63
+1,TP53 mutation,fused raw: all five concatenated,0.8418367346938775,251,63
+1,TP53 mutation,fused aligned: all five concatenated,0.8183673469387756,251,63
+1,TP53 mutation,fused aligned: one mean vector (all),0.7806122448979592,251,63
+1,TP53 mutation,fused aligned: one mean vector (omics),0.7704081632653061,251,63
+1,TP53 mutation,clinical sentence (reference),0.7806122448979591,251,63
+1,TP53 mutation,ladder raw: gene,0.8448979591836735,251,63
+1,TP53 mutation,ladder aligned: gene,0.8102040816326531,251,63
+1,TP53 mutation,ladder raw: gene + meth,0.8214285714285715,251,63
+1,TP53 mutation,ladder aligned: gene + meth,0.7755102040816326,251,63
+1,TP53 mutation,ladder raw: gene + meth + mirna,0.8663265306122448,251,63
+1,TP53 mutation,ladder aligned: gene + meth + mirna,0.8193877551020409,251,63
+1,TP53 mutation,ladder raw: gene + meth + mirna + rppa,0.8479591836734693,251,63
+1,TP53 mutation,ladder aligned: gene + meth + mirna + rppa,0.8153061224489796,251,63
+1,TP53 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8418367346938775,251,63
+1,TP53 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8183673469387756,251,63
+1,TP53 mutation,CONTROL shuffled labels: single raw: gene,0.4581632653061225,251,63
+1,TP53 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.6112244897959185,251,63
+1,TP53 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5724489795918367,251,63
+1,FGFR3 mutation,single raw: gene,0.8986928104575163,251,63
+1,FGFR3 mutation,single raw: meth,0.9199346405228758,251,63
+1,FGFR3 mutation,single raw: mirna,0.7810457516339868,251,63
+1,FGFR3 mutation,single raw: rppa,0.8643790849673203,251,63
+1,FGFR3 mutation,single raw: slide,0.6241830065359477,251,63
+1,FGFR3 mutation,single aligned: gene,0.8839869281045751,251,63
+1,FGFR3 mutation,single aligned: meth,0.9281045751633986,251,63
+1,FGFR3 mutation,single aligned: mirna,0.838235294117647,251,63
+1,FGFR3 mutation,single aligned: rppa,0.8676470588235294,251,63
+1,FGFR3 mutation,single aligned: slide,0.7794117647058822,251,63
+1,FGFR3 mutation,fused raw: all five concatenated,0.7516339869281046,251,63
+1,FGFR3 mutation,fused aligned: all five concatenated,0.9281045751633987,251,63
+1,FGFR3 mutation,fused aligned: one mean vector (all),0.9101307189542484,251,63
+1,FGFR3 mutation,fused aligned: one mean vector (omics),0.9133986928104576,251,63
+1,FGFR3 mutation,clinical sentence (reference),0.7124183006535948,251,63
+1,FGFR3 mutation,ladder raw: gene,0.8986928104575163,251,63
+1,FGFR3 mutation,ladder aligned: gene,0.8839869281045751,251,63
+1,FGFR3 mutation,ladder raw: gene + meth,0.9084967320261438,251,63
+1,FGFR3 mutation,ladder aligned: gene + meth,0.946078431372549,251,63
+1,FGFR3 mutation,ladder raw: gene + meth + mirna,0.8790849673202614,251,63
+1,FGFR3 mutation,ladder aligned: gene + meth + mirna,0.8986928104575164,251,63
+1,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa,0.8905228758169934,251,63
+1,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa,0.9117647058823529,251,63
+1,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7516339869281046,251,63
+1,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.9281045751633987,251,63
+1,FGFR3 mutation,CONTROL shuffled labels: single raw: gene,0.5343137254901961,251,63
+1,FGFR3 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.434640522875817,251,63
+1,FGFR3 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.7058823529411765,251,63
+1,RB1 mutation,single raw: gene,0.7638483965014576,251,63
+1,RB1 mutation,single raw: meth,0.7274052478134111,251,63
+1,RB1 mutation,single raw: mirna,0.7711370262390671,251,63
+1,RB1 mutation,single raw: rppa,0.7128279883381924,251,63
+1,RB1 mutation,single raw: slide,0.6588921282798834,251,63
+1,RB1 mutation,single aligned: gene,0.6486880466472303,251,63
+1,RB1 mutation,single aligned: meth,0.7434402332361516,251,63
+1,RB1 mutation,single aligned: mirna,0.7725947521865889,251,63
+1,RB1 mutation,single aligned: rppa,0.803206997084548,251,63
+1,RB1 mutation,single aligned: slide,0.5262390670553936,251,63
+1,RB1 mutation,fused raw: all five concatenated,0.749271137026239,251,63
+1,RB1 mutation,fused aligned: all five concatenated,0.7740524781341108,251,63
+1,RB1 mutation,fused aligned: one mean vector (all),0.6895043731778425,251,63
+1,RB1 mutation,fused aligned: one mean vector (omics),0.7040816326530612,251,63
+1,RB1 mutation,clinical sentence (reference),0.5495626822157434,251,63
+1,RB1 mutation,ladder raw: gene,0.7638483965014576,251,63
+1,RB1 mutation,ladder aligned: gene,0.6486880466472303,251,63
+1,RB1 mutation,ladder raw: gene + meth,0.7521865889212829,251,63
+1,RB1 mutation,ladder aligned: gene + meth,0.6982507288629738,251,63
+1,RB1 mutation,ladder raw: gene + meth + mirna,0.7667638483965015,251,63
+1,RB1 mutation,ladder aligned: gene + meth + mirna,0.7332361516034985,251,63
+1,RB1 mutation,ladder raw: gene + meth + mirna + rppa,0.7565597667638484,251,63
+1,RB1 mutation,ladder aligned: gene + meth + mirna + rppa,0.80466472303207,251,63
+1,RB1 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.749271137026239,251,63
+1,RB1 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7740524781341108,251,63
+1,RB1 mutation,CONTROL shuffled labels: single raw: gene,0.4970845481049563,251,63
+1,RB1 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.6559766763848396,251,63
+1,RB1 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5160349854227406,251,63
+1,PIK3CA mutation,single raw: gene,0.7018867924528303,251,63
+1,PIK3CA mutation,single raw: meth,0.6660377358490566,251,63
+1,PIK3CA mutation,single raw: mirna,0.4981132075471698,251,63
+1,PIK3CA mutation,single raw: rppa,0.560377358490566,251,63
+1,PIK3CA mutation,single raw: slide,0.42641509433962266,251,63
+1,PIK3CA mutation,single aligned: gene,0.730188679245283,251,63
+1,PIK3CA mutation,single aligned: meth,0.6150943396226416,251,63
+1,PIK3CA mutation,single aligned: mirna,0.6716981132075472,251,63
+1,PIK3CA mutation,single aligned: rppa,0.3886792452830189,251,63
+1,PIK3CA mutation,single aligned: slide,0.4962264150943396,251,63
+1,PIK3CA mutation,fused raw: all five concatenated,0.5264150943396226,251,63
+1,PIK3CA mutation,fused aligned: all five concatenated,0.7018867924528301,251,63
+1,PIK3CA mutation,fused aligned: one mean vector (all),0.7075471698113207,251,63
+1,PIK3CA mutation,fused aligned: one mean vector (omics),0.7490566037735849,251,63
+1,PIK3CA mutation,clinical sentence (reference),0.6471698113207547,251,63
+1,PIK3CA mutation,ladder raw: gene,0.7018867924528303,251,63
+1,PIK3CA mutation,ladder aligned: gene,0.730188679245283,251,63
+1,PIK3CA mutation,ladder raw: gene + meth,0.6792452830188679,251,63
+1,PIK3CA mutation,ladder aligned: gene + meth,0.6849056603773584,251,63
+1,PIK3CA mutation,ladder raw: gene + meth + mirna,0.6283018867924528,251,63
+1,PIK3CA mutation,ladder aligned: gene + meth + mirna,0.7811320754716982,251,63
+1,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa,0.6094339622641509,251,63
+1,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa,0.7490566037735849,251,63
+1,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa + slide,0.5264150943396226,251,63
+1,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7018867924528301,251,63
+1,PIK3CA mutation,CONTROL shuffled labels: single raw: gene,0.5528301886792453,251,63
+1,PIK3CA mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.3415094339622642,251,63
+1,PIK3CA mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5,251,63
+1,CDKN2A deletion,single raw: gene,0.9125,247,63
+1,CDKN2A deletion,single raw: meth,0.8236111111111111,247,63
+1,CDKN2A deletion,single raw: mirna,0.6291666666666667,247,63
+1,CDKN2A deletion,single raw: rppa,0.8083333333333333,247,63
+1,CDKN2A deletion,single raw: slide,0.5430555555555555,247,63
+1,CDKN2A deletion,single aligned: gene,0.7819444444444446,247,63
+1,CDKN2A deletion,single aligned: meth,0.8319444444444444,247,63
+1,CDKN2A deletion,single aligned: mirna,0.5611111111111111,247,63
+1,CDKN2A deletion,single aligned: rppa,0.7625,247,63
+1,CDKN2A deletion,single aligned: slide,0.5708333333333334,247,63
+1,CDKN2A deletion,fused raw: all five concatenated,0.8736111111111111,247,63
+1,CDKN2A deletion,fused aligned: all five concatenated,0.8250000000000001,247,63
+1,CDKN2A deletion,fused aligned: one mean vector (all),0.6944444444444444,247,63
+1,CDKN2A deletion,fused aligned: one mean vector (omics),0.725,247,63
+1,CDKN2A deletion,clinical sentence (reference),0.5333333333333333,247,63
+1,CDKN2A deletion,ladder raw: gene,0.9125,247,63
+1,CDKN2A deletion,ladder aligned: gene,0.7819444444444446,247,63
+1,CDKN2A deletion,ladder raw: gene + meth,0.9041666666666667,247,63
+1,CDKN2A deletion,ladder aligned: gene + meth,0.8180555555555556,247,63
+1,CDKN2A deletion,ladder raw: gene + meth + mirna,0.8930555555555556,247,63
+1,CDKN2A deletion,ladder aligned: gene + meth + mirna,0.7513888888888889,247,63
+1,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa,0.8861111111111111,247,63
+1,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa,0.8166666666666668,247,63
+1,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa + slide,0.8736111111111111,247,63
+1,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa + slide,0.8250000000000001,247,63
+1,CDKN2A deletion,CONTROL shuffled labels: single raw: gene,0.6666666666666667,247,63
+1,CDKN2A deletion,CONTROL shuffled labels: fused aligned: all five concatenated,0.4222222222222222,247,63
+1,CDKN2A deletion,CONTROL shuffled labels: fused raw: all five concatenated,0.5416666666666666,247,63
+1,E2F3 amplification,single raw: gene,0.8986013986013985,247,63
+1,E2F3 amplification,single raw: meth,0.8776223776223776,247,63
+1,E2F3 amplification,single raw: mirna,0.6433566433566433,247,63
+1,E2F3 amplification,single raw: rppa,0.7255244755244755,247,63
+1,E2F3 amplification,single raw: slide,0.6223776223776223,247,63
+1,E2F3 amplification,single aligned: gene,0.8618881118881119,247,63
+1,E2F3 amplification,single aligned: meth,0.8426573426573427,247,63
+1,E2F3 amplification,single aligned: mirna,0.7062937062937064,247,63
+1,E2F3 amplification,single aligned: rppa,0.6625874125874126,247,63
+1,E2F3 amplification,single aligned: slide,0.6136363636363636,247,63
+1,E2F3 amplification,fused raw: all five concatenated,0.8391608391608392,247,63
+1,E2F3 amplification,fused aligned: all five concatenated,0.8496503496503497,247,63
+1,E2F3 amplification,fused aligned: one mean vector (all),0.8041958041958042,247,63
+1,E2F3 amplification,fused aligned: one mean vector (omics),0.8618881118881119,247,63
+1,E2F3 amplification,clinical sentence (reference),0.6083916083916083,247,63
+1,E2F3 amplification,ladder raw: gene,0.8986013986013985,247,63
+1,E2F3 amplification,ladder aligned: gene,0.8618881118881119,247,63
+1,E2F3 amplification,ladder raw: gene + meth,0.9283216783216783,247,63
+1,E2F3 amplification,ladder aligned: gene + meth,0.8933566433566433,247,63
+1,E2F3 amplification,ladder raw: gene + meth + mirna,0.9020979020979021,247,63
+1,E2F3 amplification,ladder aligned: gene + meth + mirna,0.8863636363636362,247,63
+1,E2F3 amplification,ladder raw: gene + meth + mirna + rppa,0.8741258741258742,247,63
+1,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa,0.8863636363636364,247,63
+1,E2F3 amplification,ladder raw: gene + meth + mirna + rppa + slide,0.8391608391608392,247,63
+1,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa + slide,0.8496503496503497,247,63
+1,E2F3 amplification,CONTROL shuffled labels: single raw: gene,0.5454545454545454,247,63
+1,E2F3 amplification,CONTROL shuffled labels: fused aligned: all five concatenated,0.3881118881118881,247,63
+1,E2F3 amplification,CONTROL shuffled labels: fused raw: all five concatenated,0.5087412587412588,247,63
+2,papillary subtype,single raw: gene,0.6305555555555555,249,61
+2,papillary subtype,single raw: meth,0.6708333333333334,249,61
+2,papillary subtype,single raw: mirna,0.5625,249,61
+2,papillary subtype,single raw: rppa,0.47777777777777775,249,61
+2,papillary subtype,single raw: slide,0.6138888888888889,249,61
+2,papillary subtype,single aligned: gene,0.6069444444444444,249,61
+2,papillary subtype,single aligned: meth,0.6749999999999999,249,61
+2,papillary subtype,single aligned: mirna,0.6722222222222223,249,61
+2,papillary subtype,single aligned: rppa,0.6222222222222222,249,61
+2,papillary subtype,single aligned: slide,0.6847222222222222,249,61
+2,papillary subtype,fused raw: all five concatenated,0.525,249,61
+2,papillary subtype,fused aligned: all five concatenated,0.75,249,61
+2,papillary subtype,fused aligned: one mean vector (all),0.7138888888888889,249,61
+2,papillary subtype,fused aligned: one mean vector (omics),0.6888888888888889,249,61
+2,papillary subtype,clinical sentence (reference),1.0,249,61
+2,papillary subtype,ladder raw: gene,0.6305555555555555,249,61
+2,papillary subtype,ladder aligned: gene,0.6069444444444444,249,61
+2,papillary subtype,ladder raw: gene + meth,0.6402777777777778,249,61
+2,papillary subtype,ladder aligned: gene + meth,0.6388888888888888,249,61
+2,papillary subtype,ladder raw: gene + meth + mirna,0.5833333333333334,249,61
+2,papillary subtype,ladder aligned: gene + meth + mirna,0.6472222222222221,249,61
+2,papillary subtype,ladder raw: gene + meth + mirna + rppa,0.5541666666666667,249,61
+2,papillary subtype,ladder aligned: gene + meth + mirna + rppa,0.7027777777777777,249,61
+2,papillary subtype,ladder raw: gene + meth + mirna + rppa + slide,0.525,249,61
+2,papillary subtype,ladder aligned: gene + meth + mirna + rppa + slide,0.75,249,61
+2,papillary subtype,CONTROL shuffled labels: single raw: gene,0.6430555555555555,249,61
+2,papillary subtype,CONTROL shuffled labels: fused aligned: all five concatenated,0.5583333333333333,249,61
+2,papillary subtype,CONTROL shuffled labels: fused raw: all five concatenated,0.44166666666666665,249,61
+2,stage III-IV,single raw: gene,0.41043083900226757,249,63
+2,stage III-IV,single raw: meth,0.4784580498866214,249,63
+2,stage III-IV,single raw: mirna,0.4365079365079365,249,63
+2,stage III-IV,single raw: rppa,0.5476190476190477,249,63
+2,stage III-IV,single raw: slide,0.6541950113378685,249,63
+2,stage III-IV,single aligned: gene,0.4988662131519274,249,63
+2,stage III-IV,single aligned: meth,0.6235827664399093,249,63
+2,stage III-IV,single aligned: mirna,0.4943310657596372,249,63
+2,stage III-IV,single aligned: rppa,0.528344671201814,249,63
+2,stage III-IV,single aligned: slide,0.6009070294784581,249,63
+2,stage III-IV,fused raw: all five concatenated,0.4614512471655329,249,63
+2,stage III-IV,fused aligned: all five concatenated,0.5884353741496599,249,63
+2,stage III-IV,fused aligned: one mean vector (all),0.5453514739229024,249,63
+2,stage III-IV,fused aligned: one mean vector (omics),0.536281179138322,249,63
+2,stage III-IV,clinical sentence (reference),1.0,249,63
+2,stage III-IV,ladder raw: gene,0.41043083900226757,249,63
+2,stage III-IV,ladder aligned: gene,0.4988662131519274,249,63
+2,stage III-IV,ladder raw: gene + meth,0.44784580498866217,249,63
+2,stage III-IV,ladder aligned: gene + meth,0.6156462585034014,249,63
+2,stage III-IV,ladder raw: gene + meth + mirna,0.3820861678004535,249,63
+2,stage III-IV,ladder aligned: gene + meth + mirna,0.4886621315192744,249,63
+2,stage III-IV,ladder raw: gene + meth + mirna + rppa,0.43424036281179135,249,63
+2,stage III-IV,ladder aligned: gene + meth + mirna + rppa,0.5702947845804989,249,63
+2,stage III-IV,ladder raw: gene + meth + mirna + rppa + slide,0.4614512471655329,249,63
+2,stage III-IV,ladder aligned: gene + meth + mirna + rppa + slide,0.5884353741496599,249,63
+2,stage III-IV,CONTROL shuffled labels: single raw: gene,0.49092970521541957,249,63
+2,stage III-IV,CONTROL shuffled labels: fused aligned: all five concatenated,0.4580498866213152,249,63
+2,stage III-IV,CONTROL shuffled labels: fused raw: all five concatenated,0.6133786848072562,249,63
+2,TP53 mutation,single raw: gene,0.6940371456500489,250,64
+2,TP53 mutation,single raw: meth,0.7546432062561095,250,64
+2,TP53 mutation,single raw: mirna,0.595307917888563,250,64
+2,TP53 mutation,single raw: rppa,0.6031280547409579,250,64
+2,TP53 mutation,single raw: slide,0.436950146627566,250,64
+2,TP53 mutation,single aligned: gene,0.7067448680351907,250,64
+2,TP53 mutation,single aligned: meth,0.7468230694037146,250,64
+2,TP53 mutation,single aligned: mirna,0.6011730205278593,250,64
+2,TP53 mutation,single aligned: rppa,0.6187683284457478,250,64
+2,TP53 mutation,single aligned: slide,0.49364613880742914,250,64
+2,TP53 mutation,fused raw: all five concatenated,0.6608015640273704,250,64
+2,TP53 mutation,fused aligned: all five concatenated,0.7018572825024438,250,64
+2,TP53 mutation,fused aligned: one mean vector (all),0.7214076246334311,250,64
+2,TP53 mutation,fused aligned: one mean vector (omics),0.7116324535679375,250,64
+2,TP53 mutation,clinical sentence (reference),0.603128054740958,250,64
+2,TP53 mutation,ladder raw: gene,0.6940371456500489,250,64
+2,TP53 mutation,ladder aligned: gene,0.7067448680351907,250,64
+2,TP53 mutation,ladder raw: gene + meth,0.7194525904203324,250,64
+2,TP53 mutation,ladder aligned: gene + meth,0.7126099706744868,250,64
+2,TP53 mutation,ladder raw: gene + meth + mirna,0.7331378299120235,250,64
+2,TP53 mutation,ladder aligned: gene + meth + mirna,0.7302052785923754,250,64
+2,TP53 mutation,ladder raw: gene + meth + mirna + rppa,0.7155425219941349,250,64
+2,TP53 mutation,ladder aligned: gene + meth + mirna + rppa,0.7331378299120235,250,64
+2,TP53 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.6608015640273704,250,64
+2,TP53 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7018572825024438,250,64
+2,TP53 mutation,CONTROL shuffled labels: single raw: gene,0.45259042033235586,250,64
+2,TP53 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.6402737047898338,250,64
+2,TP53 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.4164222873900293,250,64
+2,FGFR3 mutation,single raw: gene,0.8796296296296297,250,64
+2,FGFR3 mutation,single raw: meth,0.9111111111111112,250,64
+2,FGFR3 mutation,single raw: mirna,0.7981481481481482,250,64
+2,FGFR3 mutation,single raw: rppa,0.8148148148148149,250,64
+2,FGFR3 mutation,single raw: slide,0.7166666666666667,250,64
+2,FGFR3 mutation,single aligned: gene,0.8222222222222222,250,64
+2,FGFR3 mutation,single aligned: meth,0.8074074074074074,250,64
+2,FGFR3 mutation,single aligned: mirna,0.6944444444444444,250,64
+2,FGFR3 mutation,single aligned: rppa,0.8518518518518519,250,64
+2,FGFR3 mutation,single aligned: slide,0.7407407407407408,250,64
+2,FGFR3 mutation,fused raw: all five concatenated,0.8518518518518519,250,64
+2,FGFR3 mutation,fused aligned: all five concatenated,0.8148148148148148,250,64
+2,FGFR3 mutation,fused aligned: one mean vector (all),0.8055555555555556,250,64
+2,FGFR3 mutation,fused aligned: one mean vector (omics),0.7833333333333333,250,64
+2,FGFR3 mutation,clinical sentence (reference),0.5574074074074075,250,64
+2,FGFR3 mutation,ladder raw: gene,0.8796296296296297,250,64
+2,FGFR3 mutation,ladder aligned: gene,0.8222222222222222,250,64
+2,FGFR3 mutation,ladder raw: gene + meth,0.875925925925926,250,64
+2,FGFR3 mutation,ladder aligned: gene + meth,0.7685185185185186,250,64
+2,FGFR3 mutation,ladder raw: gene + meth + mirna,0.8407407407407408,250,64
+2,FGFR3 mutation,ladder aligned: gene + meth + mirna,0.7648148148148148,250,64
+2,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa,0.8314814814814815,250,64
+2,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa,0.7962962962962963,250,64
+2,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8518518518518519,250,64
+2,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8148148148148148,250,64
+2,FGFR3 mutation,CONTROL shuffled labels: single raw: gene,0.32222222222222224,250,64
+2,FGFR3 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.49444444444444446,250,64
+2,FGFR3 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.41481481481481486,250,64
+2,RB1 mutation,single raw: gene,0.8576329331046313,250,64
+2,RB1 mutation,single raw: meth,0.8610634648370499,250,64
+2,RB1 mutation,single raw: mirna,0.7667238421955402,250,64
+2,RB1 mutation,single raw: rppa,0.6620926243567753,250,64
+2,RB1 mutation,single raw: slide,0.5025728987993139,250,64
+2,RB1 mutation,single aligned: gene,0.842195540308748,250,64
+2,RB1 mutation,single aligned: meth,0.869639794168096,250,64
+2,RB1 mutation,single aligned: mirna,0.7650085763293311,250,64
+2,RB1 mutation,single aligned: rppa,0.6946826758147513,250,64
+2,RB1 mutation,single aligned: slide,0.5797598627787307,250,64
+2,RB1 mutation,fused raw: all five concatenated,0.7821612349914236,250,64
+2,RB1 mutation,fused aligned: all five concatenated,0.8198970840480274,250,64
+2,RB1 mutation,fused aligned: one mean vector (all),0.8096054888507719,250,64
+2,RB1 mutation,fused aligned: one mean vector (omics),0.8799313893653516,250,64
+2,RB1 mutation,clinical sentence (reference),0.562607204116638,250,64
+2,RB1 mutation,ladder raw: gene,0.8576329331046313,250,64
+2,RB1 mutation,ladder aligned: gene,0.842195540308748,250,64
+2,RB1 mutation,ladder raw: gene + meth,0.8679245283018868,250,64
+2,RB1 mutation,ladder aligned: gene + meth,0.8593481989708405,250,64
+2,RB1 mutation,ladder raw: gene + meth + mirna,0.8507718696397941,250,64
+2,RB1 mutation,ladder aligned: gene + meth + mirna,0.8679245283018869,250,64
+2,RB1 mutation,ladder raw: gene + meth + mirna + rppa,0.8233276157804461,250,64
+2,RB1 mutation,ladder aligned: gene + meth + mirna + rppa,0.8524871355060034,250,64
+2,RB1 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7821612349914236,250,64
+2,RB1 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8198970840480274,250,64
+2,RB1 mutation,CONTROL shuffled labels: single raw: gene,0.3979416809605488,250,64
+2,RB1 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.7941680960548886,250,64
+2,RB1 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.43396226415094347,250,64
+2,PIK3CA mutation,single raw: gene,0.6833541927409261,250,64
+2,PIK3CA mutation,single raw: meth,0.642052565707134,250,64
+2,PIK3CA mutation,single raw: mirna,0.5431789737171464,250,64
+2,PIK3CA mutation,single raw: rppa,0.7171464330413015,250,64
+2,PIK3CA mutation,single raw: slide,0.6195244055068836,250,64
+2,PIK3CA mutation,single aligned: gene,0.590738423028786,250,64
+2,PIK3CA mutation,single aligned: meth,0.6332916145181477,250,64
+2,PIK3CA mutation,single aligned: mirna,0.4405506883604505,250,64
+2,PIK3CA mutation,single aligned: rppa,0.5456821026282853,250,64
+2,PIK3CA mutation,single aligned: slide,0.5607008760951189,250,64
+2,PIK3CA mutation,fused raw: all five concatenated,0.7183979974968712,250,64
+2,PIK3CA mutation,fused aligned: all five concatenated,0.6207759699624531,250,64
+2,PIK3CA mutation,fused aligned: one mean vector (all),0.6821026282853566,250,64
+2,PIK3CA mutation,fused aligned: one mean vector (omics),0.6733416770963705,250,64
+2,PIK3CA mutation,clinical sentence (reference),0.5319148936170213,250,64
+2,PIK3CA mutation,ladder raw: gene,0.6833541927409261,250,64
+2,PIK3CA mutation,ladder aligned: gene,0.590738423028786,250,64
+2,PIK3CA mutation,ladder raw: gene + meth,0.7083854818523154,250,64
+2,PIK3CA mutation,ladder aligned: gene + meth,0.6332916145181476,250,64
+2,PIK3CA mutation,ladder raw: gene + meth + mirna,0.6708385481852316,250,64
+2,PIK3CA mutation,ladder aligned: gene + meth + mirna,0.5819774718397998,250,64
+2,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa,0.7108886107634543,250,64
+2,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa,0.607008760951189,250,64
+2,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7183979974968712,250,64
+2,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.6207759699624531,250,64
+2,PIK3CA mutation,CONTROL shuffled labels: single raw: gene,0.3754693366708386,250,64
+2,PIK3CA mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.5356695869837297,250,64
+2,PIK3CA mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5619524405506884,250,64
+2,CDKN2A deletion,single raw: gene,0.8976982097186701,247,63
+2,CDKN2A deletion,single raw: meth,0.8337595907928388,247,63
+2,CDKN2A deletion,single raw: mirna,0.635549872122762,247,63
+2,CDKN2A deletion,single raw: rppa,0.7877237851662404,247,63
+2,CDKN2A deletion,single raw: slide,0.489769820971867,247,63
+2,CDKN2A deletion,single aligned: gene,0.8976982097186701,247,63
+2,CDKN2A deletion,single aligned: meth,0.8005115089514067,247,63
+2,CDKN2A deletion,single aligned: mirna,0.7058823529411764,247,63
+2,CDKN2A deletion,single aligned: rppa,0.809462915601023,247,63
+2,CDKN2A deletion,single aligned: slide,0.40920716112531963,247,63
+2,CDKN2A deletion,fused raw: all five concatenated,0.8439897698209718,247,63
+2,CDKN2A deletion,fused aligned: all five concatenated,0.8657289002557546,247,63
+2,CDKN2A deletion,fused aligned: one mean vector (all),0.8132992327365729,247,63
+2,CDKN2A deletion,fused aligned: one mean vector (omics),0.8439897698209717,247,63
+2,CDKN2A deletion,clinical sentence (reference),0.5741687979539642,247,63
+2,CDKN2A deletion,ladder raw: gene,0.8976982097186701,247,63
+2,CDKN2A deletion,ladder aligned: gene,0.8976982097186701,247,63
+2,CDKN2A deletion,ladder raw: gene + meth,0.9028132992327366,247,63
+2,CDKN2A deletion,ladder aligned: gene + meth,0.8644501278772379,247,63
+2,CDKN2A deletion,ladder raw: gene + meth + mirna,0.850383631713555,247,63
+2,CDKN2A deletion,ladder aligned: gene + meth + mirna,0.840153452685422,247,63
+2,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa,0.8631713554987213,247,63
+2,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa,0.8913043478260869,247,63
+2,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa + slide,0.8439897698209718,247,63
+2,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa + slide,0.8657289002557546,247,63
+2,CDKN2A deletion,CONTROL shuffled labels: single raw: gene,0.5063938618925831,247,63
+2,CDKN2A deletion,CONTROL shuffled labels: fused aligned: all five concatenated,0.5255754475703325,247,63
+2,CDKN2A deletion,CONTROL shuffled labels: fused raw: all five concatenated,0.6202046035805626,247,63
+2,E2F3 amplification,single raw: gene,0.868421052631579,247,63
+2,E2F3 amplification,single raw: meth,0.8450292397660819,247,63
+2,E2F3 amplification,single raw: mirna,0.7719298245614035,247,63
+2,E2F3 amplification,single raw: rppa,0.804093567251462,247,63
+2,E2F3 amplification,single raw: slide,0.5292397660818713,247,63
+2,E2F3 amplification,single aligned: gene,0.8099415204678363,247,63
+2,E2F3 amplification,single aligned: meth,0.7339181286549707,247,63
+2,E2F3 amplification,single aligned: mirna,0.7368421052631579,247,63
+2,E2F3 amplification,single aligned: rppa,0.6549707602339182,247,63
+2,E2F3 amplification,single aligned: slide,0.5058479532163742,247,63
+2,E2F3 amplification,fused raw: all five concatenated,0.8450292397660819,247,63
+2,E2F3 amplification,fused aligned: all five concatenated,0.736842105263158,247,63
+2,E2F3 amplification,fused aligned: one mean vector (all),0.7923976608187134,247,63
+2,E2F3 amplification,fused aligned: one mean vector (omics),0.8099415204678363,247,63
+2,E2F3 amplification,clinical sentence (reference),0.5701754385964912,247,63
+2,E2F3 amplification,ladder raw: gene,0.868421052631579,247,63
+2,E2F3 amplification,ladder aligned: gene,0.8099415204678363,247,63
+2,E2F3 amplification,ladder raw: gene + meth,0.8713450292397661,247,63
+2,E2F3 amplification,ladder aligned: gene + meth,0.7894736842105263,247,63
+2,E2F3 amplification,ladder raw: gene + meth + mirna,0.8713450292397661,247,63
+2,E2F3 amplification,ladder aligned: gene + meth + mirna,0.7836257309941521,247,63
+2,E2F3 amplification,ladder raw: gene + meth + mirna + rppa,0.9093567251461988,247,63
+2,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa,0.7339181286549707,247,63
+2,E2F3 amplification,ladder raw: gene + meth + mirna + rppa + slide,0.8450292397660819,247,63
+2,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa + slide,0.736842105263158,247,63
+2,E2F3 amplification,CONTROL shuffled labels: single raw: gene,0.6929824561403508,247,63
+2,E2F3 amplification,CONTROL shuffled labels: fused aligned: all five concatenated,0.47953216374269003,247,63
+2,E2F3 amplification,CONTROL shuffled labels: fused raw: all five concatenated,0.5,247,63
+3,papillary subtype,single raw: gene,0.6609907120743035,255,55
+3,papillary subtype,single raw: meth,0.6130030959752322,255,55
+3,papillary subtype,single raw: mirna,0.6547987616099071,255,55
+3,papillary subtype,single raw: rppa,0.541795665634675,255,55
+3,papillary subtype,single raw: slide,0.5634674922600619,255,55
+3,papillary subtype,single aligned: gene,0.6099071207430341,255,55
+3,papillary subtype,single aligned: meth,0.6470588235294118,255,55
+3,papillary subtype,single aligned: mirna,0.7352941176470589,255,55
+3,papillary subtype,single aligned: rppa,0.4226006191950464,255,55
+3,papillary subtype,single aligned: slide,0.6625386996904025,255,55
+3,papillary subtype,fused raw: all five concatenated,0.5619195046439628,255,55
+3,papillary subtype,fused aligned: all five concatenated,0.5139318885448916,255,55
+3,papillary subtype,fused aligned: one mean vector (all),0.6160990712074303,255,55
+3,papillary subtype,fused aligned: one mean vector (omics),0.6362229102167183,255,55
+3,papillary subtype,clinical sentence (reference),1.0,255,55
+3,papillary subtype,ladder raw: gene,0.6609907120743035,255,55
+3,papillary subtype,ladder aligned: gene,0.6099071207430341,255,55
+3,papillary subtype,ladder raw: gene + meth,0.6547987616099071,255,55
+3,papillary subtype,ladder aligned: gene + meth,0.5897832817337461,255,55
+3,papillary subtype,ladder raw: gene + meth + mirna,0.5851393188854489,255,55
+3,papillary subtype,ladder aligned: gene + meth + mirna,0.5897832817337461,255,55
+3,papillary subtype,ladder raw: gene + meth + mirna + rppa,0.5464396284829721,255,55
+3,papillary subtype,ladder aligned: gene + meth + mirna + rppa,0.5402476780185759,255,55
+3,papillary subtype,ladder raw: gene + meth + mirna + rppa + slide,0.5619195046439628,255,55
+3,papillary subtype,ladder aligned: gene + meth + mirna + rppa + slide,0.5139318885448916,255,55
+3,papillary subtype,CONTROL shuffled labels: single raw: gene,0.6532507739938082,255,55
+3,papillary subtype,CONTROL shuffled labels: fused aligned: all five concatenated,0.4055727554179567,255,55
+3,papillary subtype,CONTROL shuffled labels: fused raw: all five concatenated,0.6331269349845201,255,55
+3,stage III-IV,single raw: gene,0.6235294117647059,258,54
+3,stage III-IV,single raw: meth,0.5235294117647058,258,54
+3,stage III-IV,single raw: mirna,0.5691176470588235,258,54
+3,stage III-IV,single raw: rppa,0.46911764705882353,258,54
+3,stage III-IV,single raw: slide,0.6176470588235294,258,54
+3,stage III-IV,single aligned: gene,0.586764705882353,258,54
+3,stage III-IV,single aligned: meth,0.5235294117647059,258,54
+3,stage III-IV,single aligned: mirna,0.45,258,54
+3,stage III-IV,single aligned: rppa,0.5323529411764706,258,54
+3,stage III-IV,single aligned: slide,0.5073529411764706,258,54
+3,stage III-IV,fused raw: all five concatenated,0.4911764705882353,258,54
+3,stage III-IV,fused aligned: all five concatenated,0.48823529411764705,258,54
+3,stage III-IV,fused aligned: one mean vector (all),0.5294117647058824,258,54
+3,stage III-IV,fused aligned: one mean vector (omics),0.5044117647058823,258,54
+3,stage III-IV,clinical sentence (reference),1.0,258,54
+3,stage III-IV,ladder raw: gene,0.6235294117647059,258,54
+3,stage III-IV,ladder aligned: gene,0.586764705882353,258,54
+3,stage III-IV,ladder raw: gene + meth,0.5779411764705882,258,54
+3,stage III-IV,ladder aligned: gene + meth,0.5588235294117647,258,54
+3,stage III-IV,ladder raw: gene + meth + mirna,0.538235294117647,258,54
+3,stage III-IV,ladder aligned: gene + meth + mirna,0.4485294117647059,258,54
+3,stage III-IV,ladder raw: gene + meth + mirna + rppa,0.47941176470588237,258,54
+3,stage III-IV,ladder aligned: gene + meth + mirna + rppa,0.4852941176470589,258,54
+3,stage III-IV,ladder raw: gene + meth + mirna + rppa + slide,0.4911764705882353,258,54
+3,stage III-IV,ladder aligned: gene + meth + mirna + rppa + slide,0.48823529411764705,258,54
+3,stage III-IV,CONTROL shuffled labels: single raw: gene,0.5897058823529411,258,54
+3,stage III-IV,CONTROL shuffled labels: fused aligned: all five concatenated,0.3897058823529412,258,54
+3,stage III-IV,CONTROL shuffled labels: fused raw: all five concatenated,0.5294117647058825,258,54
+3,TP53 mutation,single raw: gene,0.6920000000000001,259,55
+3,TP53 mutation,single raw: meth,0.68,259,55
+3,TP53 mutation,single raw: mirna,0.6186666666666667,259,55
+3,TP53 mutation,single raw: rppa,0.6346666666666666,259,55
+3,TP53 mutation,single raw: slide,0.5253333333333334,259,55
+3,TP53 mutation,single aligned: gene,0.6719999999999999,259,55
+3,TP53 mutation,single aligned: meth,0.7266666666666667,259,55
+3,TP53 mutation,single aligned: mirna,0.592,259,55
+3,TP53 mutation,single aligned: rppa,0.6413333333333333,259,55
+3,TP53 mutation,single aligned: slide,0.5173333333333333,259,55
+3,TP53 mutation,fused raw: all five concatenated,0.624,259,55
+3,TP53 mutation,fused aligned: all five concatenated,0.6693333333333334,259,55
+3,TP53 mutation,fused aligned: one mean vector (all),0.716,259,55
+3,TP53 mutation,fused aligned: one mean vector (omics),0.6733333333333333,259,55
+3,TP53 mutation,clinical sentence (reference),0.7426666666666667,259,55
+3,TP53 mutation,ladder raw: gene,0.6920000000000001,259,55
+3,TP53 mutation,ladder aligned: gene,0.6719999999999999,259,55
+3,TP53 mutation,ladder raw: gene + meth,0.7026666666666667,259,55
+3,TP53 mutation,ladder aligned: gene + meth,0.748,259,55
+3,TP53 mutation,ladder raw: gene + meth + mirna,0.6853333333333333,259,55
+3,TP53 mutation,ladder aligned: gene + meth + mirna,0.7093333333333334,259,55
+3,TP53 mutation,ladder raw: gene + meth + mirna + rppa,0.6719999999999999,259,55
+3,TP53 mutation,ladder aligned: gene + meth + mirna + rppa,0.6759999999999999,259,55
+3,TP53 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.624,259,55
+3,TP53 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.6693333333333334,259,55
+3,TP53 mutation,CONTROL shuffled labels: single raw: gene,0.368,259,55
+3,TP53 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.568,259,55
+3,TP53 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.45066666666666666,259,55
+3,FGFR3 mutation,single raw: gene,0.7622222222222222,259,55
+3,FGFR3 mutation,single raw: meth,0.7911111111111111,259,55
+3,FGFR3 mutation,single raw: mirna,0.68,259,55
+3,FGFR3 mutation,single raw: rppa,0.7222222222222223,259,55
+3,FGFR3 mutation,single raw: slide,0.5777777777777777,259,55
+3,FGFR3 mutation,single aligned: gene,0.7333333333333334,259,55
+3,FGFR3 mutation,single aligned: meth,0.7511111111111111,259,55
+3,FGFR3 mutation,single aligned: mirna,0.6844444444444444,259,55
+3,FGFR3 mutation,single aligned: rppa,0.7733333333333333,259,55
+3,FGFR3 mutation,single aligned: slide,0.6422222222222222,259,55
+3,FGFR3 mutation,fused raw: all five concatenated,0.7222222222222222,259,55
+3,FGFR3 mutation,fused aligned: all five concatenated,0.7444444444444445,259,55
+3,FGFR3 mutation,fused aligned: one mean vector (all),0.7422222222222223,259,55
+3,FGFR3 mutation,fused aligned: one mean vector (omics),0.7711111111111112,259,55
+3,FGFR3 mutation,clinical sentence (reference),0.7288888888888889,259,55
+3,FGFR3 mutation,ladder raw: gene,0.7622222222222222,259,55
+3,FGFR3 mutation,ladder aligned: gene,0.7333333333333334,259,55
+3,FGFR3 mutation,ladder raw: gene + meth,0.7511111111111111,259,55
+3,FGFR3 mutation,ladder aligned: gene + meth,0.7266666666666667,259,55
+3,FGFR3 mutation,ladder raw: gene + meth + mirna,0.7155555555555556,259,55
+3,FGFR3 mutation,ladder aligned: gene + meth + mirna,0.7155555555555555,259,55
+3,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa,0.7111111111111111,259,55
+3,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa,0.7533333333333334,259,55
+3,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7222222222222222,259,55
+3,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7444444444444445,259,55
+3,FGFR3 mutation,CONTROL shuffled labels: single raw: gene,0.47555555555555556,259,55
+3,FGFR3 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.44666666666666666,259,55
+3,FGFR3 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.47333333333333333,259,55
+3,RB1 mutation,single raw: gene,0.8512396694214877,259,55
+3,RB1 mutation,single raw: meth,0.8719008264462811,259,55
+3,RB1 mutation,single raw: mirna,0.7293388429752066,259,55
+3,RB1 mutation,single raw: rppa,0.6818181818181818,259,55
+3,RB1 mutation,single raw: slide,0.7004132231404958,259,55
+3,RB1 mutation,single aligned: gene,0.8367768595041323,259,55
+3,RB1 mutation,single aligned: meth,0.8987603305785125,259,55
+3,RB1 mutation,single aligned: mirna,0.7871900826446281,259,55
+3,RB1 mutation,single aligned: rppa,0.7458677685950413,259,55
+3,RB1 mutation,single aligned: slide,0.6797520661157025,259,55
+3,RB1 mutation,fused raw: all five concatenated,0.7665289256198348,259,55
+3,RB1 mutation,fused aligned: all five concatenated,0.8533057851239668,259,55
+3,RB1 mutation,fused aligned: one mean vector (all),0.8863636363636364,259,55
+3,RB1 mutation,fused aligned: one mean vector (omics),0.8739669421487604,259,55
+3,RB1 mutation,clinical sentence (reference),0.652892561983471,259,55
+3,RB1 mutation,ladder raw: gene,0.8512396694214877,259,55
+3,RB1 mutation,ladder aligned: gene,0.8367768595041323,259,55
+3,RB1 mutation,ladder raw: gene + meth,0.8429752066115702,259,55
+3,RB1 mutation,ladder aligned: gene + meth,0.8533057851239669,259,55
+3,RB1 mutation,ladder raw: gene + meth + mirna,0.8636363636363636,259,55
+3,RB1 mutation,ladder aligned: gene + meth + mirna,0.8884297520661156,259,55
+3,RB1 mutation,ladder raw: gene + meth + mirna + rppa,0.78099173553719,259,55
+3,RB1 mutation,ladder aligned: gene + meth + mirna + rppa,0.865702479338843,259,55
+3,RB1 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.7665289256198348,259,55
+3,RB1 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8533057851239668,259,55
+3,RB1 mutation,CONTROL shuffled labels: single raw: gene,0.5289256198347108,259,55
+3,RB1 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.34297520661157027,259,55
+3,RB1 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5929752066115703,259,55
+3,PIK3CA mutation,single raw: gene,0.8512396694214877,259,55
+3,PIK3CA mutation,single raw: meth,0.803719008264463,259,55
+3,PIK3CA mutation,single raw: mirna,0.5847107438016529,259,55
+3,PIK3CA mutation,single raw: rppa,0.6012396694214877,259,55
+3,PIK3CA mutation,single raw: slide,0.7603305785123966,259,55
+3,PIK3CA mutation,single aligned: gene,0.7582644628099173,259,55
+3,PIK3CA mutation,single aligned: meth,0.6632231404958677,259,55
+3,PIK3CA mutation,single aligned: mirna,0.4545454545454546,259,55
+3,PIK3CA mutation,single aligned: rppa,0.7004132231404958,259,55
+3,PIK3CA mutation,single aligned: slide,0.5537190082644629,259,55
+3,PIK3CA mutation,fused raw: all five concatenated,0.8347107438016529,259,55
+3,PIK3CA mutation,fused aligned: all five concatenated,0.6859504132231405,259,55
+3,PIK3CA mutation,fused aligned: one mean vector (all),0.7231404958677685,259,55
+3,PIK3CA mutation,fused aligned: one mean vector (omics),0.6177685950413223,259,55
+3,PIK3CA mutation,clinical sentence (reference),0.6384297520661157,259,55
+3,PIK3CA mutation,ladder raw: gene,0.8512396694214877,259,55
+3,PIK3CA mutation,ladder aligned: gene,0.7582644628099173,259,55
+3,PIK3CA mutation,ladder raw: gene + meth,0.8739669421487604,259,55
+3,PIK3CA mutation,ladder aligned: gene + meth,0.7334710743801652,259,55
+3,PIK3CA mutation,ladder raw: gene + meth + mirna,0.8615702479338843,259,55
+3,PIK3CA mutation,ladder aligned: gene + meth + mirna,0.6239669421487604,259,55
+3,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa,0.859504132231405,259,55
+3,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa,0.7086776859504132,259,55
+3,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8347107438016529,259,55
+3,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.6859504132231405,259,55
+3,PIK3CA mutation,CONTROL shuffled labels: single raw: gene,0.45247933884297514,259,55
+3,PIK3CA mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.5785123966942148,259,55
+3,PIK3CA mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.5847107438016529,259,55
+3,CDKN2A deletion,single raw: gene,0.8830645161290323,255,55
+3,CDKN2A deletion,single raw: meth,0.8131720430107527,255,55
+3,CDKN2A deletion,single raw: mirna,0.803763440860215,255,55
+3,CDKN2A deletion,single raw: rppa,0.7459677419354839,255,55
+3,CDKN2A deletion,single raw: slide,0.6639784946236559,255,55
+3,CDKN2A deletion,single aligned: gene,0.8373655913978495,255,55
+3,CDKN2A deletion,single aligned: meth,0.7526881720430108,255,55
+3,CDKN2A deletion,single aligned: mirna,0.75,255,55
+3,CDKN2A deletion,single aligned: rppa,0.6397849462365591,255,55
+3,CDKN2A deletion,single aligned: slide,0.560483870967742,255,55
+3,CDKN2A deletion,fused raw: all five concatenated,0.853494623655914,255,55
+3,CDKN2A deletion,fused aligned: all five concatenated,0.7647849462365591,255,55
+3,CDKN2A deletion,fused aligned: one mean vector (all),0.8225806451612904,255,55
+3,CDKN2A deletion,fused aligned: one mean vector (omics),0.8333333333333334,255,55
+3,CDKN2A deletion,clinical sentence (reference),0.43010752688172044,255,55
+3,CDKN2A deletion,ladder raw: gene,0.8830645161290323,255,55
+3,CDKN2A deletion,ladder aligned: gene,0.8373655913978495,255,55
+3,CDKN2A deletion,ladder raw: gene + meth,0.8870967741935484,255,55
+3,CDKN2A deletion,ladder aligned: gene + meth,0.8172043010752688,255,55
+3,CDKN2A deletion,ladder raw: gene + meth + mirna,0.9059139784946236,255,55
+3,CDKN2A deletion,ladder aligned: gene + meth + mirna,0.810483870967742,255,55
+3,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa,0.8763440860215053,255,55
+3,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa,0.778225806451613,255,55
+3,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa + slide,0.853494623655914,255,55
+3,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa + slide,0.7647849462365591,255,55
+3,CDKN2A deletion,CONTROL shuffled labels: single raw: gene,0.4314516129032258,255,55
+3,CDKN2A deletion,CONTROL shuffled labels: fused aligned: all five concatenated,0.4704301075268817,255,55
+3,CDKN2A deletion,CONTROL shuffled labels: fused raw: all five concatenated,0.4260752688172043,255,55
+3,E2F3 amplification,single raw: gene,0.7845744680851063,255,55
+3,E2F3 amplification,single raw: meth,0.7925531914893617,255,55
+3,E2F3 amplification,single raw: mirna,0.7952127659574468,255,55
+3,E2F3 amplification,single raw: rppa,0.7313829787234043,255,55
+3,E2F3 amplification,single raw: slide,0.7659574468085106,255,55
+3,E2F3 amplification,single aligned: gene,0.6968085106382979,255,55
+3,E2F3 amplification,single aligned: meth,0.6941489361702128,255,55
+3,E2F3 amplification,single aligned: mirna,0.6090425531914894,255,55
+3,E2F3 amplification,single aligned: rppa,0.6861702127659575,255,55
+3,E2F3 amplification,single aligned: slide,0.723404255319149,255,55
+3,E2F3 amplification,fused raw: all five concatenated,0.8617021276595745,255,55
+3,E2F3 amplification,fused aligned: all five concatenated,0.6436170212765957,255,55
+3,E2F3 amplification,fused aligned: one mean vector (all),0.7287234042553191,255,55
+3,E2F3 amplification,fused aligned: one mean vector (omics),0.6835106382978724,255,55
+3,E2F3 amplification,clinical sentence (reference),0.5930851063829786,255,55
+3,E2F3 amplification,ladder raw: gene,0.7845744680851063,255,55
+3,E2F3 amplification,ladder aligned: gene,0.6968085106382979,255,55
+3,E2F3 amplification,ladder raw: gene + meth,0.8111702127659575,255,55
+3,E2F3 amplification,ladder aligned: gene + meth,0.6755319148936171,255,55
+3,E2F3 amplification,ladder raw: gene + meth + mirna,0.8457446808510638,255,55
+3,E2F3 amplification,ladder aligned: gene + meth + mirna,0.5904255319148936,255,55
+3,E2F3 amplification,ladder raw: gene + meth + mirna + rppa,0.8457446808510638,255,55
+3,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa,0.6196808510638298,255,55
+3,E2F3 amplification,ladder raw: gene + meth + mirna + rppa + slide,0.8617021276595745,255,55
+3,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa + slide,0.6436170212765957,255,55
+3,E2F3 amplification,CONTROL shuffled labels: single raw: gene,0.39361702127659576,255,55
+3,E2F3 amplification,CONTROL shuffled labels: fused aligned: all five concatenated,0.39361702127659576,255,55
+3,E2F3 amplification,CONTROL shuffled labels: fused raw: all five concatenated,0.35904255319148937,255,55
+4,papillary subtype,single raw: gene,0.6961538461538461,244,66
+4,papillary subtype,single raw: meth,0.6423076923076922,244,66
+4,papillary subtype,single raw: mirna,0.5615384615384615,244,66
+4,papillary subtype,single raw: rppa,0.5538461538461538,244,66
+4,papillary subtype,single raw: slide,0.6557692307692308,244,66
+4,papillary subtype,single aligned: gene,0.5807692307692308,244,66
+4,papillary subtype,single aligned: meth,0.6567307692307692,244,66
+4,papillary subtype,single aligned: mirna,0.5557692307692307,244,66
+4,papillary subtype,single aligned: rppa,0.5682692307692307,244,66
+4,papillary subtype,single aligned: slide,0.6740384615384615,244,66
+4,papillary subtype,fused raw: all five concatenated,0.6048076923076923,244,66
+4,papillary subtype,fused aligned: all five concatenated,0.601923076923077,244,66
+4,papillary subtype,fused aligned: one mean vector (all),0.6,244,66
+4,papillary subtype,fused aligned: one mean vector (omics),0.5336538461538461,244,66
+4,papillary subtype,clinical sentence (reference),1.0,244,66
+4,papillary subtype,ladder raw: gene,0.6961538461538461,244,66
+4,papillary subtype,ladder aligned: gene,0.5807692307692308,244,66
+4,papillary subtype,ladder raw: gene + meth,0.6730769230769231,244,66
+4,papillary subtype,ladder aligned: gene + meth,0.6307692307692307,244,66
+4,papillary subtype,ladder raw: gene + meth + mirna,0.6471153846153845,244,66
+4,papillary subtype,ladder aligned: gene + meth + mirna,0.551923076923077,244,66
+4,papillary subtype,ladder raw: gene + meth + mirna + rppa,0.6028846153846155,244,66
+4,papillary subtype,ladder aligned: gene + meth + mirna + rppa,0.5221153846153846,244,66
+4,papillary subtype,ladder raw: gene + meth + mirna + rppa + slide,0.6048076923076923,244,66
+4,papillary subtype,ladder aligned: gene + meth + mirna + rppa + slide,0.601923076923077,244,66
+4,papillary subtype,CONTROL shuffled labels: single raw: gene,0.5586538461538462,244,66
+4,papillary subtype,CONTROL shuffled labels: fused aligned: all five concatenated,0.6038461538461538,244,66
+4,papillary subtype,CONTROL shuffled labels: fused raw: all five concatenated,0.3509615384615385,244,66
+4,stage III-IV,single raw: gene,0.49500000000000005,246,66
+4,stage III-IV,single raw: meth,0.44875,246,66
+4,stage III-IV,single raw: mirna,0.56375,246,66
+4,stage III-IV,single raw: rppa,0.55625,246,66
+4,stage III-IV,single raw: slide,0.5375,246,66
+4,stage III-IV,single aligned: gene,0.4975,246,66
+4,stage III-IV,single aligned: meth,0.4625,246,66
+4,stage III-IV,single aligned: mirna,0.48875,246,66
+4,stage III-IV,single aligned: rppa,0.44125000000000003,246,66
+4,stage III-IV,single aligned: slide,0.40875,246,66
+4,stage III-IV,fused raw: all five concatenated,0.44250000000000006,246,66
+4,stage III-IV,fused aligned: all five concatenated,0.4025,246,66
+4,stage III-IV,fused aligned: one mean vector (all),0.45500000000000007,246,66
+4,stage III-IV,fused aligned: one mean vector (omics),0.48625,246,66
+4,stage III-IV,clinical sentence (reference),1.0,246,66
+4,stage III-IV,ladder raw: gene,0.49500000000000005,246,66
+4,stage III-IV,ladder aligned: gene,0.4975,246,66
+4,stage III-IV,ladder raw: gene + meth,0.45125000000000004,246,66
+4,stage III-IV,ladder aligned: gene + meth,0.47875,246,66
+4,stage III-IV,ladder raw: gene + meth + mirna,0.4625,246,66
+4,stage III-IV,ladder aligned: gene + meth + mirna,0.5025000000000001,246,66
+4,stage III-IV,ladder raw: gene + meth + mirna + rppa,0.44500000000000006,246,66
+4,stage III-IV,ladder aligned: gene + meth + mirna + rppa,0.48125,246,66
+4,stage III-IV,ladder raw: gene + meth + mirna + rppa + slide,0.44250000000000006,246,66
+4,stage III-IV,ladder aligned: gene + meth + mirna + rppa + slide,0.4025,246,66
+4,stage III-IV,CONTROL shuffled labels: single raw: gene,0.345,246,66
+4,stage III-IV,CONTROL shuffled labels: fused aligned: all five concatenated,0.475,246,66
+4,stage III-IV,CONTROL shuffled labels: fused raw: all five concatenated,0.5075000000000001,246,66
+4,TP53 mutation,single raw: gene,0.856203007518797,248,66
+4,TP53 mutation,single raw: meth,0.775375939849624,248,66
+4,TP53 mutation,single raw: mirna,0.736842105263158,248,66
+4,TP53 mutation,single raw: rppa,0.7734962406015038,248,66
+4,TP53 mutation,single raw: slide,0.6024436090225563,248,66
+4,TP53 mutation,single aligned: gene,0.7669172932330827,248,66
+4,TP53 mutation,single aligned: meth,0.7518796992481203,248,66
+4,TP53 mutation,single aligned: mirna,0.6766917293233083,248,66
+4,TP53 mutation,single aligned: rppa,0.7067669172932332,248,66
+4,TP53 mutation,single aligned: slide,0.6184210526315789,248,66
+4,TP53 mutation,fused raw: all five concatenated,0.8157894736842105,248,66
+4,TP53 mutation,fused aligned: all five concatenated,0.7772556390977443,248,66
+4,TP53 mutation,fused aligned: one mean vector (all),0.8148496240601504,248,66
+4,TP53 mutation,fused aligned: one mean vector (omics),0.8054511278195489,248,66
+4,TP53 mutation,clinical sentence (reference),0.6597744360902256,248,66
+4,TP53 mutation,ladder raw: gene,0.856203007518797,248,66
+4,TP53 mutation,ladder aligned: gene,0.7669172932330827,248,66
+4,TP53 mutation,ladder raw: gene + meth,0.8392857142857143,248,66
+4,TP53 mutation,ladder aligned: gene + meth,0.7781954887218046,248,66
+4,TP53 mutation,ladder raw: gene + meth + mirna,0.8195488721804511,248,66
+4,TP53 mutation,ladder aligned: gene + meth + mirna,0.75,248,66
+4,TP53 mutation,ladder raw: gene + meth + mirna + rppa,0.8195488721804511,248,66
+4,TP53 mutation,ladder aligned: gene + meth + mirna + rppa,0.7941729323308271,248,66
+4,TP53 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8157894736842105,248,66
+4,TP53 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.7772556390977443,248,66
+4,TP53 mutation,CONTROL shuffled labels: single raw: gene,0.5789473684210525,248,66
+4,TP53 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.6390977443609023,248,66
+4,TP53 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.4943609022556391,248,66
+4,FGFR3 mutation,single raw: gene,0.7285714285714285,248,66
+4,FGFR3 mutation,single raw: meth,0.6767857142857143,248,66
+4,FGFR3 mutation,single raw: mirna,0.5660714285714286,248,66
+4,FGFR3 mutation,single raw: rppa,0.7,248,66
+4,FGFR3 mutation,single raw: slide,0.5678571428571428,248,66
+4,FGFR3 mutation,single aligned: gene,0.7089285714285715,248,66
+4,FGFR3 mutation,single aligned: meth,0.6589285714285714,248,66
+4,FGFR3 mutation,single aligned: mirna,0.6160714285714286,248,66
+4,FGFR3 mutation,single aligned: rppa,0.6482142857142857,248,66
+4,FGFR3 mutation,single aligned: slide,0.4678571428571428,248,66
+4,FGFR3 mutation,fused raw: all five concatenated,0.6839285714285714,248,66
+4,FGFR3 mutation,fused aligned: all five concatenated,0.5803571428571429,248,66
+4,FGFR3 mutation,fused aligned: one mean vector (all),0.6767857142857143,248,66
+4,FGFR3 mutation,fused aligned: one mean vector (omics),0.6446428571428572,248,66
+4,FGFR3 mutation,clinical sentence (reference),0.6839285714285714,248,66
+4,FGFR3 mutation,ladder raw: gene,0.7285714285714285,248,66
+4,FGFR3 mutation,ladder aligned: gene,0.7089285714285715,248,66
+4,FGFR3 mutation,ladder raw: gene + meth,0.6875,248,66
+4,FGFR3 mutation,ladder aligned: gene + meth,0.6535714285714286,248,66
+4,FGFR3 mutation,ladder raw: gene + meth + mirna,0.6464285714285715,248,66
+4,FGFR3 mutation,ladder aligned: gene + meth + mirna,0.6125,248,66
+4,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa,0.6732142857142858,248,66
+4,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa,0.6089285714285714,248,66
+4,FGFR3 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.6839285714285714,248,66
+4,FGFR3 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.5803571428571429,248,66
+4,FGFR3 mutation,CONTROL shuffled labels: single raw: gene,0.4196428571428571,248,66
+4,FGFR3 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.48571428571428565,248,66
+4,FGFR3 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.4375,248,66
+4,RB1 mutation,single raw: gene,0.8857758620689655,248,66
+4,RB1 mutation,single raw: meth,0.853448275862069,248,66
+4,RB1 mutation,single raw: mirna,0.8448275862068966,248,66
+4,RB1 mutation,single raw: rppa,0.7198275862068966,248,66
+4,RB1 mutation,single raw: slide,0.4525862068965517,248,66
+4,RB1 mutation,single aligned: gene,0.8685344827586207,248,66
+4,RB1 mutation,single aligned: meth,0.7952586206896552,248,66
+4,RB1 mutation,single aligned: mirna,0.8620689655172414,248,66
+4,RB1 mutation,single aligned: rppa,0.6788793103448275,248,66
+4,RB1 mutation,single aligned: slide,0.41594827586206895,248,66
+4,RB1 mutation,fused raw: all five concatenated,0.8469827586206896,248,66
+4,RB1 mutation,fused aligned: all five concatenated,0.8512931034482758,248,66
+4,RB1 mutation,fused aligned: one mean vector (all),0.8017241379310345,248,66
+4,RB1 mutation,fused aligned: one mean vector (omics),0.8232758620689656,248,66
+4,RB1 mutation,clinical sentence (reference),0.6099137931034483,248,66
+4,RB1 mutation,ladder raw: gene,0.8857758620689655,248,66
+4,RB1 mutation,ladder aligned: gene,0.8685344827586207,248,66
+4,RB1 mutation,ladder raw: gene + meth,0.8857758620689655,248,66
+4,RB1 mutation,ladder aligned: gene + meth,0.8060344827586208,248,66
+4,RB1 mutation,ladder raw: gene + meth + mirna,0.9137931034482759,248,66
+4,RB1 mutation,ladder aligned: gene + meth + mirna,0.8556034482758621,248,66
+4,RB1 mutation,ladder raw: gene + meth + mirna + rppa,0.8663793103448276,248,66
+4,RB1 mutation,ladder aligned: gene + meth + mirna + rppa,0.853448275862069,248,66
+4,RB1 mutation,ladder raw: gene + meth + mirna + rppa + slide,0.8469827586206896,248,66
+4,RB1 mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.8512931034482758,248,66
+4,RB1 mutation,CONTROL shuffled labels: single raw: gene,0.3857758620689655,248,66
+4,RB1 mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.5818965517241379,248,66
+4,RB1 mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.6336206896551725,248,66
+4,PIK3CA mutation,single raw: gene,0.575,248,66
+4,PIK3CA mutation,single raw: meth,0.67125,248,66
+4,PIK3CA mutation,single raw: mirna,0.52125,248,66
+4,PIK3CA mutation,single raw: rppa,0.5762499999999999,248,66
+4,PIK3CA mutation,single raw: slide,0.68625,248,66
+4,PIK3CA mutation,single aligned: gene,0.5800000000000001,248,66
+4,PIK3CA mutation,single aligned: meth,0.5375,248,66
+4,PIK3CA mutation,single aligned: mirna,0.41500000000000004,248,66
+4,PIK3CA mutation,single aligned: rppa,0.5862499999999999,248,66
+4,PIK3CA mutation,single aligned: slide,0.59,248,66
+4,PIK3CA mutation,fused raw: all five concatenated,0.72875,248,66
+4,PIK3CA mutation,fused aligned: all five concatenated,0.6012500000000001,248,66
+4,PIK3CA mutation,fused aligned: one mean vector (all),0.525,248,66
+4,PIK3CA mutation,fused aligned: one mean vector (omics),0.5575,248,66
+4,PIK3CA mutation,clinical sentence (reference),0.6675,248,66
+4,PIK3CA mutation,ladder raw: gene,0.575,248,66
+4,PIK3CA mutation,ladder aligned: gene,0.5800000000000001,248,66
+4,PIK3CA mutation,ladder raw: gene + meth,0.6525,248,66
+4,PIK3CA mutation,ladder aligned: gene + meth,0.5662499999999999,248,66
+4,PIK3CA mutation,ladder raw: gene + meth + mirna,0.6025,248,66
+4,PIK3CA mutation,ladder aligned: gene + meth + mirna,0.5125000000000001,248,66
+4,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa,0.63,248,66
+4,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa,0.5275000000000001,248,66
+4,PIK3CA mutation,ladder raw: gene + meth + mirna + rppa + slide,0.72875,248,66
+4,PIK3CA mutation,ladder aligned: gene + meth + mirna + rppa + slide,0.6012500000000001,248,66
+4,PIK3CA mutation,CONTROL shuffled labels: single raw: gene,0.6537499999999999,248,66
+4,PIK3CA mutation,CONTROL shuffled labels: fused aligned: all five concatenated,0.41625,248,66
+4,PIK3CA mutation,CONTROL shuffled labels: fused raw: all five concatenated,0.41124999999999995,248,66
+4,CDKN2A deletion,single raw: gene,0.8621031746031746,246,64
+4,CDKN2A deletion,single raw: meth,0.8621031746031746,246,64
+4,CDKN2A deletion,single raw: mirna,0.6656746031746031,246,64
+4,CDKN2A deletion,single raw: rppa,0.7787698412698413,246,64
+4,CDKN2A deletion,single raw: slide,0.38888888888888884,246,64
+4,CDKN2A deletion,single aligned: gene,0.8115079365079365,246,64
+4,CDKN2A deletion,single aligned: meth,0.7926587301587301,246,64
+4,CDKN2A deletion,single aligned: mirna,0.5992063492063492,246,64
+4,CDKN2A deletion,single aligned: rppa,0.7172619047619048,246,64
+4,CDKN2A deletion,single aligned: slide,0.4712301587301587,246,64
+4,CDKN2A deletion,fused raw: all five concatenated,0.822420634920635,246,64
+4,CDKN2A deletion,fused aligned: all five concatenated,0.8065476190476191,246,64
+4,CDKN2A deletion,fused aligned: one mean vector (all),0.7291666666666666,246,64
+4,CDKN2A deletion,fused aligned: one mean vector (omics),0.7916666666666667,246,64
+4,CDKN2A deletion,clinical sentence (reference),0.4811507936507936,246,64
+4,CDKN2A deletion,ladder raw: gene,0.8621031746031746,246,64
+4,CDKN2A deletion,ladder aligned: gene,0.8115079365079365,246,64
+4,CDKN2A deletion,ladder raw: gene + meth,0.8978174603174603,246,64
+4,CDKN2A deletion,ladder aligned: gene + meth,0.8402777777777778,246,64
+4,CDKN2A deletion,ladder raw: gene + meth + mirna,0.8472222222222222,246,64
+4,CDKN2A deletion,ladder aligned: gene + meth + mirna,0.7688492063492064,246,64
+4,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa,0.8412698412698413,246,64
+4,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa,0.7926587301587301,246,64
+4,CDKN2A deletion,ladder raw: gene + meth + mirna + rppa + slide,0.822420634920635,246,64
+4,CDKN2A deletion,ladder aligned: gene + meth + mirna + rppa + slide,0.8065476190476191,246,64
+4,CDKN2A deletion,CONTROL shuffled labels: single raw: gene,0.5009920634920635,246,64
+4,CDKN2A deletion,CONTROL shuffled labels: fused aligned: all five concatenated,0.5515873015873016,246,64
+4,CDKN2A deletion,CONTROL shuffled labels: fused raw: all five concatenated,0.5882936507936508,246,64
+4,E2F3 amplification,single raw: gene,0.9849170437405731,246,64
+4,E2F3 amplification,single raw: meth,0.9381598793363499,246,64
+4,E2F3 amplification,single raw: mirna,0.7496229260935144,246,64
+4,E2F3 amplification,single raw: rppa,0.8174962292609351,246,64
+4,E2F3 amplification,single raw: slide,0.5173453996983408,246,64
+4,E2F3 amplification,single aligned: gene,0.9532428355957767,246,64
+4,E2F3 amplification,single aligned: meth,0.9411764705882353,246,64
+4,E2F3 amplification,single aligned: mirna,0.7435897435897436,246,64
+4,E2F3 amplification,single aligned: rppa,0.7330316742081449,246,64
+4,E2F3 amplification,single aligned: slide,0.6093514328808447,246,64
+4,E2F3 amplification,fused raw: all five concatenated,0.9230769230769231,246,64
+4,E2F3 amplification,fused aligned: all five concatenated,0.9366515837104072,246,64
+4,E2F3 amplification,fused aligned: one mean vector (all),0.9245852187028658,246,64
+4,E2F3 amplification,fused aligned: one mean vector (omics),0.9547511312217194,246,64
+4,E2F3 amplification,clinical sentence (reference),0.5384615384615384,246,64
+4,E2F3 amplification,ladder raw: gene,0.9849170437405731,246,64
+4,E2F3 amplification,ladder aligned: gene,0.9532428355957767,246,64
+4,E2F3 amplification,ladder raw: gene + meth,0.9819004524886878,246,64
+4,E2F3 amplification,ladder aligned: gene + meth,0.9577677224736049,246,64
+4,E2F3 amplification,ladder raw: gene + meth + mirna,0.9668174962292608,246,64
+4,E2F3 amplification,ladder aligned: gene + meth + mirna,0.9622926093514328,246,64
+4,E2F3 amplification,ladder raw: gene + meth + mirna + rppa,0.9592760180995474,246,64
+4,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa,0.9457013574660633,246,64
+4,E2F3 amplification,ladder raw: gene + meth + mirna + rppa + slide,0.9230769230769231,246,64
+4,E2F3 amplification,ladder aligned: gene + meth + mirna + rppa + slide,0.9366515837104072,246,64
+4,E2F3 amplification,CONTROL shuffled labels: single raw: gene,0.4434389140271493,246,64
+4,E2F3 amplification,CONTROL shuffled labels: fused aligned: all five concatenated,0.47360482654600305,246,64
+4,E2F3 amplification,CONTROL shuffled labels: fused raw: all five concatenated,0.473604826546003,246,64

@@ -1,0 +1,74 @@
+{
+  "macro_lift_aligned": 0.3007698925250195,
+  "macro_lift_aligned_ci": [
+    0.1559487519142249,
+    0.3770870718819533
+  ],
+  "macro_dropped": 0,
+  "micro": {
+    "aligned": 0.45478592972100884,
+    "shuffled": 0.31149677055596275,
+    "random_neighbours": -0.10366683506312085,
+    "raw": 0.429781501284041
+  },
+  "micro_ci": {
+    "aligned": [
+      0.36766780183067843,
+      0.5210906751201617
+    ],
+    "shuffled": [
+      0.15921615589240834,
+      0.4639723217773135
+    ],
+    "random_neighbours": [
+      -0.18955314397834333,
+      -0.029142294695248153
+    ],
+    "raw": [
+      0.3314730375013513,
+      0.52524078896567
+    ]
+  },
+  "micro_dropped": {
+    "aligned": 0,
+    "shuffled": 0,
+    "random_neighbours": 0,
+    "raw": 0
+  },
+  "calls": {
+    "aligned": 423,
+    "shuffled": 132,
+    "random_neighbours": 73,
+    "raw": 325
+  },
+  "diff_micro_vs_shuffled": 0.1432891591650461,
+  "diff_micro_vs_shuffled_ci": [
+    0.019557044279096866,
+    0.25853281852479126
+  ],
+  "diff_dropped": 0,
+  "diff_micro_vs_raw": 0.025004428436967818,
+  "diff_micro_vs_raw_ci": [
+    -0.0614242344683028,
+    0.10717492553170904
+  ],
+  "coverage_curve": {
+    "0.05": {
+      "coverage": 0.10123420511313547,
+      "micro_precision": 0.6022727272727273,
+      "calls": 264
+    },
+    "0.1": {
+      "coverage": 0.149920658242727,
+      "micro_precision": 0.5650118203309693,
+      "calls": 423
+    },
+    "0.2": {
+      "coverage": 0.22096973258889213,
+      "micro_precision": 0.521680216802168,
+      "calls": 738
+    }
+  },
+  "L1": false,
+  "L2": true
+}

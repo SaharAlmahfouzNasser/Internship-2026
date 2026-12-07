@@ -1,0 +1,71 @@
+{
+ "script_md5": "c66ef6834fa9d420427c240f21532f34",
+ "written": "2026-11-30 10:57:55",
+ "tcga_patients": 382,
+ "tcga_hospitals": 33,
+ "chimera_patients": 173,
+ "chimera_groups": {
+  "3A": 125,
+  "3B": 48
+ },
+ "genes": {
+  "tcga_rsem_genes": 20144,
+  "chimera_genes": 19359,
+  "shared_protein_coding": 17787,
+  "used": 2000
+ },
+ "chimera_rna_units_note": "log2 scale with floor; per-sample min/median/max summarized below",
+ "chimera_rna_units": {
+  "min": {
+   "count": 173.0,
+   "mean": 4.173,
+   "std": 0.774,
+   "min": 3.695,
+   "25%": 3.695,
+   "50%": 3.695,
+   "75%": 5.418,
+   "max": 5.418
+  },
+  "50%": {
+   "count": 173.0,
+   "mean": 7.823,
+   "std": 0.43,
+   "min": 5.418,
+   "25%": 7.619,
+   "50%": 7.674,
+   "75%": 8.092,
+   "max": 8.976
+  },
+  "max": {
+   "count": 173.0,
+   "mean": 16.414,
+   "std": 1.196,
+   "min": 14.642,
+   "25%": 15.547,
+   "50%": 16.133,
+   "75%": 17.038,
+   "max": 21.203
+  }
+ },
+ "settings": {
+  "tcga_centering": "hospital (TU.site_center, min 5) then z-score",
+  "chimera_centering": "within 3A and 3B then z-score (transductive)",
+  "pca": 64,
+  "pca_fit": "TCGA only",
+  "heads": "direct contrastive (A.train_direct, dim 64)",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "pool": 20,
+  "draws": 200,
+  "k": 5,
+  "permutations": 20,
+  "bootstrap": 2000,
+  "primary": "new_keep - old_uni, diagnostic arm, both directions"
+ },
+ "gene_list_md5": "aa25b79f631cc1874fc0ab433900de04"
+}

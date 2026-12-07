@@ -1,0 +1,9 @@
+cohort,pair,method,pool,top5,lift
+CPTAC-LUAD,gene|slide,comm,20,0.562,2.247
+CPTAC-LUAD,gene|slide,comm,large,0.401,3.292
+CPTAC-LUAD,gene|slide,direct,20,0.779,3.118
+CPTAC-LUAD,gene|slide,direct,large,0.633,5.188
+TCGA-BLCA,gene|slide_frozen,comm,20,0.633,2.531
+TCGA-BLCA,gene|slide_frozen,comm,large,0.336,5.068
+TCGA-BLCA,gene|slide_frozen,direct,20,0.914,3.656
+TCGA-BLCA,gene|slide_frozen,direct,large,0.737,11.116

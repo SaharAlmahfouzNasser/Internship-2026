@@ -1,0 +1,74 @@
+{
+ "cohort": "htmcp",
+ "n_patients": 123,
+ "hospitals": 1,
+ "features": [
+  "cna: PIK3CA amplification",
+  "cna: TERC amplification",
+  "cna: YAP1 amplification",
+  "cna: CD274 amplification",
+  "cna: ERBB2 amplification",
+  "cna: MYC amplification",
+  "dclin: FIGO III-IV",
+  "dclin: grade G3",
+  "demo: age >= 50"
+ ],
+ "counts": {
+  "cna": 6,
+  "dclin": 2,
+  "demo": 1
+ },
+ "evaluable": true,
+ "code_sha256": "7bea6855e2508e00eb3fd8329eea6a49b97ca83924d2a817a1d52fe5ddb030eb",
+ "smoke": false,
+ "random": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": 0.030675064047965613,
+   "lo": -0.05932249219546234,
+   "hi": 0.11677685939924098,
+   "mol": 0.032548366797279134,
+   "clin": 0.0018733027493135213
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": -0.013875598645375306,
+   "lo": -0.07414796077492003,
+   "hi": 0.05196836027057215,
+   "mol": -0.00781666401501214,
+   "clin": 0.006058934630363166
+  },
+  "same_hospital_ratio": 1.0,
+  "lift_by_group": {
+   "cna": {
+    "edges": 0.9767316979435882,
+    "nonedges": 0.9704453761045403
+   },
+   "dclin": {
+    "edges": 1.0033375837737548,
+    "nonedges": 0.9729022617104678
+   },
+   "demo": {
+    "edges": 0.9568001886620456,
+    "nonedges": 0.9344203221362362
+   }
+  }
+ },
+ "primary_scheme": "random",
+ "primary_holds": false,
+ "M4": {
+  "gene+meth": 0.694,
+  "gene+meth+mirna": 0.792,
+  "gene+mirna": 0.7,
+  "gene+slide": 0.691,
+  "gene+slide+meth": 0.794,
+  "gene+slide+meth+mirna": 1.0,
+  "gene+slide+mirna": 0.782,
+  "slide": 0.437
+ },
+ "M3": {
+  "median_own": 0.3119402013145673,
+  "null_median": 0.02837728059155615,
+  "null_95": 0.7744835389270702,
+  "passes": false,
+  "n_pairs": 490
+ }
+}

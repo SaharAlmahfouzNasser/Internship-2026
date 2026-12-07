@@ -1,0 +1,188 @@
+node,resolves_to
+cervical cancer||Disease,Cervical cancer||Disease
+carcinoma||Disease,Carcinoma||Disease
+Barrett’s esophagus||Disease,Barrett’s Esophagus||Disease
+Prostate cancer||Disease,prostate cancer||Disease
+Swin Transformer||Model,Swin transformer||Model
+Hematuria||Symptom,hematuria||Symptom
+Steroids||Chemical,steroids||Chemical
+pheochromocytoma||Disease,Pheochromocytoma||Disease
+nephrogenic systemic fibrosis||Disease,Nephrogenic Systemic Fibrosis||Disease
+Thiazide diuretics||Drug,thiazide diuretics||Drug
+Erectile Dysfunction||Disease,erectile dysfunction||Disease
+Dorsal Nerve||Nerve,dorsal nerve||Nerve
+erectile dysfunction (ED)||Disease,Erectile dysfunction (ED)||Disease
+hyperprolactinemia||Disease,Hyperprolactinemia||Disease
+Trazodone||Drug,trazodone||Drug
+Alprostadil||Drug,alprostadil||Drug
+etilefrine||Drug,Etilefrine||Drug
+Ketoconazole||Drug,ketoconazole||Drug
+Sildenafil||Drug,sildenafil||Drug
+Premature Ejaculation||Syndrome,premature ejaculation||Syndrome
+dapoxetine||Drug,Dapoxetine||Drug
+Lifelong PE||Disease,lifelong PE||Disease
+Paroxetine||Drug,paroxetine||Drug
+Alfuzosin||Drug,alfuzosin||Drug
+Premature ejaculation||Syndrome,premature ejaculation||Syndrome
+TGF- β||Chemical,TGF-β||Chemical
+TGF-β||Chemical,TGF- β||Chemical
+Pentoxifylline||Drug,pentoxifylline||Drug
+Verapamil||Drug,verapamil||Drug
+Nicardipine||Drug,nicardipine||Drug
+Penile traction||Process,penile traction||Process
+vitamin E||Drug,Vitamin E||Drug
+seminoma||Disease,Seminoma||Disease
+Cryptorchidism||Symptom,cryptorchidism||Symptom
+choriocarcinoma||Disease,Choriocarcinoma||Disease
+induction chemotherapy||Drug,Induction chemotherapy||Drug
+Adjuvant chemotherapy||Drug,adjuvant chemotherapy||Drug
+Induction chemotherapy||Drug,induction chemotherapy||Drug
+carboplatin||Drug,Carboplatin||Drug
+Cisplatin-based chemotherapy||Drug,cisplatin-based chemotherapy||Drug
+Sarcomas||Disease,sarcomas||Disease
+human herpesvirus 8||Virus,Human herpesvirus 8||Virus
+human papillomavirus||Virus,Human papillomavirus||Virus
+Histamine||Chemical,histamine||Chemical
+Capsaicin||Chemical,capsaicin||Chemical
+indomethacin||Drug,Indomethacin||Drug
+hyponatremia||Disease,Hyponatremia||Disease
+Renovascular hypertension||Disease,renovascular hypertension||Disease
+epidermal growth factor||Chemical,Epidermal growth factor||Chemical
+Hyperuricosuria||Disease,hyperuricosuria||Disease
+allopurinol||Drug,Allopurinol||Drug
+hypocitraturia||Symptom,Hypocitraturia||Symptom
+Sirolimus||Drug,sirolimus||Drug
+c- MET proto-oncogene||Gene,c-MET proto-oncogene||Gene
+Chromophobe RCC||Disease,chromophobe RCC||Disease
+Renal medullary carcinoma||Disease,renal medullary carcinoma||Disease
+collecting duct carcinoma||Disease,Collecting duct carcinoma||Disease
+nephron-sparing surgery||Process,Nephron-sparing surgery||Process
+Cryoablation||Method,cryoablation||Method
+Congenital Adrenal Hyperplasia||Disease,congenital adrenal hyperplasia||Disease
+laparoscopic adrenalectomy||Method,Laparoscopic adrenalectomy||Method
+Tolterodine||Drug,tolterodine||Drug
+Detrusor Overactivity||Process,Detrusor overactivity||Process
+Overactive bladder syndrome||Syndrome,overactive bladder syndrome||Syndrome
+detrusor overactivity||Process,Detrusor overactivity||Process
+desmopressin||Drug,Desmopressin||Drug
+Propiverine||Drug,propiverine||Drug
+Flavoxate||Drug,flavoxate||Drug
+OnabotulinumtoxinA||Drug,onabotulinumtoxinA||Drug
+resiniferatoxin||Chemical,Resiniferatoxin||Chemical
+electrical stimulation||Process,Electrical stimulation||Process
+urethral diverticula||Disease,Urethral diverticula||Disease
+Doxorubicin||Drug,doxorubicin||Drug
+FGF-10||Gene,Fgf-10||Gene
+Prostate-specific antigen||Protein,prostate-specific antigen||Protein
+dutasteride||Drug,Dutasteride||Drug
+Statin use||Drug,statin use||Drug
+circulating tumor cells||Cell,Circulating tumor cells||Cell
+Goserelin||Drug,goserelin||Drug
+cyproterone acetate||Drug,Cyproterone acetate||Drug
+Enzalutamide||Drug,enzalutamide||Drug
+calcium and vitamin D supplementation||Chemical,Calcium and vitamin D supplementation||Chemical
+Denosumab||Drug,denosumab||Drug
+Spry1||Gene,SPRY1||Gene
+Bmp4||Gene,BMP4||Gene
+WT1||Gene,Wt1||Gene
+WNT4||Gene,Wnt4||Gene
+Sry||Gene,SRY||Gene
+Insl3||Gene,INSL3||Gene
+oligohydramnios||Symptom,Oligohydramnios||Symptom
+Congenital hepatic fibrosis||Disease,congenital hepatic fibrosis||Disease
+Ureterocele||Disease,ureterocele||Disease
+Hydroxyzine||Drug,hydroxyzine||Drug
+Montelukast||Drug,montelukast||Drug
+acquired immunodeficiency syndrome||Syndrome,Acquired immunodeficiency syndrome||Syndrome
+(−)-gochnatiolide B||Chemical,(−)-Gochnatiolide B||Chemical
+Neoplastic epithelial cells||CellType,neoplastic epithelial cells||CellType
+durvalumab||Drug,Durvalumab||Drug
+TIL regional fraction||Process,TIL Regional Fraction||Process
+Gene groups||Gene,gene groups||Gene
+Methyltestosterone||Drug,methyltestosterone||Drug
+uveal melanoma||Disease,Uveal melanoma||Disease
+EpCAM||Gene,EPCAM||Gene
+efferocytosis||Process,Efferocytosis||Process
+astragaloside IV||Compound,Astragaloside IV||Compound
+Etoricoxib||Drug,etoricoxib||Drug
+Periodate-oxidized adenosine||Chemical,periodate-oxidized adenosine||Chemical
+Mucinous cystic tumors||Disease,mucinous cystic tumors||Disease
+neonatal septicemia||Disease,Neonatal septicemia||Disease
+Hub Genes||Gene,hub genes||Gene
+Kienböck's disease||Disease,Kienbock's disease||Disease
+glypican-3||Protein,Glypican-3||Protein
+Vps34||Protein,VPS34||Protein
+Phenformin||Drug,phenformin||Drug
+maraviroc||Drug,Maraviroc||Drug
+Diabetes mellitus (DM)||Disease,diabetes mellitus (DM)||Disease
+total CTC||Cell,total CtC||Cell
+aggressive MCL||Disease,Aggressive MCL||Disease
+non-segmental vitiligo||Disease,Non-segmental vitiligo||Disease
+Endophthalmitis||Disease,endophthalmitis||Disease
+histological differentiation||Process,Histological differentiation||Process
+Capecitabine||Drug,capecitabine||Drug
+Head and Neck Squamous Cell Carcinoma (HNSC)||Disease,head and neck squamous cell carcinoma (HNSC)||Disease
+Liver Hepatocellular Carcinoma (LIHC)||Disease,liver hepatocellular carcinoma (LIHC)||Disease
+Skin Cutaneous Melanoma (SKCM)||Disease,skin cutaneous melanoma (SKCM)||Disease
+Thyroid Carcinoma (THCA)||Disease,thyroid carcinoma (THCA)||Disease
+Tissue stem cells||CellType,tissue stem cells||CellType
+Tislelizumab plus chemotherapy||Drug,tislelizumab plus chemotherapy||Drug
+secukinumab||Drug,Secukinumab||Drug
+guselkumab||Drug,Guselkumab||Drug
+Ixekizumab||Drug,ixekizumab||Drug
+Secukinumab||Drug,secukinumab||Drug
+Guselkumab||Drug,guselkumab||Drug
+intraperitoneal neutrophils||Cell,Intraperitoneal neutrophils||Cell
+Prostatic urethral involvement (PUI)||Symptom,prostatic urethral involvement (PUI)||Symptom
+cMyc||Gene,Cmyc||Gene
+gastric signet ring cell carcinoma||Disease,Gastric signet ring cell carcinoma||Disease
+dietary acid load||Chemical,Dietary acid load||Chemical
+Docosapentaenoic acid (22n-6)||Metabolite,docosapentaenoic acid (22n-6)||Metabolite
+eosinophilic inflammation||Process,Eosinophilic inflammation||Process
+Somnolence||Symptom,somnolence||Symptom
+Eomes||Gene,EOMES||Gene
+GFI1ΔCD8 CD8+ T cells||Cell,GFI1ΔCD8 CD8+ T cells||Cell
+P14 CD8+ T cells||Cell,P14 CD8+ T cells||Cell
+P14 T cells||Cell,P14 T cells||Cell
+glofitamab||Drug,Glofitamab||Drug
+glycerol kinase (GK)||Protein,Glycerol kinase (GK)||Protein
+hinokiflavone||Chemical,Hinokiflavone||Chemical
+Cortactin||Protein,cortactin||Protein
+ITK||Gene,Itk||Gene
+Fatty acid synthase||Protein,fatty acid synthase||Protein
+lactylation||Process,Lactylation||Process
+Lurbinectedin||Drug,lurbinectedin||Drug
+Belantamab Mafodotin||Drug,belantamab mafodotin||Drug
+ephrin-A1||Protein,Ephrin-A1||Protein
+Intermittent Fasting||Process,Intermittent fasting||Process
+Nkg7||Gene,NKG7||Gene
+Gastric Cancer Mesenchymal Stem Cells||Cell,Gastric cancer mesenchymal stem cells||Cell
+Orlistat||Drug,orlistat||Drug
+lactobacillus||Species,Lactobacillus||Species
+β-hydroxy-β-methylbutyrate||Metabolite,β-Hydroxy-β-methylbutyrate||Metabolite
+Anlotinib hydrochloride||Drug,anlotinib hydrochloride||Drug
+CXCL10 + macrophages||CellType,CXCL10+ macrophages||CellType
+BMAL1||Gene,Bmal1||Gene
+nestin||Protein,Nestin||Protein
+age||RiskFactor,Age||RiskFactor
+resveratrol||Chemical,Resveratrol||Chemical
+methazolamide||Drug,Methazolamide||Drug
+Piwil2||Gene,PIWIL2||Gene
+probiotics||Drug,Probiotics||Drug
+non-Hispanic whites||Species,Non-Hispanic whites||Species
+gingival index||Measurement,Gingival Index||Measurement
+Lymphovascular invasion (LVI)||Process,lymphovascular invasion (LVI)||Process
+Invasive micropapillary carcinoma (IMPC)||Disease,invasive micropapillary carcinoma (IMPC)||Disease
+Bcor||Gene,BCOR||Gene
+EBV+ DLBCL||Disease,EBV+DLBCL||Disease
+TRIM28||Gene,Trim28||Gene
+Trim28-/-CD8+ T cells||Cell,Trim28-/-CD8+T cells||Cell
+ezrin||Protein,Ezrin||Protein
+Peri-epithelial lymphocytes||Cell,peri-epithelial lymphocytes||Cell
+urinary Atyp.C||Metabolite,Urinary Atyp.C||Metabolite
+Astragalus injection||Drug,astragalus injection||Drug
+Ambroxol hydrochloride||Drug,ambroxol hydrochloride||Drug
+ticagrelor||Drug,Ticagrelor||Drug
+TDP- 43||Gene,TDP-43||Gene
+TDP-43||Protein,TDP- 43||Protein
+Homologous recombination deficiency||Disease,Homologous Recombination Deficiency||Disease

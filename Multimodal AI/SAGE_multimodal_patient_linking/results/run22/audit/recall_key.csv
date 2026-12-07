@@ -1,0 +1,61 @@
+item,entity,mapped_nodes
+R000,TP53,TP53||Gene | p53||Protein | p53||Gene | TP53 mutation||Mutation | mutant p53||Protein
+R001,CD274,PD-L1||Protein | CD274||Gene | B7-H1||Protein | PDL1||Protein | PD-L1||Transcript | CD274||Transcript
+R002,ERBB2,ERBB2||Gene | HER2||Gene | ERBB2||Protein | ERBB2 mutation||Mutation
+R003,CDKN2A,CDKN2A||Gene | p16||Protein | Homozygous deletion of CDKN2A||Mutation
+R004,CDKN1A,p21||Protein
+R005,RB1,RB1||Protein
+R006,FGFR3,FGFR3||Gene | FGFR-3||Gene | FGFR3||Protein | FGFR-3 mutations||Gene
+R007,KDM6A,Kdm6a||Gene
+R008,PIK3CA,PIK3CA||Gene | PI3Kalpha||Protein
+R009,MYC,MYC||Gene | Cmyc||Gene | cMyc||Gene
+R010,CCND1,CCND1||Gene | cyclin D1||Protein
+R011,E2F3,E2F3||Gene
+R012,MDM2,MDM2||Gene | MDM2 amplification||Mutation
+R013,PPARG,PPARG||Gene | PPAR-γ||Protein
+R014,GATA3,Gata3||Gene
+R015,KRT5,KRT5||Gene | CK5||Protein
+R016,beta-Catenin,beta-catenin||Protein
+R017,E-Cadherin,E-cadherin||Protein | CDH1||Gene
+R018,hsa-mir-200c,miR-200 family||Gene
+R019,hsa-mir-205,
+U020,AMPK_alpha,
+U021,Paxillin,
+U022,hsa-mir-203a,
+U023,hsa-mir-517a,
+U024,hsa-mir-375,
+U025,ERCC1,
+U026,KMT2D,KMT2D mutation||Mutation
+U027,GAB2,
+U028,Raptor,
+U029,Dvl3,
+U030,Smac,
+U031,ADAR1,
+U032,Collagen_VI,
+U033,hsa-mir-517b,
+U034,ASXL2,
+U035,Mre11,
+U036,p70S6K_pT389,
+U037,hsa-mir-196a-1,
+U038,A-Raf,
+U039,hsa-mir-203b,
+U040,PKC-alpha,
+U041,hsa-mir-224,
+U042,DJ-1,
+U043,PEA15_pS116,
+U044,PEA15,
+U045,IRF-1,
+U046,hsa-mir-944,
+U047,S6_pS240_S244,
+U048,S6,
+U049,C-Raf,
+U050,Rab25,
+U051,hsa-mir-934,
+U052,BRD4,
+U053,Stathmin,
+U054,Transglutaminase,
+U055,MEK1,
+U056,Bcl2A1,
+U057,hsa-mir-196a-2,
+U058,hsa-mir-767,
+U059,hsa-mir-20b,

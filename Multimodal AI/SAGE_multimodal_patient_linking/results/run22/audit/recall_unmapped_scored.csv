@@ -1,0 +1,41 @@
+item,entity,mapped_nodes,true_nodes,note,extra_true_nodes,primary,missed,truth
+U020,AMPK_alpha,,AMPKα1||Protein,,,,True,AMPKα1||Protein
+U021,Paxillin,,none,no candidates,,,False,
+U022,hsa-mir-203a,,none,no candidates,,,False,
+U023,hsa-mir-517a,,none,no candidates,,,False,
+U024,hsa-mir-375,,none,no candidates,,,False,
+U025,ERCC1,,ERCC1 isoform expression||Gene,,,,True,ERCC1 isoform expression||Gene
+U026,KMT2D,KMT2D mutation||Mutation,KMT2D mutation||Mutation,,,,True,KMT2D mutation||Mutation
+U027,GAB2,,none,no candidates,,,False,
+U028,Raptor,,none,no candidates,,,False,
+U029,Dvl3,,none,no candidates,,,False,
+U030,Smac,,none,only composite apoptosis-protein node,,,False,
+U031,ADAR1,,none,no candidates,,,False,
+U032,Collagen_VI,,none,no candidates,,,False,
+U033,hsa-mir-517b,,none,no candidates,,,False,
+U034,ASXL2,,none,no candidates,,,False,
+U035,Mre11,,none,no candidates,,,False,
+U036,p70S6K_pT389,,P70 S6 kinase protein||Protein,total-protein node for phospho antibody,S6K1||Protein,,True,P70 S6 kinase protein||Protein | S6K1||Protein
+U037,hsa-mir-196a-1,,none,miR-196a2 is the other precursor (mir-196a-2),,,False,
+U038,A-Raf,,none,no candidates,,,False,
+U039,hsa-mir-203b,,none,no candidates,,,False,
+U040,PKC-alpha,,none,no candidates,,,False,
+U041,hsa-mir-224,,none,no candidates,,,False,
+U042,DJ-1,,none,no candidates,,,False,
+U043,PEA15_pS116,,none,no candidates,,,False,
+U044,PEA15,,none,no candidates,,,False,
+U045,IRF-1,,none,no candidates,,,False,
+U046,hsa-mir-944,,none,no candidates,,,False,
+U047,S6_pS240_S244,,none,RPS6KA4 is a different kinase,pS6||Protein | ribosomal protein S6||Protein,,True,pS6||Protein | ribosomal protein S6||Protein
+U048,S6,,none,RPS6KA4 is a different kinase,ribosomal protein S6||Protein,,True,ribosomal protein S6||Protein
+U049,C-Raf,,none,no candidates,,,False,
+U050,Rab25,,Ras-related protein 25 (RAB25)||Protein,,,,True,Ras-related protein 25 (RAB25)||Protein
+U051,hsa-mir-934,,none,no candidates,,,False,
+U052,BRD4,,none,no candidates,,,False,
+U053,Stathmin,,none,no candidates,,,False,
+U054,Transglutaminase,,none,"transglutaminase 4 is TGM4, not TGM2",,,False,
+U055,MEK1,,none,no candidates,,,False,
+U056,Bcl2A1,,none,no candidates,,,False,
+U057,hsa-mir-196a-2,,miR-196a2 rs11614913||Gene | miR-196a2 rs11614913||Variant,SNP nodes of this precursor,miRNA-196a2 (rs11614913)||Gene | miRNA-196a2 rs11614913||Variant,,True,miR-196a2 rs11614913||Gene | miR-196a2 rs11614913||Variant | miRNA-196a2 (rs11614913)||Gene | miRNA-196a2 rs11614913||Variant
+U058,hsa-mir-767,,none,no candidates,,,False,
+U059,hsa-mir-20b,,none,no candidates,,,False,

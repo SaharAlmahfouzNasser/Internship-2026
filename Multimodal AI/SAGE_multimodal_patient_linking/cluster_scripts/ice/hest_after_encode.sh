@@ -1,0 +1,3 @@
+# when all 194 HEST sections are encoded: run the region analysis on ICE CPU
+until [ $(ls /path/to/ice_home/scratch/HEST/features/*.h5 2>/dev/null | wc -l) -ge 194 ]; do sleep 60; done
+sbatch -A cse -q coc-ice -p ice-cpu -N1 -c 8 --mem=64G -t 8:00:00 -J hest_region -o /path/to/ice_home/scratch/crosscohort/logs/%x_%j.out --wrap "export OMP_NUM_THREADS=8; cd /path/to/ice_home/scratch/sage_code; /path/to/ice_home/scratch/conda_envs/stain_enc/bin/python -u hest_region.py /path/to/ice_home/scratch/HEST/HEST_v1_3_0.csv /path/to/ice_home/scratch/HEST/data/st /path/to/ice_home/scratch/HEST/features /path/to/ice_home/scratch/crosscohort/hest_region"

@@ -1,0 +1,65 @@
+{
+ "precision": {
+  "ruled: primary exact/relation/curated": {
+   "n": 82,
+   "strict": [
+    0.951,
+    0.881,
+    0.981
+   ],
+   "lenient": [
+    0.988,
+    0.934,
+    0.998
+   ]
+  },
+  "all primaries": {
+   "n": 122,
+   "strict": [
+    0.656,
+    0.568,
+    0.734
+   ],
+   "lenient": [
+    0.992,
+    0.955,
+    0.999
+   ]
+  },
+  "all audited mappings": {
+   "n": 188,
+   "strict": [
+    0.676,
+    0.606,
+    0.738
+   ],
+   "lenient": [
+    0.995,
+    0.97,
+    0.999
+   ]
+  }
+ },
+ "accept_v1": false,
+ "rule": "Wilson 95% lower bound >= 0.90, ruled set, partial = wrong",
+ "recall": {
+  "headline_with_true_node": 18,
+  "headline_top_true_captured": [
+   0.944,
+   0.742,
+   0.99
+  ],
+  "headline_primary_is_true": [
+   1.0,
+   0.824,
+   1.0
+  ],
+  "headline_mean_share_of_true_nodes_captured": 0.591,
+  "unmapped_sampled": 40,
+  "unmapped_with_true_node": [
+   0.2,
+   0.105,
+   0.348
+  ]
+ }
+}

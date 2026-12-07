@@ -1,0 +1,13 @@
+encoder,arm,dims,hospital_probe,random_subset_probe,anti_probe,top5_hosp_site,bio_auc,bio_drop_vs_base,removes_hospital,keeps_biology,beats_random,works,scanner_probe,scanner_probe_base,scanner_chance
+keep_backbone,inv25,256,0.631,0.688,0.726,1.99,0.633,0.011,False,True,True,False,0.476,0.627,0.111
+keep_backbone,inv25+center,256,0.009,0.012,,1.25,0.619,-0.003,True,True,False,descriptive,0.209,0.258,0.111
+keep_backbone,inv50,512,0.686,0.705,0.729,2.03,0.64,0.004,False,True,False,False,0.538,0.627,0.111
+keep_backbone,inv50+center,512,0.013,0.014,,1.27,0.62,-0.004,True,True,False,descriptive,0.218,0.258,0.111
+keep_backbone,inv75,768,0.689,0.724,0.723,2.03,0.643,0.001,False,True,False,False,0.585,0.627,0.111
+keep_backbone,inv75+center,768,0.014,0.014,,1.28,0.619,-0.002,True,True,False,descriptive,0.238,0.258,0.111
+uni,inv25,256,0.688,0.765,0.759,2.05,0.626,-0.004,False,True,True,False,0.585,0.675,0.111
+uni,inv25+center,256,0.01,0.015,,1.23,0.6,0.002,True,True,False,descriptive,0.229,0.284,0.111
+uni,inv50,512,0.753,0.781,0.789,2.07,0.623,-0.001,False,True,False,False,0.652,0.675,0.111
+uni,inv50+center,512,0.015,0.017,,1.26,0.602,-0.0,True,True,False,descriptive,0.246,0.284,0.111
+uni,inv75,768,0.782,0.788,0.792,2.1,0.621,0.0,False,True,False,False,0.661,0.675,0.111
+uni,inv75+center,768,0.021,0.019,,1.31,0.602,-0.0,True,True,False,descriptive,0.267,0.284,0.111

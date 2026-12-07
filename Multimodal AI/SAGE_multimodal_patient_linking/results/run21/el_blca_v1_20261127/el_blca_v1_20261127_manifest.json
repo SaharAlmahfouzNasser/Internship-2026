@@ -1,0 +1,140 @@
+{
+  "version": "el_blca_v1_20261127",
+  "graph": "pg_blca_v1_20261127",
+  "built": "2026-11-27",
+  "rule": {
+    "q": 0.1,
+    "min_carriers": 3,
+    "test": "one-sided hypergeometric, own value hidden, BH within patient per family"
+  },
+  "extremes": {
+    "tails": [
+      0.05,
+      0.95
+    ],
+    "centring": "hospital",
+    "ecdf": "mid-rank",
+    "markers": {
+      "luminal": [
+        "KRT20",
+        "UPK1B",
+        "UPK2",
+        "UPK3A",
+        "GATA3",
+        "FOXA1",
+        "PPARG",
+        "FGFR3"
+      ],
+      "basal_squamous": [
+        "KRT5",
+        "KRT6A",
+        "KRT14",
+        "KRT16",
+        "CD44",
+        "DSC3"
+      ],
+      "neuroendocrine": [
+        "CHGA",
+        "SYP",
+        "ENO2"
+      ],
+      "immune_checkpoint": [
+        "CD274",
+        "PDCD1",
+        "CTLA4"
+      ]
+    },
+    "mirna": "50 most variable precursors",
+    "protein": "all RPPA antibodies"
+  },
+  "validation": {
+    "macro_lift_aligned": 0.3007698925250195,
+    "macro_lift_aligned_ci": [
+      0.1559487519142249,
+      0.3770870718819533
+    ],
+    "macro_dropped": 0,
+    "micro": {
+      "aligned": 0.45478592972100884,
+      "shuffled": 0.31149677055596275,
+      "random_neighbours": -0.10366683506312085,
+      "raw": 0.429781501284041
+    },
+    "micro_ci": {
+      "aligned": [
+        0.36766780183067843,
+        0.5210906751201617
+      ],
+      "shuffled": [
+        0.15921615589240834,
+        0.4639723217773135
+      ],
+      "random_neighbours": [
+        -0.18955314397834333,
+        -0.029142294695248153
+      ],
+      "raw": [
+        0.3314730375013513,
+        0.52524078896567
+      ]
+    },
+    "micro_dropped": {
+      "aligned": 0,
+      "shuffled": 0,
+      "random_neighbours": 0,
+      "raw": 0
+    },
+    "calls": {
+      "aligned": 423,
+      "shuffled": 132,
+      "random_neighbours": 73,
+      "raw": 325
+    },
+    "diff_micro_vs_shuffled": 0.1432891591650461,
+    "diff_micro_vs_shuffled_ci": [
+      0.019557044279096866,
+      0.25853281852479126
+    ],
+    "diff_dropped": 0,
+    "diff_micro_vs_raw": 0.025004428436967818,
+    "diff_micro_vs_raw_ci": [
+      -0.0614242344683028,
+      0.10717492553170904
+    ],
+    "coverage_curve": {
+      "0.05": {
+        "coverage": 0.10123420511313547,
+        "micro_precision": 0.6022727272727273,
+        "calls": 264
+      },
+      "0.1": {
+        "coverage": 0.149920658242727,
+        "micro_precision": 0.5650118203309693,
+        "calls": 423
+      },
+      "0.2": {
+        "coverage": 0.22096973258889213,
+        "micro_precision": 0.521680216802168,
+        "calls": 738
+      }
+    },
+    "L1": false,
+    "L2": true
+  },
+  "release": {
+    "patients": 411,
+    "patient_entity_edges": 16000,
+    "edges_non_input": 2686,
+    "edges_circular": 13314,
+    "hospital_concentrated_edges": 128,
+    "entities": 313,
+    "called_non_input": 176,
+    "patients_with_call_non_input": 95,
+    "called_circular": 1118
+  },
+  "code_sha256": {
+    "run21_entity_link.py": "fd84a968440fc20d6ffa374d697e9fcd987efbac17f34a3fc37ce194af6ea460",
+    "run20_patient_graph.py": "2512a6c55bd10dd71372d95edc5010edd1b14556379a85f6dcdbee5ec2ec9a80",
+    "run1_frozen_shared.py": "af46bc4d289afb4bfaa0f8d5e6d6f161f8a8bbaf1067699e3b3bd9f2479c7b55"
+  }
+}

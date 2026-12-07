@@ -1,0 +1,10 @@
+task,which,rep,mean_auc,folds_above_0_5,carries_signal
+stage,notebook 21 pick (raw: gene),raw: gene,0.569,12/15,True
+stage,best here,raw: mirna+slide,0.61,15/15,True
+stage,simplest within tol,raw: slide,0.603,15/15,True
+survival,notebook 21 pick (raw: gene),raw: gene,0.614,14/15,True
+survival,best here,raw: gene+mirna,0.628,14/15,True
+survival,simplest within tol,raw: gene+mirna,0.628,14/15,True
+recurrence,notebook 21 pick (raw: gene),raw: gene,0.609,12/15,True
+recurrence,best here,raw: mirna+text,0.676,15/15,True
+recurrence,simplest within tol,raw: mirna+text,0.676,15/15,True

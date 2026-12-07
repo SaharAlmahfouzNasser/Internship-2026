@@ -1,0 +1,25 @@
+k,contrast,mean,share,passes
+10,aligned_DX minus raw_gene_DX,-0.009222583185511888,0.4,False
+10,aligned_frozen minus raw_gene_frozen,0.028319235221166514,0.96,True
+10,aligned_frozen minus raw_gene,0.01143900140549667,0.8,False
+10,aligned_frozen minus gene_all_unreduced_3b,0.00586763485754918,0.68,False
+10,raw_gene_frozen minus raw_gene,-0.016880233815669846,0.2,False
+10,aligned_DX minus random,0.004624324217692455,0.56,False
+10,aligned_frozen minus random,0.029738946902717084,0.8,True
+10,raw_gene minus random,0.018299945497220412,0.8,False
+10,raw_gene_DX minus random,0.013846907403204343,0.64,False
+10,raw_gene_frozen minus random,0.0014197116815505683,0.6,False
+10,raw_frozen minus random,0.001292827317951546,0.64,False
+10,gene_all_unreduced_3b minus random,0.023871312045167903,0.84,True
+64,aligned_DX minus raw_gene_DX,-0.012723075979389145,0.36,False
+64,aligned_frozen minus raw_gene_frozen,-0.01319366978952083,0.4,False
+64,aligned_frozen minus raw_gene,0.03231388293959444,0.76,False
+64,aligned_frozen minus gene_all_unreduced_3b,-0.008541046980594009,0.4,False
+64,raw_gene_frozen minus raw_gene,0.04550755272911527,0.84,True
+64,aligned_DX minus random,0.01573214264190099,0.64,False
+64,aligned_frozen minus random,0.03416158403105118,0.68,False
+64,raw_gene minus random,0.0018477010914567415,0.48,False
+64,raw_gene_DX minus random,0.02845521862129013,0.72,False
+64,raw_gene_frozen minus random,0.04735525382057201,0.76,False
+64,raw_frozen minus random,0.037784977280863365,0.68,False
+64,gene_all_unreduced_3b minus random,0.04270263101164518,0.88,True

@@ -1,0 +1,65 @@
+item,entity,kg_node_id,tier,stratum,flag,is_primary,degree_choice,added_from_audit,rating,ortholog_flag,note,right_strict,right_lenient
+P000,GAPDH,GAPDH||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P001,PAI-1,PAI-1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P002,UPK1B,UPK1B||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P003,JNK2,JNK2||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P004,Rad51,RAD51||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P005,ACC1,Acetyl-CoA carboxylase-a (Acaca)||Gene,exact,protein_antibody|exact,,True,False,False,right,1,mouse-cased Acaca; ACC1=ACACA,True,True
+P006,ETS-1,ETS1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P007,eIF4G,EIF4G1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P008,PDCD4,PDCD4||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P009,TIGAR,TIGAR||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P010,P-Cadherin,CDH3||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P011,UPK3A,uroplakin III gene||Gene,exact,gene|exact,,True,True,False,right,0,,True,True
+P012,MSH6,MSH6||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P013,HER2,HER2 protein||Protein,exact,protein_antibody|exact,,True,True,False,right,0,,True,True
+P014,XRCC1,XRCC1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P015,TFRC,TFRC||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P016,ARID1A,ARID1A||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P017,PCNA,PCNA||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P018,MYH11,MYH11||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P019,CD44,CD44||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P020,XBP1,XBP1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P021,ENO2,neuron-specific enolase (NSE)||Protein,exact,gene|exact,,True,False,False,right,0,,True,True
+P022,MDM2,MDM2||Gene,exact,gene|exact,,True,True,False,right,0,,True,True
+P023,cIAP,BIRC2||Gene,exact,protein_antibody|exact,,True,False,False,right,0,cIAP antibody target BIRC2 (cIAP1); minor family ambiguity,True,True
+P024,DIRAS3,DIRAS3||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P025,VEGFR2,VEGFR-2 (Flk-1)||Receptor,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P026,UPK2,UPK2||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P027,Snail,Snail||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P028,LKB1,STK11||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P029,TSC1,TSC1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P030,KRT6A,KRT6A||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P031,c-Jun_pS73,p-c-Jun||Protein,phospho_exact,protein_antibody|phospho_exact,,True,True,False,right,0,,True,True
+P032,Caspase-3,CASP3||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P033,FAT1,FAT1||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P034,Ku80,Ku80||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P035,KRT16,KRT16||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P036,SYP,synaptophysin||Protein,exact,gene|exact,,True,False,False,right,0,,True,True
+P037,FOXA1,FOXA1||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P038,B-Raf,BRAF||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P039,Claudin-7,CLDN7||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P040,KRT14,KRT14||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P041,KDM6A,Kdm6a||Gene,exact,gene|exact,,True,False,False,right,1,mouse-cased Kdm6a,True,True
+P042,Rab25,Ras-related protein 25 (RAB25)||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P043,beta-Catenin,beta-catenin||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P044,Smad3,Smad3||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P045,E2F3,E2F3||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P046,hsa-mir-9-3,miR-93-5p||Gene,exact,mirna_precursor|exact,,True,True,False,wrong,0,"hsa-mir-9-3 is miR-9 precursor; node is miR-93-5p, a different miRNA",False,False
+P047,ERBB2,HER2 protein||Protein,exact,gene|exact,,True,True,False,right,0,,True,True
+P048,GATA3,Gata3||Gene,exact,protein_antibody|exact,,True,False,False,right,1,mouse-cased Gata3,True,True
+P049,Bap1-c-4,BAP1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P050,STAT3_pY705,pSTAT3||Protein,phospho_exact,protein_antibody|phospho_exact,,True,True,False,right,0,,True,True
+P051,Beclin,Beclin 1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P052,eIF4E,eIF4E||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P053,4E-BP1,4E-BP1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P054,Cyclin_E1,CCNE1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P055,14-3-3_epsilon,YWHAE||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P056,Cyclin_B1,cyclin B1||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P057,BRCA2,BRCA2||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P058,CDK1,CDK1||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P059,CD31,CD31||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P060,CD20,CD20||Protein,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P061,CREBBP,CREBBP||Gene,exact,gene|exact,,True,False,False,right,0,,True,True
+P062,Rad50,RAD50||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True
+P063,N-Ras,NRAS||Gene,exact,protein_antibody|exact,,True,False,False,right,0,,True,True

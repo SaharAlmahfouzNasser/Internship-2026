@@ -1,0 +1,314 @@
+entity,relations,n_patients,entity_type,entrez_id,genes,phospho,mirna_precursor,hgnc_id,aliases,kg_node_id,genes_corrected,kg_primary_tier,kg_primary_degree,kg_equivalent_nodes,kg_relation_nodes,non_input,nearest_kg_name_if_unmapped,nearest_similarity
+14-3-3_beta,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YWHAB,False,False,,,,YWHAB,,,,,False,YWHAE||Gene,0.5
+14-3-3_epsilon,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YWHAE,False,False,,,YWHAE||Gene,YWHAE,exact,2.0,,,False,,
+14-3-3_zeta,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YWHAZ,False,False,,,,YWHAZ,,,,,False,YWHAE||Gene,0.5
+4E-BP1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4EBP1,False,False,,,4E-BP1||Protein,EIF4EBP1,exact,1.0,,,False,,
+4E-BP1_pS65,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4EBP1,True,False,,,4E-BP1||Protein,EIF4EBP1,phospho_to_total,1.0,,,False,,
+4E-BP1_pT37_T46,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4EBP1,True,False,,,4E-BP1||Protein,EIF4EBP1,phospho_to_total,1.0,,,False,,
+4E-BP1_pT70,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4EBP1,True,False,,,4E-BP1||Protein,EIF4EBP1,phospho_to_total,1.0,,,False,,
+53BP1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TP53BP1,False,False,,,53BP1||Protein,TP53BP1,exact,10.0,,,False,,
+A-Raf,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ARAF,False,False,,,,ARAF,,,,,False,ARAP1||Gene,0.38
+A-Raf_pS299,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ARAF,True,False,,,,ARAF,,,,,False,ARAP1||Gene,0.38
+ACC1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ACACA,False,False,,,,ACACA,,,,,False,ACAN||Gene,0.43
+ACC_pS79,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ACACA ACACB,True,False,,,,ACACA ACACB,,,,,False,ACAN||Gene,0.43
+ACVRL1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,94.0,ACVRL1,False,False,,,,ACVRL1,,,,,False,ACSL1||Gene,0.3
+ADAR1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ADAR,False,False,,,,ADAR,,,,,False,AR||Receptor,0.33
+AMPK_alpha,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKAA1,False,False,,,,PRKAA1,,,,,False,AMPKα1||Protein,0.75
+AMPK_pT172,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKAA1,True,False,,,AMPK||Protein,PRKAA1,phospho_to_total,9.0,AMPK||Gene,,False,,
+AR,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,367.0,AR,False,False,,,AR||Protein,AR,exact,29.0,AR||Receptor | androgen receptor||Protein,,False,,
+ARID1A,has_mutation high_expression_in_cohort high_protein_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort low_protein_in_cohort,173,protein_antibody,8289.0,ARID1A,False,False,,,ARID1A||Gene,ARID1A,exact,11.0,,,True,,
+ASNS,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,440.0,ASNS,False,False,,,,ASNS,,,,,False,Asef||Protein,0.25
+ASXL2,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,111,gene,55252.0,ASXL2,False,False,,,,ASXL2,,,,,True,Asef||Protein,0.22
+ATM,has_mutation high_expression_in_cohort high_protein_in_cohort low_expression_in_cohort low_protein_in_cohort,112,protein_antibody,472.0,ATM,False,False,,,ATM||Gene,ATM,exact,13.0,ATM||Protein,,True,,
+Acetyl-a-Tubulin-Lys40,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TUBA1B,False,False,,,,TUBA1B,,,,,False,TUBA1C||Gene,0.56
+Akt,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,AKT1 AKT2 AKT3,False,False,,,Akt||Protein,AKT1 AKT2 AKT3,family_partial,18.0,AKT1||Gene,,False,,
+Akt_pS473,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,AKT1 AKT2 AKT3,True,False,,,Akt||Protein,AKT1 AKT2 AKT3,phospho_to_total,18.0,AKT1||Gene,,False,,
+Akt_pT308,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,AKT1 AKT2 AKT3,True,False,,,Akt||Protein,AKT1 AKT2 AKT3,phospho_to_total,18.0,AKT1||Gene,,False,,
+Annexin-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ANXA1,False,False,,,Anxa1||Gene,ANXA1,exact,5.0,annexin A1||Protein,,False,,
+Annexin_VII,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ANXA7,False,False,,,,ANXA7,,,,,False,annexin V||Protein,0.67
+B-Raf,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BRAF,False,False,,,BRAF||Gene,BRAF,exact,67.0,,,False,,
+B-Raf_pS445,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BRAF,True,False,,,BRAF||Gene,BRAF,phospho_to_total,67.0,,,False,,
+BRCA2,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,109,gene,675.0,BRCA2,False,False,,,BRCA2||Gene,BRCA2,exact,26.0,,BRCA2 mutations||Mutation,True,,
+BRD4,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,23476.0,BRD4,False,False,,,,BRD4,,,,,False,Brg1||Gene,0.25
+Bad_pS112,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BAD,True,False,,,BAD||Gene,BAD,phospho_to_total,1.0,BAD||Protein,,False,,
+Bak,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BAK1,False,False,,,BAK1||Gene,BAK1,exact,4.0,Bak||Protein,,False,,
+Bap1-c-4,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BAP1,False,False,,,BAP1||Gene,BAP1,exact,13.0,,,False,,
+Bax,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BAX,False,False,,,Bax||Protein,BAX,exact,8.0,BAX||Gene,,False,,
+Bcl-2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BCL2,False,False,,,BCL2||Gene,BCL2,exact,20.0,BCL-2||Protein,,False,,
+Bcl-xL,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BCL2L1,False,False,,,,BCL2L1,,,,,False,BCL2L11||Protein,0.67
+Bcl2A1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BCL2A1,False,False,,,,BCL2A1,,,,,False,BCL-2||Protein,0.5
+Beclin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BECN1,False,False,,,Beclin 1||Protein,BECN1,exact,2.0,,,False,,
+Bid,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BID,False,False,,,Bid||Protein,BID,exact,2.0,,,False,,
+Bim,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BCL2L11,False,False,,,Bim||Gene,BCL2L11,exact,4.0,BCL2L11||Protein,,False,,
+C-Raf,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAF1,False,False,,,,RAF1,,,,,False,CRADD||Gene,0.38
+C-Raf_pS338,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAF1,True,False,,,,RAF1,,,,,False,CRADD||Gene,0.38
+CCND1,has_amplification high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,99,gene,595.0,CCND1,False,False,,,CCND1||Gene,CCND1,exact,5.0,cyclin D1||Protein,,True,,
+CD20,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MS4A1,False,False,,,CD20||Protein,MS4A1,exact,10.0,,,False,,
+CD26,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,DPP4,False,False,,,,DPP4,,,,,False,CD226||Receptor,0.57
+CD274,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,73,gene,29126.0,CD274,False,False,,,PD-L1||Protein,CD274,exact,261.0,CD274||Gene | B7-H1||Protein | PDL1||Protein | PD-L1||Transcript | CD274||Transcript,,False,,
+CD31,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PECAM1,False,False,,,CD31||Gene,PECAM1,exact,2.0,,,False,,
+CD44,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,67,gene,960.0,CD44,False,False,,,CD44||Gene,CD44,exact,21.0,,,False,,
+CD49b,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ITGA2,False,False,,,,ITGA2,,,,,False,ITGA2B||Protein,0.62
+CDK1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,983.0,CDK1,False,False,,,CDK1||Gene,CDK1,exact,12.0,,,False,,
+CDK1_pY15,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDK1,True,False,,,CDK1||Gene,CDK1,phospho_to_total,12.0,,,False,,
+CDKN1A,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,106,gene,1026.0,CDKN1A,False,False,,,p21||Protein,CDKN1A,exact,5.0,,,True,,
+CDKN2A,has_deep_deletion high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,190,gene,1029.0,CDKN2A,False,False,,,CDKN2A||Gene,CDKN2A,exact,67.0,p16||Protein,Homozygous deletion of CDKN2A||Mutation,True,,
+CHGA,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,78,gene,1113.0,CHGA,False,False,,,CHGA||Gene,CHGA,exact,2.0,Chromogranin A||Protein,,False,,
+COG3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,83548.0,COG3,False,False,,,,COG3,,,,,False,COX-2||Enzyme,0.25
+CREBBP,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,115,gene,1387.0,CREBBP,False,False,,,CREBBP||Gene,CREBBP,exact,8.0,,,True,,
+CTLA4,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,76,gene,1493.0,CTLA4,False,False,,,CTLA-4||Protein,CTLA4,exact,23.0,CTLA4||Gene | CTLA-4||Receptor,,False,,
+Caspase-3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CASP3,False,False,,,CASP3||Protein,CASP3,exact,3.0,,,False,,
+Caspase-7_cleavedD198,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CASP7,False,False,,,,CASP7,,,,,False,caspases||Enzyme,0.64
+Caspase-8,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CASP8,False,False,,,CASP8||Gene,CASP8,exact,6.0,caspase-8||Protein,,False,,
+Caveolin-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CAV1,False,False,,,caveolin-1||Protein,CAV1,exact,5.0,CAV1||Gene | CAV-1||Protein,,False,,
+Chk1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CHEK1,False,False,,,CHK1||Gene,CHEK1,exact,9.0,CHK1||Protein,,False,,
+Chk1_pS296;CHEK1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CHEK1,True,False,,,CHK1||Gene,CHEK1,phospho_to_total,9.0,CHK1||Protein,,False,,
+Chk1_pS345,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CHEK1,True,False,,,CHK1||Gene,CHEK1,phospho_to_total,9.0,CHK1||Protein,,False,,
+Chk2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CHEK2,False,False,,,CHEK2||Gene,CHEK2,exact,5.0,CHK2||Gene,,False,,
+Chk2_pT68,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CHEK2,True,False,,,CHEK2||Gene,CHEK2,phospho_to_total,5.0,CHK2||Gene,,False,,
+Claudin-7,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CLDN7,False,False,,,CLDN7||Gene,CLDN7,exact,1.0,,,False,,
+Collagen_VI,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,COL6A1,False,False,,,,COL6A1,,,,,False,collagen||Protein,0.67
+Cyclin_B1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CCNB1,False,False,,,cyclin B1||Protein,CCNB1,exact,1.0,,,False,,
+Cyclin_D1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CCND1,False,False,,,CCND1||Gene,CCND1,exact,5.0,cyclin D1||Protein,,False,,
+Cyclin_E1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CCNE1,False,False,,,CCNE1||Gene,CCNE1,exact,7.0,,,False,,
+Cyclin_E2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CCNE2,False,False,,,,CCNE2,,,,,False,cyclin B1||Protein,0.5
+DIRAS3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,9077.0,DIRAS3,False,False,,,DIRAS3||Gene,DIRAS3,exact,1.0,,,False,,
+DJ-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PARK7,False,False,,,,PARK7,,,,,False,PARKIN||Gene,0.44
+DSC3,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,69,gene,1825.0,DSC3,False,False,,,DSC3||Gene,DSC3,exact,3.0,DSC3||Protein,,False,,
+DUSP4,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,1846.0,GUSP4,False,False,,,,DUSP4,,,,,False,DUSP5||Gene,0.5
+Dvl3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,DVL3,False,False,,,,DVL3,,,,,False,Dvl2||Protein,0.43
+E-Cadherin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDH1,False,False,,,E-cadherin||Protein,CDH1,exact,34.0,CDH1||Gene,,False,,
+E2F3,has_amplification high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,108,gene,1871.0,E2F3,False,False,,,E2F3||Gene,E2F3,exact,15.0,,,True,,
+EGFR,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,1956.0,EGFR,False,False,,,EGFR||Gene,EGFR,exact,73.0,EGFR||Receptor,,False,,
+EGFR_pY1068,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EGFR,True,False,,,EGFR||Gene,EGFR,phospho_to_total,73.0,EGFR||Receptor,,False,,
+EGFR_pY1173,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EGFR,True,False,,,EGFR||Gene,EGFR,phospho_to_total,73.0,EGFR||Receptor,,False,,
+ELF3,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,114,gene,1999.0,ELF3,False,False,,,,ELF3,,,,,True,ELN||Gene,0.29
+ENO2,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,73,gene,2026.0,ENO2,False,False,,,,ENO2,,,,,False,eNOS||Protein,0.43
+EP300,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,121,gene,2033.0,EP300,False,False,,,EP300||Gene,EP300,exact,4.0,p300||Protein,,True,,
+EPPK1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,83481.0,EPPK1,False,False,,,,EPPK1,,,,,False,Eppin||Protein,0.33
+ER-alpha,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ESR1,False,False,,,ER-α||Protein,ESR1,exact,18.0,ESR1||Gene,,False,,
+ER-alpha_pS118,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ESR1,True,False,,,ER-α||Protein,ESR1,phospho_to_total,18.0,ESR1||Gene,,False,,
+ERBB2,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,108,gene,2064.0,ERBB2,False,False,,,ERBB2||Gene,ERBB2,exact,25.0,HER2||Gene | ERBB2||Protein,ERBB2 mutation||Mutation,True,,
+ERBB3,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,105,gene,2065.0,ERBB3,False,False,,,ErbB3||Receptor,ERBB3,exact,3.0,ERBB3||Gene,,True,,
+ERCC1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2067.0,ERCC1,False,False,,,,ERCC1,,,,,False,ERCC2||Gene,0.5
+ERCC2,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,109,gene,2068.0,ERCC2,False,False,,,ERCC2||Gene,ERCC2,exact,7.0,,,True,,
+ERCC5,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2073.0,ERCC5,False,False,,,,ERCC5,,,,,False,ERCC2||Gene,0.5
+ERK2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK1,False,False,,,MAPK1||Protein,MAPK1,exact,4.0,ERK||Protein,,False,,
+ETS-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ETS1,False,False,,,ETS1||Gene,ETS1,exact,4.0,,,False,,
+FASN,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2194.0,FASN,False,False,,,FASN||Gene,FASN,exact,12.0,FASN||Protein,,False,,
+FAT1,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,115,gene,2195.0,FAT1,False,False,,,FAT1||Gene,FAT1,exact,4.0,,,True,,
+FBXW7,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,97,gene,55294.0,FBXW7,False,False,,,FBXW7||Gene,FBXW7,exact,3.0,,,True,,
+FGFR3,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,110,gene,2261.0,FGFR3,False,False,,,FGFR3||Gene,FGFR3,exact,58.0,FGFR-3||Gene | FGFR3||Protein,FGFR-3 mutations||Gene,True,,
+FOXA1,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,75,gene,3169.0,FOXA1,False,False,,,FOXA1||Gene,FOXA1,exact,6.0,,,False,,
+FOXO3a,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,FOXO3,False,False,,,FOXO3||Protein,FOXO3,exact,4.0,Foxo3||Gene,,False,,
+FOXO3a_pS318_S321,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,FOXO3,True,False,,,FOXO3||Protein,FOXO3,phospho_to_total,4.0,Foxo3||Gene,,False,,
+Fibronectin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,FN1,False,False,,,FN1||Gene,FN1,exact,44.0,fibronectin||Protein,,False,,
+FoxM1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,FOXM1,False,False,,,FoxM1||Protein,FOXM1,exact,4.0,FOXM1||Gene,,False,,
+G6PD,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2539.0,G6PD,False,False,,,,G6PD,,,,,False,G3||Gene,0.14
+GAB2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,9846.0,GAB2,False,False,,,,GAB2,,,,,False,GABRP||Gene,0.38
+GAPDH,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2597.0,GAPDH,False,False,,,GAPDH||Protein,GAPDH,exact,30.0,,,False,,
+GATA3,high_expression_in_cohort high_protein_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort low_protein_in_cohort,91,protein_antibody,2625.0,GATA3,False,False,,,Gata3||Gene,GATA3,exact,30.0,,,False,,
+GSK3-alpha-beta,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,GSK3A GSK3B,False,False,,,,GSK3A GSK3B,,,,,False,GSK-3||Protein,0.57
+GSK3-alpha-beta_pS21_S9,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,GSK3A GSK3B,True,False,,,,GSK3A GSK3B,,,,,False,GSK-3||Protein,0.57
+GSK3_pS9,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,GSK3A GSK3B,True,False,,,GSK-3||Protein,GSK3A GSK3B,phospho_to_total,3.0,GSK3||Protein,,False,,
+HER2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ERBB2,False,False,,,ERBB2||Gene,ERBB2,exact,25.0,HER2||Gene | ERBB2||Protein,,False,,
+HER2_pY1248,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ERBB2,True,False,,,ERBB2||Gene,ERBB2,phospho_to_total,25.0,HER2||Gene | ERBB2||Protein,,False,,
+HER3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ERBB3,False,False,,,ErbB3||Receptor,ERBB3,exact,3.0,ERBB3||Gene,,False,,
+HER3_pY1289,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ERBB3,True,False,,,ErbB3||Receptor,ERBB3,phospho_to_total,3.0,ERBB3||Gene,,False,,
+HSP70,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,HSPA1A,False,False,,,HSPA1A||Gene,HSPA1A,exact,4.0,,,False,,
+Heregulin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,NRG1,False,False,,,,NRG1,,,,,False,NRGs||Gene,0.43
+IGF1R_pY1135_Y1136,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,IGFR1,True,False,,,,IGF1R,,,,,False,IGF-1||Protein,0.57
+IGFBP2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,3485.0,IGFBP2,False,False,,,,IGFBP2,,,,,False,IGFBP1||Gene,0.56
+INPP4B,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,8821.0,INPP4B,False,False,,,,INPP4B,,,,,False,iNOS||Enzyme,0.2
+IRF-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,IRF1,False,False,,,,IRF1,,,,,False,IRF4||Gene,0.43
+IRS1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,3667.0,IRS1,False,False,,,,IRS1,,,,,False,IRS||Gene,0.5
+JAB1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,COPS5,False,False,,,,COPS5,,,,,False,COP1||Protein,0.38
+JNK2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK9,False,False,,,JNK2||Gene,MAPK9,exact,2.0,,,False,,
+JNK_pT183_pY185,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK8,True,False,,,JNK||Protein,MAPK8,phospho_to_total,17.0,JNK||Enzyme,,False,,
+Jak2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,JAK2,False,False,,,,JAK2,,,,,False,JAK1||Gene,0.43
+KDM6A,has_mutation high_expression_in_cohort low_expression_in_cohort,132,gene,7403.0,KDM6A,False,False,,,Kdm6a||Gene,KDM6A,exact,5.0,,,True,,
+KMT2C,has_mutation high_expression_in_cohort low_expression_in_cohort,109,gene,58508.0,KMT2C,False,False,,,Kmt2c||Gene,KMT2C,exact,10.0,,,True,,
+KMT2D,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,170,gene,8085.0,KMT2D,False,False,,,,KMT2D,,,,KMT2D mutation||Mutation,True,Kmt2c||Gene,0.5
+KRT14,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,71,gene,3861.0,KRT14,False,False,,,KRT14||Gene,KRT14,exact,3.0,,,False,,
+KRT16,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,73,gene,3868.0,KRT16,False,False,,,KRT16||Gene,KRT16,exact,3.0,,,False,,
+KRT20,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,65,gene,54474.0,KRT20,False,False,,,KRT20||Gene,KRT20,exact,4.0,CK 20||Protein | Cytokeratin 20||Protein,,False,,
+KRT5,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,77,gene,3852.0,KRT5,False,False,,,KRT5||Gene,KRT5,exact,7.0,CK5||Protein,,False,,
+KRT6A,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,79,gene,3853.0,KRT6A,False,False,,,KRT6A||Gene,KRT6A,exact,3.0,,,False,,
+Ku80,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,XRCC5,False,False,,,Ku80||Protein,XRCC5,exact,3.0,,,False,,
+LKB1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,STK11,False,False,,,STK11||Gene,STK11,exact,14.0,,,False,,
+Lck,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,LCK,False,False,,,LCK||Gene,LCK,exact,1.0,Lck||Protein,,False,,
+MAPK_pT202_Y204,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK1 MAPK3,True,False,,,MAPK3||Gene,MAPK1 MAPK3,phospho_to_total,10.0,MAPK1||Protein | ERK||Protein,,False,,
+MDM2,has_amplification high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,78,gene,4193.0,MDM2,False,False,,,MDM2||Gene,MDM2,exact,10.0,,MDM2 amplification||Mutation,True,,
+MEK1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAP2K1,False,False,,,,MAP2K1,,,,,False,MAP2K4||Gene,0.56
+MEK1_pS217_S221,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAP2K1,True,False,,,,MAP2K1,,,,,False,MAP2K4||Gene,0.56
+MIG-6,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ERRFI1,False,False,,,,ERRFI1,,,,,False,MIS||Protein,0.29
+MSH2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,4436.0,MSH2,False,False,,,MSH2||Gene,MSH2,exact,16.0,,,False,,
+MSH6,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,2956.0,MSH6,False,False,,,MSH6||Gene,MSH6,exact,39.0,,,False,,
+MYC,has_amplification high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,99,gene,4609.0,MYC,False,False,,,MYC||Gene,MYC,exact,40.0,Cmyc||Gene | cMyc||Gene,,True,,
+MYH11,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,4629.0,MYH11,False,False,,,MYH11||Gene,MYH11,exact,7.0,,,False,,
+Mre11,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MRE11A,False,False,,,,MRE11,,,,,False,mRNA||Transcript,0.22
+Myosin-IIa_pS1943,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MYH9,True,False,,,MYH9||Gene,MYH9,phospho_to_total,3.0,,,False,,
+N-Cadherin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDH2,False,False,,,,CDH2,,,,,False,E-cadherin||Protein,0.54
+N-Ras,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,NRAS,False,False,,,NRAS||Gene,NRAS,exact,11.0,,,False,,
+NDRG1_pT346,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,NDRG1,True,False,,,NDRG1||Protein,NDRG1,phospho_to_total,18.0,NDRG1||Gene,,False,,
+NF-kB-p65_pS536,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,NFKB1,True,False,,,RELA||Protein,RELA,phospho_to_total,1.0,,,False,,
+NF1,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,96,gene,4763.0,NF1,False,False,,,NF1||Gene,NF1,exact,7.0,,,True,,
+NF2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,4771.0,NF2,False,False,,,NF2||Gene,NF2,exact,1.0,,,False,,
+Notch1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,NOTCH1,False,False,,,NOTCH1||Gene,NOTCH1,exact,14.0,Notch1||Protein,,False,,
+P-Cadherin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDH3,False,False,,,CDH3||Gene,CDH3,exact,1.0,,,False,,
+P16INK4A;CDKN2A,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDKN2A,False,False,,,CDKN2A||Gene,CDKN2A,exact,67.0,p16||Protein,,False,,
+PAI-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SERPINE1,False,False,,,PAI-1||Protein,SERPINE1,exact,26.0,,,False,,
+PARP_cleaved,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PARP1,False,False,,,PARP||Protein,PARP1,exact,6.0,PARP1||Gene | PARP||Enzyme,,False,,
+PCNA,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,5111.0,PCNA,False,False,,,PCNA||Protein,PCNA,exact,1.0,,,False,,
+PDCD1,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,82,gene,5133.0,PDCD1,False,False,,,PDCD1||Gene,PDCD1,exact,17.0,PD-1||Receptor | PD-1||Gene,,False,,
+PDCD4,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,27250.0,PDCD4,False,False,,,PDCD4||Gene,PDCD4,exact,1.0,,,False,,
+PDK1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,5163.0,PDK1,False,False,,,PDK1||Protein,PDK1,exact,5.0,,,False,,
+PDK1_pS241,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PDK1,True,False,,,PDK1||Protein,PDK1,phospho_to_total,5.0,,,False,,
+PEA15,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,8682.0,PEA15,False,False,,,,PEA15,,,,,False,PENK||Gene,0.22
+PEA15_pS116,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PEA15,True,False,,,,PEA15,,,,,False,PENK||Gene,0.22
+PI3K-p110-alpha,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PIK3CA,False,False,,,PIK3CA||Gene,PIK3CA,exact,46.0,PI3K p110α||Protein | PI3Kalpha||Protein,,False,,
+PI3K-p85,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PIK3R1 PIK3R2,False,False,,,PIK3R1||Gene,PIK3R1 PIK3R2,family_partial,3.0,,,False,,
+PIK3CA,has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,147,gene,5290.0,PIK3CA,False,False,,,PIK3CA||Gene,PIK3CA,exact,46.0,PI3Kalpha||Protein,,True,,
+PKC-alpha,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKCA,False,False,,,,PRKCA,,,,,False,PRKCI||Gene,0.5
+PKC-alpha_pS657,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKCA,True,False,,,,PRKCA,,,,,False,PRKCI||Gene,0.5
+PKC-delta_pS664,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKCD,True,False,,,,PRKCD,,,,,False,PRKCI||Gene,0.5
+PKC-pan_BetaII_pS660,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PRKCB,True,False,,,,PRKCB,,,,,False,PRKCI||Gene,0.5
+PPARG,has_amplification high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,114,gene,5468.0,PPARG,False,False,,,PPARG||Gene,PPARG,exact,8.0,PPAR-γ||Protein,,True,,
+PR,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PGR,False,False,,,PR||Protein,PGR,exact,12.0,PR||Receptor | PR||Gene | PGR||Gene,,False,,
+PRAS40_pT246,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,AKT1S1,True,False,,,,AKT1S1,,,,,False,AKT1||Gene,0.5
+PRDX1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,5052.0,PRDX1,False,False,,,,PRDX1,,,,,False,PROX1||Gene,0.33
+PREX1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,57580.0,PREX1,False,False,,,,PREX1,,,,,False,PROX1||Gene,0.33
+PTEN,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,5728.0,PTEN,False,False,,,PTEN||Gene,PTEN,exact,35.0,PTEN||Protein,,False,,
+Paxillin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PXN,False,False,,,,PXN,,,,,False,Pax-2||Gene,0.27
+RB1,has_deep_deletion has_mutation high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,144,gene,5925.0,RB1,False,False,,,RB1||Protein,RB1,exact,25.0,,,True,,
+RBM15,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,64783.0,RBM15,False,False,,,,RBM15,,,,,False,RBMX||Protein,0.38
+Rab11,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAB11A RAB11B,False,False,,,,RAB11A RAB11B,,,,,False,RAB17||Gene,0.5
+Rab25,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAB25,False,False,,,,RAB25,,,,,False,RAB17||Gene,0.33
+Rad50,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAD50,False,False,,,RAD50||Gene,RAD50,exact,17.0,,,False,,
+Rad51,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RAD51,False,False,,,RAD51||Protein,RAD51,exact,7.0,,,False,,
+Raptor,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPTOR,False,False,,,,RPTOR,,,,,False,RAP2C-AS1||Transcript,0.23
+Rb,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RB1,False,False,,,RB1||Protein,RB1,exact,25.0,,,False,,
+Rb_pS807_S811,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RB1,True,False,,,RB1||Protein,RB1,phospho_to_total,25.0,,,False,,
+Rictor,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RICTOR,False,False,,,,RICTOR,,,,,False,risk factors||Gene,0.27
+Rictor_pT1135,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RICTOR,True,False,,,,RICTOR,,,,,False,risk factors||Gene,0.27
+S6,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6,False,False,,,,RPS6,,,,,False,RPS6KA4||Gene,0.44
+S6_pS235_S236,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6,True,False,,,,RPS6,,,,,False,RPS6KA4||Gene,0.44
+S6_pS240_S244,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6,True,False,,,,RPS6,,,,,False,RPS6KA4||Gene,0.44
+SCD,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,6319.0,SCD,False,False,,,,SCD,,,,,False,Scd||Gene,1.0
+SETD2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,29072.0,SETD2,False,False,,,SETD2||Gene,SETD2,exact,16.0,,,False,,
+SF2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SRSF1,False,False,,,,SRSF1,,,,,False,SRSF2||Gene,0.5
+SHP-2_pY542,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,PTPN11,True,False,,,PTPN11||Gene,PTPN11,phospho_to_total,1.0,SHP-2||Protein,,False,,
+STAG2,has_mutation high_expression_in_cohort low_expression_in_cohort,84,gene,10735.0,STAG2,False,False,,,,STAG2,,,,,True,StAR||Gene,0.38
+STAT3_pY705,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,STAT3,True,False,,,STAT3||Gene,STAT3,phospho_to_total,18.0,,,False,,
+STAT5-alpha,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,STAT5A,False,False,,,,STAT5A,,,,,False,STAT3||Gene,0.44
+SYP,high_expression_in_cohort low_expression_in_cohort,41,gene,6855.0,SYP,False,False,,,synaptophysin||Protein,SYP,exact,1.0,,,False,,
+Shc_pY317,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SHC1,True,False,,,SHC1||Gene,SHC1,phospho_to_total,1.0,,,False,,
+Smac,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,DIABLO,False,False,,,,DIABLO,,,,,False,Smad3||Protein,0.38
+Smad1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SMAD1,False,False,,,,SMAD1,,,,,False,Smad3||Protein,0.5
+Smad3,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SMAD3,False,False,,,Smad3||Protein,SMAD3,exact,18.0,,,False,,
+Smad4,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SMAD4,False,False,,,,SMAD4,,,,,False,Smad3||Protein,0.5
+Snail,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SNAI1,False,False,,,Snail||Protein,SNAI1,exact,2.0,,,False,,
+Src,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SRC,False,False,,,SRC||Protein,SRC,exact,1.0,,,False,,
+Src_pY416,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SRC,True,False,,,SRC||Protein,SRC,phospho_to_total,1.0,,,False,,
+Src_pY527,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SRC,True,False,,,SRC||Protein,SRC,phospho_to_total,1.0,,,False,,
+Stathmin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,STMN1,False,False,,,,STMN1,,,,,False,STM||Gene,0.43
+Syk,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SYK,False,False,,,,SYK,,,,,False,SYNM||Gene,0.29
+TAZ,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,6901.0,WWTR1,False,False,,,TAZ||Protein,WWTR1,exact,5.0,TAZ||Gene | WWTR1||Gene,,False,,
+TFRC,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,7037.0,TFRC,False,False,,,TFRC||Gene,TFRC,exact,2.0,,,False,,
+TIGAR,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,57103.0,TIGAR,False,False,,,TIGAR||Gene,TIGAR,exact,2.0,,,False,,
+TP53,has_mutation high_expression_in_cohort low_expression_in_cohort,213,gene,7157.0,TP53,False,False,,,TP53||Gene,TP53,exact,205.0,p53||Protein | p53||Gene,TP53 mutation||Mutation | mutant p53||Protein,True,,
+TSC1,has_mutation high_expression_in_cohort high_protein_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort low_protein_in_cohort,127,protein_antibody,7248.0,TSC1,False,False,,,TSC1||Gene,TSC1,exact,6.0,,,True,,
+Transglutaminase,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TGM2,False,False,,,,TGM2,,,,,False,transglutaminase 4||Enzyme,0.84
+Tuberin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TSC2,False,False,,,TSC2||Gene,TSC2,exact,8.0,tuberin||Protein,,False,,
+Tuberin_pT1462,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TSC2,True,False,,,TSC2||Gene,TSC2,phospho_to_total,8.0,tuberin||Protein,,False,,
+UPK1B,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,73,gene,7348.0,UPK1B,False,False,,,UPK1B||Gene,UPK1B,exact,1.0,,,False,,
+UPK2,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,76,gene,7379.0,UPK2,False,False,,,UPK2||Gene,UPK2,exact,1.0,,,False,,
+UPK3A,high_expression_in_cohort hypermethylated_in_cohort hypomethylated_in_cohort low_expression_in_cohort,75,gene,7380.0,UPK3A,False,False,,,UPK3A||Gene,UPK3A,exact,1.0,,,False,,
+VEGFR2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,KDR,False,False,,,,KDR,,,,,False,VEGFR-1||Protein,0.56
+XBP1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,7494.0,XBP1,False,False,,,XBP1||Gene,XBP1,exact,14.0,,,False,,
+XRCC1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,7515.0,XRCC1,False,False,,,XRCC1||Protein,XRCC1,exact,3.0,,,False,,
+YAP,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YAP1,False,False,,,YAP||Protein,YAP1,exact,12.0,YAP1||Gene | YAP||Gene | YAP1||Protein,,False,,
+YAP_pS127,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YAP1,True,False,,,YAP||Protein,YAP1,phospho_to_total,12.0,YAP1||Gene | YAP||Gene | YAP1||Protein,,False,,
+YB-1,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YBX1,False,False,,,YB-1||Protein,YBX1,exact,11.0,YBX1||Protein,,False,,
+YB-1_pS102,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,YBX1,True,False,,,YB-1||Protein,YBX1,phospho_to_total,11.0,YBX1||Protein,,False,,
+beta-Catenin,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CTNNB1,False,False,,,beta-catenin||Protein,CTNNB1,exact,25.0,,,False,,
+c-Abl,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,ABL1,False,False,,,,ABL1,,,,,False,CaD||Protein,0.29
+c-Jun_pS73,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,JUN,True,False,,,c-Jun||Protein,JUN,phospho_to_total,3.0,,,False,,
+c-Kit,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,KIT,False,False,,,c-KIT||Receptor,KIT,exact,5.0,KIT||Gene | KIT||Protein,,False,,
+c-Met,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MET,False,False,,,c-MET||Protein,MET,exact,16.0,MET||Gene | c-Met||Receptor | c-MET||Gene,,False,,
+c-Met_pY1235,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MET,True,False,,,c-MET||Protein,MET,phospho_to_total,16.0,MET||Gene | c-Met||Receptor | c-MET||Gene,,False,,
+c-Myc,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MYC,False,False,,,MYC||Gene,MYC,exact,40.0,Cmyc||Gene | cMyc||Gene,,False,,
+cIAP,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,BIRC2,False,False,,,BIRC2||Gene,BIRC2,exact,1.0,,,False,,
+eEF2,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EEF2,False,False,,,,EEF2,,,,,False,EEF1E1||Gene,0.33
+eEF2K,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EEF2K,False,False,,,,EEF2K,,,,,False,EEF1E1||Gene,0.3
+eIF4E,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4E,False,False,,,eIF4E||Protein,EIF4E,exact,23.0,,,False,,
+eIF4G,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,EIF4G1,False,False,,,EIF4G1||Protein,EIF4G1,exact,1.0,,,False,,
+high,high_immune_stromal_in_cohort,135,concept,,,False,False,,,higher immune cell infiltration||Process,,curated,59.0,"tumor-infiltrating immune cells||Cell | immune, stromal, and ESTIMATE scores||Measurement",,False,,
+hsa-mir-105-1,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-107||Transcript,0.5
+hsa-mir-105-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-107||Transcript,0.5
+hsa-mir-1247,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,MiR-124||Transcript,0.67
+hsa-mir-1269a,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-126||Gene,0.6
+hsa-mir-1269b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-126||Gene,0.6
+hsa-mir-135b,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miR-135a||Transcript,0.6
+hsa-mir-141,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-141-3p||Gene,,exact,1.0,miR-200 family||Gene,,False,,
+hsa-mir-187,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-181||Gene,0.56
+hsa-mir-196a-1,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-199||Transcript,0.45
+hsa-mir-196a-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-199||Transcript,0.45
+hsa-mir-200a,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-200a-3p||Gene,,exact,19.0,miR-200a||Transcript | miR-200 family||Gene,,False,,
+hsa-mir-200b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-200 family||Gene,,family_partial,4.0,,,False,,
+hsa-mir-200c,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-200 family||Gene,,family_partial,4.0,,,False,,
+hsa-mir-203a,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-23a||Gene,0.5
+hsa-mir-203b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-20a||Gene,0.5
+hsa-mir-205,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-20a||Gene,0.56
+hsa-mir-20b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-20a||Gene,0.56
+hsa-mir-210,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-210||Transcript,,exact,2.0,miR-210||Gene | miR210||Gene,,False,,
+hsa-mir-224,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-24||Gene,0.62
+hsa-mir-31,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-31||Gene,,exact,1.0,,,False,,
+hsa-mir-335,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-335-5p||Transcript,,exact,1.0,,,False,,
+hsa-mir-375,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-31||Gene,0.44
+hsa-mir-429,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-200 family||Gene,,family_partial,4.0,,,False,,
+hsa-mir-452,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-4765||Gene,0.36
+hsa-mir-483,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miRNA-483-5p||Gene,,exact,3.0,,,False,,
+hsa-mir-490,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miR-1290||Transcript,0.36
+hsa-mir-512-1,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miR-21||Gene,0.4
+hsa-mir-512-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-122||Transcript,0.5
+hsa-mir-516a-1,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.33
+hsa-mir-516a-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.33
+hsa-mir-517a,high_mirna_in_cohort low_mirna_in_cohort,42,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-517b,high_mirna_in_cohort low_mirna_in_cohort,42,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-518b,high_mirna_in_cohort low_mirna_in_cohort,42,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-518c,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-518f,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-519a-1,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.33
+hsa-mir-519a-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.33
+hsa-mir-520a,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-20a||Gene,0.5
+hsa-mir-520b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-522,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.4
+hsa-mir-525,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.4
+hsa-mir-526b,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR592||Gene,0.36
+hsa-mir-675,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,miR-675||Gene,,exact,1.0,,,False,,
+hsa-mir-767,high_mirna_in_cohort low_mirna_in_cohort,40,mirna_precursor,,,False,True,,,,,,,,,False,miRNA||Gene,0.3
+hsa-mir-9-1,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,0.5
+hsa-mir-9-2,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,0.5
+hsa-mir-9-3,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,1.0
+hsa-mir-934,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,0.62
+hsa-mir-944,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,0.44
+hsa-mir-99a,high_mirna_in_cohort low_mirna_in_cohort,41,mirna_precursor,,,False,True,,,,,,,,,False,miR-93||Gene,0.44
+mTOR,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MTOR,False,False,,,mTOR||Protein,MTOR,exact,31.0,mTOR||Gene | mTOR||Enzyme,,False,,
+mTOR_pS2448,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MTOR,True,False,,,mTOR||Protein,MTOR,phospho_to_total,31.0,mTOR||Gene | mTOR||Enzyme,,False,,
+p21,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDKN1A,False,False,,,p21||Protein,CDKN1A,exact,5.0,,,False,,
+p27,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDKN1B,False,False,,,CDKN1B||Gene,CDKN1B,exact,8.0,p27||Protein | p27Kip1||Protein,,False,,
+p27_pT157,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDKN1B,True,False,,,CDKN1B||Gene,CDKN1B,phospho_to_total,8.0,p27||Protein | p27Kip1||Protein,,False,,
+p27_pT198,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,CDKN1B,True,False,,,CDKN1B||Gene,CDKN1B,phospho_to_total,8.0,p27||Protein | p27Kip1||Protein,,False,,
+p38_MAPK,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK14,False,False,,,Mapk14||Gene,MAPK14,exact,5.0,p38||Protein,,False,,
+p38_pT180_Y182,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,MAPK14,True,False,,,Mapk14||Gene,MAPK14,phospho_to_total,5.0,p38||Protein,,False,,
+p53,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,TP53,False,False,,,TP53||Gene,TP53,exact,205.0,p53||Protein | p53||Gene,,False,,
+p62-LCK-ligand,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,SQSTM1,False,False,,,,SQSTM1,,,,,False,GSTM1||Gene,0.3
+p70S6K,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6KB1,False,False,,,,RPS6KB1,,,,,False,RPS6KA4||Gene,0.45
+p70S6K_pT389,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6KB1,True,False,,,,RPS6KB1,,,,,False,RPS6KA4||Gene,0.45
+p90RSK,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6KA1,False,False,,,,RPS6KA1,,,,,False,RPS6KA4||Gene,0.6
+p90RSK_pT359_S363,high_protein_in_cohort low_protein_in_cohort,35,protein_antibody,,RPS6KA1,True,False,,,,RPS6KA1,,,,,False,RPS6KA4||Gene,0.6
+pT3-4,has_clinical_finding,254,concept,,,False,False,,,,,,,,,True,PTH||Protein,0.29
+papillary,has_clinical_finding,133,concept,,,False,False,,,papillary||Phenotype,,curated_partial,4.0,,,True,,
+positive nodes,has_clinical_finding,130,concept,,,False,False,,,lymph node metastasis||Disease,,curated,38.0,,,True,,
+stage III-IV,has_clinical_finding,276,concept,,,False,False,,,,,,,,,True,StAR||Gene,0.25

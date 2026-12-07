@@ -1,0 +1,7 @@
+scheme,method,mean,share_pos,share_over_003,n,passes
+random,cca,0.12704000000000001,1.0,1.0,25,True
+random,direct,0.12177000000000002,0.96,0.92,25,True
+random,direct_uni,0.15516000000000005,1.0,1.0,25,True
+site,cca,0.12315999999999998,1.0,1.0,25,True
+site,direct,0.10967999999999999,1.0,0.92,25,True
+site,direct_uni,0.14423000000000005,0.96,0.96,25,True

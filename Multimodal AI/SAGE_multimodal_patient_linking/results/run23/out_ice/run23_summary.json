@@ -1,0 +1,158 @@
+{
+ "gate": {
+  "pass_": true,
+  "replication_cos_min": 0.9999997615814209,
+  "replication_absdiff_max": 2.86102294921875e-06,
+  "cpu_top1_agreement": "200/200",
+  "cpu_disagreements": []
+ },
+ "self_resolution": "36244/36431",
+ "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+ "device": "cuda",
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6"
+ },
+ "R1": {
+  "distinct_reachable_primaries": 147,
+  "resolve_to_self": 147,
+  "failures": [],
+  "unreachable": [
+   "RELA||Protein",
+   "Ras-related protein 25 (RAB25)||Protein",
+   "miR-141-3p||Gene",
+   "uroplakin III gene||Gene"
+  ],
+  "rule": "147/147",
+  "pass_": true
+ },
+ "R2": {
+  "n": 140,
+  "hit_same_entity": 109,
+  "hit_primary": 82,
+  "miss_rated_right": 4,
+  "miss_rated_partial": 9,
+  "miss_rated_wrong": 18,
+  "lands_right": 113,
+  "wilson": [
+   0.807,
+   0.734,
+   0.864
+  ],
+  "rule": "Wilson 95% lower bound >= 0.90",
+  "pass_": false,
+  "margin_median_hit": 0.06687,
+  "margin_median_miss": 0.00616,
+  "by_low_degree": {
+   "False": [
+    0.848,
+    0.767,
+    0.904
+   ],
+   "True": [
+    0.686,
+    0.52,
+    0.814
+   ]
+  },
+  "by_entity_type": {
+   "gene": [
+    0.925,
+    0.801,
+    0.974
+   ],
+   "mirna_precursor": [
+    0.143,
+    0.026,
+    0.513
+   ],
+   "protein_antibody": [
+    0.806,
+    0.715,
+    0.874
+   ]
+  },
+  "top1_degree_median_miss": 2.0
+ },
+ "R3": {
+  "n": 120,
+  "rated_right": 6,
+  "rated_partial": 12,
+  "rated_wrong": 102,
+  "wrong_wilson": [
+   0.85,
+   0.775,
+   0.903
+  ],
+  "rule": "Wilson 95% upper bound of rated-wrong <= 0.10",
+  "pass_": false,
+  "by_entity_type": {
+   "concept": {
+    "n": 2,
+    "right": 1,
+    "wrong": 1
+   },
+   "gene": {
+    "n": 3,
+    "right": 0,
+    "wrong": 3
+   },
+   "mirna_precursor": {
+    "n": 40,
+    "right": 0,
+    "wrong": 39
+   },
+   "protein_antibody": {
+    "n": 75,
+    "right": 5,
+    "wrong": 59
+   }
+  }
+ },
+ "reported_by_form": {
+  "entity": {
+   "n": 193,
+   "hit_primary": 102,
+   "hit_same_entity": 111,
+   "primary_in_top5": 142,
+   "miss_rated_right": 4
+  },
+  "name": {
+   "n": 193,
+   "hit_primary": 161,
+   "hit_same_entity": 133,
+   "primary_in_top5": 189,
+   "miss_rated_right": 2
+  },
+  "pin": {
+   "n": 193,
+   "hit_primary": 189,
+   "hit_same_entity": 139,
+   "primary_in_top5": 189,
+   "miss_rated_right": 0
+  },
+  "relation": {
+   "n": 27,
+   "hit_primary": 14,
+   "hit_same_entity": 20,
+   "primary_in_top5": 24,
+   "miss_rated_right": 2
+  },
+  "sentence_token": {
+   "n": 1715,
+   "hit_primary": 71,
+   "hit_same_entity": 70,
+   "primary_in_top5": 97,
+   "miss_rated_right": 8
+  }
+ },
+ "reported_partial_tier_primaries": {
+  "n": 51,
+  "hit_primary": 19,
+  "hit_any_mapped": 33
+ },
+ "reported_sentence_route_r2": {
+  "sentences": 167,
+  "any_token_hits_same_entity": 69
+ }
+}

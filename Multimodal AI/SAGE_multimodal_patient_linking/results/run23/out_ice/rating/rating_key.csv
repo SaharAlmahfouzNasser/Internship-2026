@@ -1,0 +1,165 @@
+item,entity,node,source
+T000,B-Raf,B-NHL samples||Cohort,R2_entity_miss
+T001,hsa-mir-1269b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T002,hsa-mir-9-2,hsa-miR-93-5p||Gene,R3_unmapped_entity
+T003,hsa-mir-516a-2,hsa-miR-1306-3p||Gene,R3_unmapped_entity
+T004,A-Raf,AF−||Cohort,R3_unmapped_entity
+T005,hsa-mir-205,hsa-miR-20a-5p||Gene,R3_unmapped_entity
+T006,LKB1,LKB1-AMPK signaling pathway||Pathway,R2_entity_miss
+T007,Bcl2A1,BCL2||Gene,R3_unmapped_entity
+T008,G6PD,glucose-6-phosphate dehydrogenase (G6PD) deficiency||Mutation,R3_unmapped_entity
+T009,hsa-mir-105-1,hsa-miR-20a-5p||Gene,R3_unmapped_entity
+T010,Rictor_pT1135,MR image||Image,R3_unmapped_entity
+T011,14-3-3_epsilon,ST14||Gene,R2_entity_miss
+T012,ASNS,asONs||Chemical,R3_unmapped_entity
+T013,CDKN1A,CDKN2A||Gene,R2_entity_miss
+T014,hsa-mir-375,hsa-miR-320a||Gene,R3_unmapped_entity
+T015,Rad51,RAD51 activity||Process,R2_entity_miss reported_name_miss
+T016,hsa-mir-518f,hsa-miR-378a-3p||Transcript,R3_unmapped_entity
+T017,Paxillin,Pentoxifylline||Drug,R3_unmapped_entity
+T018,hsa-mir-135b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T019,hsa-mir-516a-1,hsa-miR-320a||Gene,R3_unmapped_entity
+T020,Dvl3,Dvl2||Protein,R3_unmapped_entity
+T021,PAI-1,PAI-1||Chemical,R2_entity_miss reported_name_miss
+T022,STAT3_pY705,STAT3||Gene,R2_entity_miss
+T023,ENO2,ENO3||Gene,R2_entity_miss
+T024,Collagen_VI,"collagen alpha-1 chains V, VI and FGA||Protein",R3_unmapped_entity
+T025,RBM15,RBMS1||Gene,R3_unmapped_entity
+T026,14-3-3_beta,the BR3 branch||Variant,R3_unmapped_entity
+T027,hsa-mir-512-2,hsa-miR-320a||Transcript,R3_unmapped_entity
+T028,Claudin-7,claudin-16||Protein,R2_entity_miss
+T029,hsa-mir-200a,hsa-miR-320a||Gene,R2_entity_miss
+T030,hsa-mir-522,hsa-miR-424-5p||Transcript,R3_unmapped_entity
+T031,MIG-6,6||Variant,R3_unmapped_entity
+T032,hsa-mir-675,hsa-miR-424-5p||Transcript,R2_entity_miss
+T033,Cyclin_E2,cyclin D2 gene||Gene,R3_unmapped_entity
+T034,GAB2,MYBL2||Gene,R3_unmapped_entity
+T035,hsa-mir-187,hsa-miR-17-5p||Gene,R3_unmapped_entity
+T036,Annexin_VII,annexin V||Protein,R3_unmapped_entity
+T037,Mre11,RPL11||Gene,R3_unmapped_entity
+T038,GSK3-alpha-beta,GSK3||Protein,R3_unmapped_entity
+T039,STAT5-alpha,STAT5 signaling||Process,R3_unmapped_entity
+T040,P16INK4A;CDKN2A,P16/CDKN2A||Gene,R2_entity_miss
+T041,Caspase-3,caspase 3 cleavage||Process,R2_entity_miss
+T042,BRD4,ARL4D||Gene,R3_unmapped_entity
+T043,hsa-mir-518b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T044,Stathmin,SCCHN||Disease,R3_unmapped_entity
+T045,Heregulin,increase in heregulin 1||Gene,R3_unmapped_entity
+T046,hsa-mir-490,hsa-miR-424-5p||Transcript,R3_unmapped_entity
+T047,PIK3CA,PIK3CA E545D||Mutation,reported_relation_miss
+T048,ASXL2,ATRX mutation||Mutation,reported_relation_miss
+T049,hsa-mir-31,hsa-miR-320a||Gene,R2_entity_miss
+T050,PDK1_pS241,PDK1||Protein,R3_unmapped_entity
+T051,PREX1,PROX1||Gene,R3_unmapped_entity
+T052,EPPK1,PGK1||Protein,R3_unmapped_entity
+T053,N-Cadherin,expression of N-cadherin||Protein,R3_unmapped_entity
+T054,hsa-mir-9-1,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T055,STAG2,TSC2 mutation||Mutation,reported_relation_miss
+T056,p62-LCK-ligand,Lck||Protein,R3_unmapped_entity
+T057,CD49b,CD66b||Protein,R3_unmapped_entity
+T058,STAG2,STAM2||Protein,R3_unmapped_entity
+T059,Acetyl-a-Tubulin-Lys40,p40||Protein,R3_unmapped_entity
+T060,ACVRL1,PVRL1||Gene,R3_unmapped_entity
+T061,IRF-1,IRF8||Gene,R3_unmapped_entity
+T062,hsa-mir-1269a,hsa-miR-320a||Gene,R3_unmapped_entity
+T063,N-Ras,RAS||Protein,R2_entity_miss
+T064,IRS1,IRS I||ClinicalTrial,R3_unmapped_entity
+T065,Smad1,Smad7||Gene,R3_unmapped_entity
+T066,hsa-mir-141,hsa-miR-93-5p||Gene,R2_entity_miss
+T067,PEA15_pS116,pS6||Protein,R3_unmapped_entity
+T068,A-Raf_pS299,RASSF9||Gene,R3_unmapped_entity
+T069,hsa-mir-105-2,hsa-miR-20a-5p||Gene,R3_unmapped_entity
+T070,hsa-mir-483,hsa-miR-378a-3p||Transcript,R2_entity_miss
+T071,hsa-mir-520b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T072,hsa-mir-767,hsa-miR-17-5p||Gene,R3_unmapped_entity
+T073,MEK1_pS217_S221,SIK1||Gene,R3_unmapped_entity
+T074,PRDX1,PRDM1||Gene,R3_unmapped_entity
+T075,p90RSK_pT359_S363,89Sr||Compound,R3_unmapped_entity
+T076,hsa-mir-141,miR-140-3p||Transcript,reported_name_miss
+T077,hsa-mir-525,hsa-miR-1306-3p||Gene,R3_unmapped_entity
+T078,CD26,CT26||CellLine,R3_unmapped_entity
+T079,hsa-mir-519a-2,hsa-miR-320a||Gene,R3_unmapped_entity
+T080,hsa-mir-203a,hsa-miR-320a||Gene,R3_unmapped_entity
+T081,hsa-mir-517a,hsa-miR-320a||Gene,R3_unmapped_entity
+T082,Rab11,RPL11||Gene,R3_unmapped_entity
+T083,CTLA4,anti–CTLA-4||Drug,reported_name_miss
+T084,PKC-delta_pS664,PKC||Enzyme,R3_unmapped_entity
+T085,MEK1,MEK inhibitors||Drug,R3_unmapped_entity
+T086,C-Raf,C−||Cohort,R3_unmapped_entity
+T087,hsa-mir-335,hsa-miR-320a||Transcript,R2_entity_miss
+T088,beta-Catenin,β‑catenin||Gene,R2_entity_miss reported_name_miss
+T089,hsa-mir-20b,hsa-miR-20a-5p||Gene,R3_unmapped_entity
+T090,SYP,SYCP2||Gene,R2_entity_miss
+T091,ADAR1,DDR1||Receptor,R3_unmapped_entity
+T092,PRAS40_pT246,p40||Protein,R3_unmapped_entity
+T093,Syk,SYK expression||Protein,R3_unmapped_entity
+T094,SCD,SCD||Disease,R3_unmapped_entity
+T095,PKC-alpha,PKC||Enzyme,R3_unmapped_entity
+T096,hsa-mir-944,hsa-miR-424-5p||Transcript,R3_unmapped_entity
+T097,DJ-1,Cadherin-1 (CDH1)||Protein,R3_unmapped_entity
+T098,pT3-4,T3-4||Stage,R3_unmapped_entity
+T099,ERCC5,ERCC2||Gene,R3_unmapped_entity
+T100,Rictor,RORE||Gene,R3_unmapped_entity
+T101,p90RSK,pZVR||Variant,R3_unmapped_entity
+T102,PEA15,15 years||Phenotype,R3_unmapped_entity
+T103,UPK3A,"keratin 5, Gata3, and uroplakin 2||Gene",reported_name_miss
+T104,COG3,SOGA3||Gene,R3_unmapped_entity
+T105,DUSP4,DUSP5||Gene,R3_unmapped_entity
+T106,PKC-pan_BetaII_pS660,PKC||Enzyme,R3_unmapped_entity
+T107,ELF3,cT3||Mutation,reported_relation_miss
+T108,hsa-mir-512-1,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T109,ERCC1,ERCC1 isoform expression||Gene,R3_unmapped_entity
+T110,c-Abl,BCR-ABL||Gene,R3_unmapped_entity
+T111,cIAP,cIAP1 and cIAP2||Protein,R2_entity_miss
+T112,PKC-alpha_pS657,PKC||Enzyme,R3_unmapped_entity
+T113,TSC1,TSC2 mutation||Mutation,reported_relation_miss
+T114,CD20,CD20+ cells||Cell,R2_entity_miss reported_name_miss
+T115,hsa-mir-1247,hsa-miR-221-3p||Transcript,R3_unmapped_entity
+T116,eEF2K,E2F1 KO tumors||CellType,R3_unmapped_entity
+T117,hsa-mir-224,hsa-miR-424-5p||Transcript,R3_unmapped_entity
+T118,Bcl-xL,BCL||Disease,R3_unmapped_entity
+T119,eEF2,EEF1E1||Gene,R3_unmapped_entity
+T120,hsa-mir-99a,hsa-miR-20a-5p||Gene,R3_unmapped_entity
+T121,PDK1,PDK1||Protein,R3_unmapped_entity
+T122,hsa-mir-9-3,hsa-miR-1306-3p||Gene,R3_unmapped_entity
+T123,hsa-mir-526b,hsa-miR-1306-3p||Gene,R3_unmapped_entity
+T124,SF2,F2||Gene,R3_unmapped_entity
+T125,hsa-mir-196a-1,hsa-miR-320a||Gene,R3_unmapped_entity
+T126,Caspase-7_cleavedD198,cleaved caspase-dependent apoptosis||Process,R3_unmapped_entity
+T127,14-3-3_zeta,KLK14||Gene,R3_unmapped_entity
+T128,JAB1,JAK1||Gene,R3_unmapped_entity
+T129,GSK3-alpha-beta_pS21_S9,GSK3||Protein,R3_unmapped_entity
+T130,hsa-mir-519a-1,hsa-miR-320a||Gene,R3_unmapped_entity
+T131,Cyclin_E1,cyclin D1||Protein,R2_entity_miss
+T132,hsa-mir-934,hsa-miR-93-5p||Gene,R3_unmapped_entity
+T133,hsa-mir-520a,hsa-miR-320a||Gene,R3_unmapped_entity
+T134,INPP4B,BEP×4||Drug,R3_unmapped_entity
+T135,p38_MAPK,p38 MAPK pathway||Pathway,R2_entity_miss
+T136,ERBB3,ERBB2 mutation||Mutation,reported_relation_miss
+T137,Smac,MVAC||Drug,R3_unmapped_entity
+T138,Smad4,anti-SMAD4||Antibody,R3_unmapped_entity
+T139,hsa-mir-452,hsa-miR-424-5p||Transcript,R3_unmapped_entity
+T140,Transglutaminase,transglutaminase 4||Enzyme,R3_unmapped_entity
+T141,P-Cadherin,P-cadherins||Receptor,R2_entity_miss
+T142,hsa-mir-518c,hsa-miR-1306-3p||Gene,R3_unmapped_entity
+T143,ERK2,the ERK1/2 signaling pathway||Pathway,R2_entity_miss
+T144,IGFBP2,IGF2BP2||Gene,R3_unmapped_entity
+T145,Jak2,p-JAK2||Protein,R3_unmapped_entity
+T146,hsa-mir-517b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T147,ELF3,ELF-EMF||Chemical,R3_unmapped_entity
+T148,RB1,RB1 disruption||Mutation,reported_relation_miss
+T149,Raptor,Rapa||Chemical,R3_unmapped_entity
+T150,Rab25,RAB35||Gene,R2_entity_miss
+T151,hsa-mir-196a-2,miRNA-196a2 (rs11614913)||Gene,R3_unmapped_entity
+T152,ASXL2,GLRX2||Protein,R3_unmapped_entity
+T153,ACC1,ACC||Disease,R2_entity_miss
+T154,stage III-IV,"Stage III–IV, T3–4, and N1–3 stages||Disease",R3_unmapped_entity
+T155,PR,PR||Process,R2_entity_miss reported_name_miss
+T156,C-Raf_pS338,PA1233||CellLine,R3_unmapped_entity
+T157,Rab25,G25||Gene,reported_name_miss
+T158,hsa-mir-203b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity
+T159,MYC,MYCN amplification||Gene,reported_relation_miss
+T160,CDKN1A,Homozygous deletion of CDKN2A||Mutation,reported_relation_miss
+T161,IGF1R_pY1135_Y1136,IGF1/IGF-1R axis||Pathway,R3_unmapped_entity
+T162,HSP70,HSP27||Protein,R2_entity_miss
+T163,HER3,HER2 score 3+||Phenotype,R2_entity_miss

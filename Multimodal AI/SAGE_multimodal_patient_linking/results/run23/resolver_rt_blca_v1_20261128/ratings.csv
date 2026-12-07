@@ -1,0 +1,165 @@
+item,rating,note
+T000,wrong,"B-NHL cohort, unrelated"
+T001,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-1269b
+T002,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-9-2
+T003,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-516a-2
+T004,wrong,"AF- cohort string, unrelated"
+T005,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-205
+T006,partial,pathway named for LKB1; generic concept including feature
+T007,wrong,BCL2 is a different gene from BCL2A1
+T008,partial,"G6PD deficiency condition, not the protein itself"
+T009,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-105-1
+T010,wrong,MR image unrelated
+T011,wrong,ST14 different gene
+T012,wrong,asONs unrelated
+T013,wrong,CDKN2A different gene from CDKN1A
+T014,wrong,hsa-miR-320a is a different miRNA from hsa-mir-375
+T015,partial,"RAD51 activity process, generic concept of the protein"
+T016,wrong,hsa-miR-378a-3p is a different miRNA from hsa-mir-518f
+T017,wrong,pentoxifylline drug unrelated
+T018,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-135b
+T019,wrong,hsa-miR-320a is a different miRNA from hsa-mir-516a-1
+T020,wrong,Dvl2 different paralog from Dvl3
+T021,right,PAI-1 is SERPINE1; node type mislabelled Chemical
+T022,partial,phospho-antibody matched to total STAT3
+T023,wrong,ENO3 different gene from ENO2
+T024,wrong,composite collagen node
+T025,wrong,RBMS1 different gene
+T026,wrong,BR3 branch unrelated
+T027,wrong,hsa-miR-320a is a different miRNA from hsa-mir-512-2
+T028,wrong,claudin-16 different from claudin-7
+T029,wrong,hsa-miR-320a is a different miRNA from hsa-mir-200a
+T030,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-522
+T031,wrong,'6' variant string unrelated
+T032,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-675
+T033,wrong,cyclin D2 different from cyclin E2
+T034,wrong,MYBL2 different gene
+T035,wrong,hsa-miR-17-5p is a different miRNA from hsa-mir-187
+T036,wrong,annexin V different from annexin VII
+T037,wrong,RPL11 different gene
+T038,right,GSK3 node covers both alpha and beta measured
+T039,partial,STAT5 signaling generic; feature is STAT5A
+T040,right,same entity p16/CDKN2A
+T041,partial,caspase 3 cleavage process vs total caspase-3
+T042,wrong,ARL4D different gene
+T043,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-518b
+T044,wrong,SCCHN disease unrelated
+T045,right,heregulin 1 is NRG1
+T046,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-490
+T047,partial,specific PIK3CA variant vs gene-level mutation
+T048,wrong,ATRX mutation different gene
+T049,wrong,hsa-miR-320a is a different miRNA from hsa-mir-31
+T050,wrong,neighbours show pyruvate dehydrogenase kinase PDK1 not PDPK1
+T051,wrong,PROX1 different gene
+T052,wrong,PGK1 different gene
+T053,right,N-cadherin expression = CDH2
+T054,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-9-1
+T055,wrong,TSC2 mutation different gene
+T056,wrong,"Lck kinase, not SQSTM1"
+T057,wrong,CD66b different from CD49b
+T058,wrong,STAM2 different gene
+T059,wrong,"p40 is deltaNp63, not tubulin"
+T060,wrong,PVRL1 different gene
+T061,wrong,IRF8 different from IRF1
+T062,wrong,hsa-miR-320a is a different miRNA from hsa-mir-1269a
+T063,partial,RAS family matched to member NRAS
+T064,wrong,IRS I clinical trial unrelated
+T065,wrong,Smad7 different from Smad1
+T066,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-141
+T067,wrong,pS6 different protein
+T068,wrong,RASSF9 different gene
+T069,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-105-2
+T070,wrong,hsa-miR-378a-3p is a different miRNA from hsa-mir-483
+T071,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-520b
+T072,wrong,hsa-miR-17-5p is a different miRNA from hsa-mir-767
+T073,wrong,SIK1 different gene
+T074,wrong,PRDM1 different gene
+T075,wrong,89Sr radionuclide unrelated
+T076,wrong,miR-140 different from mir-141
+T077,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-525
+T078,wrong,CT26 cell line unrelated
+T079,wrong,hsa-miR-320a is a different miRNA from hsa-mir-519a-2
+T080,wrong,hsa-miR-320a is a different miRNA from hsa-mir-203a
+T081,wrong,hsa-miR-320a is a different miRNA from hsa-mir-517a
+T082,wrong,RPL11 unrelated to Rab11
+T083,wrong,"anti-CTLA-4 drug, not gene"
+T084,partial,PKC family vs PKC-delta phospho
+T085,wrong,"MEK inhibitor drug, not protein"
+T086,wrong,C- cohort string unrelated
+T087,wrong,hsa-miR-320a is a different miRNA from hsa-mir-335
+T088,right,beta-catenin = CTNNB1
+T089,wrong,miR-20a different from mir-20b
+T090,wrong,SYCP2 different gene
+T091,wrong,DDR1 different gene
+T092,wrong,p40 unrelated to PRAS40
+T093,right,SYK expression = SYK
+T094,wrong,SCD = sickle cell disease
+T095,partial,PKC family vs PKC-alpha
+T096,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-944
+T097,wrong,CDH1 unrelated to DJ-1
+T098,right,T3-4 stage = pT3-4
+T099,wrong,ERCC2 different from ERCC5
+T100,wrong,RORE unrelated
+T101,wrong,pZVR unrelated
+T102,wrong,15 years phenotype unrelated
+T103,wrong,composite node of several markers
+T104,wrong,SOGA3 different gene
+T105,wrong,DUSP5 different from DUSP4
+T106,partial,PKC family vs PKC-beta phospho
+T107,wrong,cT3 is clinical T stage
+T108,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-512-1
+T109,right,ERCC1 expression (isoforms) same gene
+T110,wrong,"BCR-ABL fusion, distinct composite entity"
+T111,partial,cIAP1/cIAP2 node includes BIRC2 (cIAP1)
+T112,partial,PKC family vs PKC-alpha phospho
+T113,wrong,"TSC2 mutation, different gene from TSC1"
+T114,partial,"CD20+ cell population, marker-defined concept"
+T115,wrong,hsa-miR-221-3p is a different miRNA from hsa-mir-1247
+T116,wrong,E2F1 KO tumors unrelated
+T117,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-224
+T118,wrong,BCL = B-cell lymphoma disease
+T119,wrong,EEF1E1 different gene
+T120,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-99a
+T121,wrong,neighbours show pyruvate dehydrogenase kinase PDK1 not PDPK1
+T122,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-9-3
+T123,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-526b
+T124,wrong,F2 prothrombin unrelated to SF2
+T125,wrong,hsa-miR-320a is a different miRNA from hsa-mir-196a-1
+T126,partial,generic cleaved-caspase apoptosis includes caspase-7
+T127,wrong,KLK14 different gene
+T128,wrong,JAK1 different from JAB1
+T129,partial,phospho GSK3 matched to total GSK3
+T130,wrong,hsa-miR-320a is a different miRNA from hsa-mir-519a-1
+T131,wrong,cyclin D1 different from cyclin E1
+T132,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-934
+T133,wrong,hsa-miR-320a is a different miRNA from hsa-mir-520a
+T134,wrong,BEP chemotherapy regimen
+T135,partial,p38 MAPK pathway generic vs MAPK14
+T136,wrong,ERBB2 different from ERBB3
+T137,wrong,MVAC regimen unrelated
+T138,partial,"antibody reagent against SMAD4, not the protein node"
+T139,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-452
+T140,wrong,TGM4 different from TGM2
+T141,right,P-cadherin = CDH3
+T142,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-518c
+T143,partial,ERK1/2 pathway generic vs ERK2
+T144,wrong,IGF2BP2 different from IGFBP2
+T145,partial,phospho-JAK2 vs total JAK2
+T146,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-517b
+T147,wrong,ELF-EMF electromagnetic field
+T148,right,RB1 disruption matches mutation/deletion
+T149,wrong,"rapamycin, not Raptor"
+T150,wrong,RAB35 different from RAB25
+T151,partial,rs11614913 variant of miR-196a2 rather than precursor itself
+T152,wrong,GLRX2 different gene
+T153,wrong,ACC = adrenocortical carcinoma
+T154,wrong,composite stage node mixing T and N stages
+T155,wrong,PR non-protein sense (clinical/process context)
+T156,wrong,PA1233 cell line unrelated
+T157,wrong,G25 unrelated
+T158,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-203b
+T159,wrong,MYCN different gene from MYC
+T160,wrong,"CDKN2A deletion, different gene"
+T161,partial,IGF1/IGF1R axis generic vs phospho-IGF1R
+T162,wrong,HSP27 different from HSP70
+T163,wrong,"HER2 score, not HER3"

@@ -1,0 +1,10 @@
+model,reference,pairs,mean_dC,share_C_better,mean_dlogHR,share_HR_better,adds_over_reference
+G single,"plain Cox (age, stage, grade, sex)",3,-0.0471,0.0,-0.163,0.0,False
+O single,"plain Cox (age, stage, grade, sex)",3,-0.0401,0.0,-0.3,0.0,False
+O+G avg,"plain Cox (age, stage, grade, sex)",3,-0.0147,0.0,-0.085,0.0,False
+O+G late,"plain Cox (age, stage, grade, sex)",3,-0.0068,0.0,0.076,1.0,False
+O+G+C avg,"plain Cox (age, stage, grade, sex)",3,0.0006,0.33,0.041,0.67,False
+O+G+C gate,"plain Cox (age, stage, grade, sex)",3,0.0013,0.33,0.075,0.67,False
+O+G+WSI_KEEP avg,"plain Cox (age, stage, grade, sex)",3,0.0022,1.0,-0.005,0.33,False
+O+G+C+WSI_KEEP avg,"plain Cox (age, stage, grade, sex)",3,0.0156,1.0,0.088,1.0,False
+O+G+C+WSI_KEEP concat_linear,"plain Cox (age, stage, grade, sex)",3,0.0031,1.0,0.002,0.33,False

@@ -1,0 +1,233 @@
+{
+ "n_patients": 411,
+ "features": {
+  "cna": 7,
+  "dclin": 4,
+  "demo": 2,
+  "mut": 23,
+  "outcome": 1,
+  "rna": 1
+ },
+ "code_sha256": "9d2cf85823779edfe4d39445e5f6aa4e1b32ea8df86510ceab41cd2f17da248d",
+ "smoke": false,
+ "A1": {
+  "site": {
+   "edges_minus_nonedges": 0.22633694156472994,
+   "lo": 0.09624236649001072,
+   "hi": 0.30918637776742147,
+   "aligned_minus_shuffled_edges": [
+    0.11345657707794543,
+    0.017180566848163478,
+    0.18207552754122455
+   ],
+   "aligned_minus_rna_only_edges": [
+    0.01346093352854072,
+    -0.08655129287388805,
+    0.0858142050581713
+   ],
+   "edges_minus_same_hospital_nonedges": [
+    0.23909267466862494,
+    0.07149749987315589,
+    0.34198652680781505
+   ],
+   "spearman_bins": [
+    0.9047619047619048,
+    0.3571428571428572,
+    0.9761904761904763
+   ],
+   "within_edge_gradient": {
+    "edge_bottom_third": 1.081042719894649,
+    "edge_top_third": 1.169206354151482
+   }
+  },
+  "random": {
+   "edges_minus_nonedges": 0.27120674102227305,
+   "lo": 0.1759562290909358,
+   "hi": 0.3144196327822523,
+   "aligned_minus_shuffled_edges": [
+    0.11497940814721708,
+    0.04535188027903516,
+    0.16278595471342
+   ],
+   "aligned_minus_rna_only_edges": [
+    0.025942544451648786,
+    -0.028384061853783026,
+    0.08473916464681823
+   ],
+   "edges_minus_same_hospital_nonedges": [
+    0.264675546810213,
+    0.12627807554521311,
+    0.3242167287065644
+   ],
+   "spearman_bins": [
+    1.0,
+    0.7142857142857144,
+    1.0
+   ],
+   "within_edge_gradient": {
+    "edge_bottom_third": 1.0742269727957308,
+    "edge_top_third": 1.2528261868874842
+   }
+  },
+  "released_in_sample": {
+   "edges": 1.2723415599731946,
+   "nonedges": 0.9801221763532221,
+   "kappa_edges": {
+    "cna": 0.10807588141531814,
+    "demo": 0.027940797075106653,
+    "outcome": 0.09627918346548583,
+    "rna": 0.7199383693351046,
+    "mut": 0.04855979487956965,
+    "dclin": 0.13635769491918764
+   },
+   "kappa_nonedges": {
+    "cna": -0.004085178864412917,
+    "demo": -0.0003696821145197518,
+    "outcome": -0.002268543316878375,
+    "rna": -0.018226378560930085,
+    "mut": -0.0019959133535257783,
+    "dclin": -0.0031418644824766652
+   },
+   "lift_edges_by_group": {
+    "cna": 1.4066922933886197,
+    "demo": 1.0025162888975663,
+    "outcome": 1.0655820351563454,
+    "rna": 2.1045236554281503,
+    "mut": 1.227026233764683,
+    "dclin": 1.1833061527662816
+   },
+   "lift_nonedges_by_group": {
+    "cna": 0.9712272297004645,
+    "demo": 0.9981068255522773,
+    "outcome": 0.9960449256182337,
+    "rna": 0.9647726676971504,
+    "mut": 0.9769926529124978,
+    "dclin": 0.9921466464467039
+   }
+  },
+  "A1a_pass": true,
+  "A1b_pass": true
+ },
+ "M1": {
+  "site": {
+   "cindex_neighbour_death_share": 0.5441950598715798,
+   "n_targets_death3": 251,
+   "n_dropped_censored_before_3y": 157
+  },
+  "random": {
+   "cindex_neighbour_death_share": 0.5765762567452428,
+   "n_targets_death3": 251,
+   "n_dropped_censored_before_3y": 157
+  }
+ },
+ "A5": {
+  "site": {
+   "n_calls_graph": 223,
+   "n_calls_random": 38,
+   "n_calls_filtered": 85,
+   "precision_graph": 0.6278026905829597,
+   "callweighted_base_graph": 0.1803588298854385,
+   "precision_random": 0.07894736842105263,
+   "callweighted_base_random": 0.18746357220094917,
+   "precision_filtered": 0.6823529411764706,
+   "share_filtered_too_few": 0.8963414634146342,
+   "graph_minus_base": [
+    0.4474438606975212,
+    0.33240573138136514,
+    0.5167234897335897
+   ],
+   "graph_minus_random": [
+    0.548855322161907,
+    0.3928250308886182,
+    0.6576931645529761
+   ],
+   "calls_per_summary_graph": 0.7935943060498221,
+   "rule": "pass",
+   "random_control_below_30_calls_fallback": false
+  },
+  "random": {
+   "n_calls_graph": 274,
+   "n_calls_random": 32,
+   "n_calls_filtered": 115,
+   "precision_graph": 0.5766423357664233,
+   "callweighted_base_graph": 0.18802298722349572,
+   "precision_random": 0.09375,
+   "callweighted_base_random": 0.1507373857793065,
+   "precision_filtered": 0.5478260869565217,
+   "share_filtered_too_few": 0.8673587081891581,
+   "graph_minus_base": [
+    0.38861934854292757,
+    0.3156625196835854,
+    0.4580406138714874
+   ],
+   "graph_minus_random": [
+    0.4828923357664233,
+    0.3416746195631953,
+    0.6002994968051611
+   ],
+   "calls_per_summary_graph": 0.8643533123028391,
+   "rule": "pass",
+   "random_control_below_30_calls_fallback": false
+  }
+ },
+ "M4": {
+  "r": {
+   "gene+meth": 0.7555555555555555,
+   "gene+meth+mirna": 0.8198095238095239,
+   "gene+meth+mirna+rppa": 0.8726349206349207,
+   "gene+meth+rppa": 0.8036825396825397,
+   "gene+mirna": 0.7838095238095238,
+   "gene+mirna+rppa": 0.8335873015873017,
+   "gene+rppa": 0.7526984126984126,
+   "gene+slide": 0.7525714285714286,
+   "gene+slide+meth": 0.8197460317460317,
+   "gene+slide+meth+mirna": 0.8805079365079365,
+   "gene+slide+meth+rppa": 0.8754285714285714,
+   "gene+slide+mirna": 0.8236190476190477,
+   "gene+slide+mirna+rppa": 0.8842539682539683,
+   "gene+slide+rppa": 0.8105396825396824,
+   "slide": 0.5257777777777778,
+   "slide+meth+mirna+rppa": 0.9003174603174603,
+   "gene+slide+meth+mirna+rppa": 1.0
+  },
+  "observed_patterns": [
+   "gene+meth",
+   "gene+meth+mirna",
+   "gene+meth+mirna+rppa",
+   "gene+slide+meth+mirna",
+   "gene+slide+meth+mirna+rppa",
+   "gene+slide+meth+rppa",
+   "slide+meth+mirna+rppa"
+  ],
+  "no_rna_patients": [
+   "TCGA-BT-A42B",
+   "TCGA-XF-A9SG",
+   "TCGA-XF-AAMF",
+   "TCGA-ZF-A9RG"
+  ]
+ },
+ "A4_weight_tertiles": {
+  "low": 1.1432042478504312,
+  "mid": 1.1162361332516162
+ },
+ "A4_shared_modality": {
+  "auc_patient_vector": 0.5994712643272786,
+  "auc_shared_modality": 0.5953391071916214,
+  "diff": -0.004132157135657177,
+  "lo": -0.015984243301287532,
+  "hi": 0.003323533223131837,
+  "overlap_2to3_diff": [
+   -0.07896507936507938,
+   -0.08512641012572206,
+   -0.07204874055415618
+  ],
+  "adopt_shared_modality": false
+ },
+ "M3": {
+  "median_own": 0.5133742450113907,
+  "null_median": -0.014775091820240234,
+  "null_95": 0.44829113992327035,
+  "passes": false,
+  "n_pairs": 1640
+ }
+}

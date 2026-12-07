@@ -1,0 +1,7 @@
+setting,top5,chance,lift
+reference: held-out TCGA sites (32 comp.),0.44,0.066,6.69
+transfer to the second cohort (32 comp.),0.205,0.066,3.12
+  shuffled-training control,0.076,0.066,1.15
+  transfer without target harmonization,0.129,0.066,1.96
+reference: held-out TCGA sites (64 comp.),0.407,0.066,6.18
+transfer (64 comp.),0.2,0.066,3.03

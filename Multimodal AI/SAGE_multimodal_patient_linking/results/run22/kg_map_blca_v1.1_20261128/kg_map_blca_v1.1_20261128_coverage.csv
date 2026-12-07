@@ -1,0 +1,8 @@
+group,entities,with_primary,share,primary_exact_or_curated,primary_partial,primary_in_giant,with_relation_node
+all,313,193,0.617,142,51,189,7
+concept,5,3,0.6,0,3,3,0
+gene,43,40,0.93,40,0,39,7
+mirna_precursor,50,10,0.2,7,3,9,0
+protein_antibody,215,140,0.651,95,45,138,0
+non_input (34),33,28,0.848,26,2,28,7
+input-derived only,280,165,0.589,116,49,161,0

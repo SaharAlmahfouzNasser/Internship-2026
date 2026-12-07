@@ -1,0 +1,13 @@
+cohort,embedding,clinical,plus_embedding,gain,gain_vs_random,share_pos_vs_random,passes
+HTMCP-CC,aligned_gene_slide,0.6,0.569,-0.031,0.016,0.56,False
+HTMCP-CC,gene,0.6,0.606,0.006,0.053,0.64,False
+HTMCP-CC,random_control,0.6,0.553,-0.046,,,False
+HTMCP-CC,slide,0.6,0.561,-0.039,0.007,0.56,False
+HTMCP-CC (meth subset),meth,0.588,0.584,-0.004,0.055,0.76,False
+HTMCP-CC (meth subset),random_control,0.588,0.528,-0.06,,,False
+TCGA-BLCA,aligned_gene_DX,0.657,0.654,-0.003,0.005,0.56,False
+TCGA-BLCA,aligned_gene_frozen,0.657,0.679,0.022,0.03,0.8,True
+TCGA-BLCA,gene,0.657,0.673,0.016,0.024,0.84,True
+TCGA-BLCA,random_control,0.657,0.649,-0.008,,,False
+TCGA-BLCA,slide_DX,0.657,0.665,0.008,0.016,0.68,False
+TCGA-BLCA,slide_frozen,0.657,0.651,-0.006,0.002,0.68,False

@@ -1,0 +1,9 @@
+encoder,arm,probe_raw,top5_site_raw,probe_centered,top5_site_centered,gain_vs_A_centered,bio_centered,R1_removes_by_itself,R2_worth_adding
+uni,A,0.689,2.65,0.014,0.7,0.0,0.514,False,False
+uni,B,0.596,2.46,0.013,0.57,0.001,0.513,False,False
+uni,M,0.555,2.27,0.013,0.51,0.001,0.508,False,False
+uni,V,0.545,2.27,0.013,0.56,0.001,0.516,False,False
+keep_backbone,A,0.634,2.44,0.01,0.57,0.0,0.489,False,False
+keep_backbone,B,0.554,2.33,0.01,0.58,0.0,0.492,False,False
+keep_backbone,M,0.473,2.1,0.01,0.57,0.0,0.507,False,False
+keep_backbone,V,0.461,2.1,0.007,0.61,0.002,0.513,False,False

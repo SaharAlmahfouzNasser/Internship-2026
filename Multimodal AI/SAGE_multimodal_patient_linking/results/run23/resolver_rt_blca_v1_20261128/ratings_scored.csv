@@ -1,0 +1,165 @@
+item,entity,node,source,rating,note
+T000,B-Raf,B-NHL samples||Cohort,R2_entity_miss,wrong,"B-NHL cohort, unrelated"
+T001,hsa-mir-1269b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-1269b
+T002,hsa-mir-9-2,hsa-miR-93-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-9-2
+T003,hsa-mir-516a-2,hsa-miR-1306-3p||Gene,R3_unmapped_entity,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-516a-2
+T004,A-Raf,AF−||Cohort,R3_unmapped_entity,wrong,"AF- cohort string, unrelated"
+T005,hsa-mir-205,hsa-miR-20a-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-205
+T006,LKB1,LKB1-AMPK signaling pathway||Pathway,R2_entity_miss,partial,pathway named for LKB1; generic concept including feature
+T007,Bcl2A1,BCL2||Gene,R3_unmapped_entity,wrong,BCL2 is a different gene from BCL2A1
+T008,G6PD,glucose-6-phosphate dehydrogenase (G6PD) deficiency||Mutation,R3_unmapped_entity,partial,"G6PD deficiency condition, not the protein itself"
+T009,hsa-mir-105-1,hsa-miR-20a-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-105-1
+T010,Rictor_pT1135,MR image||Image,R3_unmapped_entity,wrong,MR image unrelated
+T011,14-3-3_epsilon,ST14||Gene,R2_entity_miss,wrong,ST14 different gene
+T012,ASNS,asONs||Chemical,R3_unmapped_entity,wrong,asONs unrelated
+T013,CDKN1A,CDKN2A||Gene,R2_entity_miss,wrong,CDKN2A different gene from CDKN1A
+T014,hsa-mir-375,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-375
+T015,Rad51,RAD51 activity||Process,R2_entity_miss reported_name_miss,partial,"RAD51 activity process, generic concept of the protein"
+T016,hsa-mir-518f,hsa-miR-378a-3p||Transcript,R3_unmapped_entity,wrong,hsa-miR-378a-3p is a different miRNA from hsa-mir-518f
+T017,Paxillin,Pentoxifylline||Drug,R3_unmapped_entity,wrong,pentoxifylline drug unrelated
+T018,hsa-mir-135b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-135b
+T019,hsa-mir-516a-1,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-516a-1
+T020,Dvl3,Dvl2||Protein,R3_unmapped_entity,wrong,Dvl2 different paralog from Dvl3
+T021,PAI-1,PAI-1||Chemical,R2_entity_miss reported_name_miss,right,PAI-1 is SERPINE1; node type mislabelled Chemical
+T022,STAT3_pY705,STAT3||Gene,R2_entity_miss,partial,phospho-antibody matched to total STAT3
+T023,ENO2,ENO3||Gene,R2_entity_miss,wrong,ENO3 different gene from ENO2
+T024,Collagen_VI,"collagen alpha-1 chains V, VI and FGA||Protein",R3_unmapped_entity,wrong,composite collagen node
+T025,RBM15,RBMS1||Gene,R3_unmapped_entity,wrong,RBMS1 different gene
+T026,14-3-3_beta,the BR3 branch||Variant,R3_unmapped_entity,wrong,BR3 branch unrelated
+T027,hsa-mir-512-2,hsa-miR-320a||Transcript,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-512-2
+T028,Claudin-7,claudin-16||Protein,R2_entity_miss,wrong,claudin-16 different from claudin-7
+T029,hsa-mir-200a,hsa-miR-320a||Gene,R2_entity_miss,wrong,hsa-miR-320a is a different miRNA from hsa-mir-200a
+T030,hsa-mir-522,hsa-miR-424-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-522
+T031,MIG-6,6||Variant,R3_unmapped_entity,wrong,'6' variant string unrelated
+T032,hsa-mir-675,hsa-miR-424-5p||Transcript,R2_entity_miss,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-675
+T033,Cyclin_E2,cyclin D2 gene||Gene,R3_unmapped_entity,wrong,cyclin D2 different from cyclin E2
+T034,GAB2,MYBL2||Gene,R3_unmapped_entity,wrong,MYBL2 different gene
+T035,hsa-mir-187,hsa-miR-17-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-17-5p is a different miRNA from hsa-mir-187
+T036,Annexin_VII,annexin V||Protein,R3_unmapped_entity,wrong,annexin V different from annexin VII
+T037,Mre11,RPL11||Gene,R3_unmapped_entity,wrong,RPL11 different gene
+T038,GSK3-alpha-beta,GSK3||Protein,R3_unmapped_entity,right,GSK3 node covers both alpha and beta measured
+T039,STAT5-alpha,STAT5 signaling||Process,R3_unmapped_entity,partial,STAT5 signaling generic; feature is STAT5A
+T040,P16INK4A;CDKN2A,P16/CDKN2A||Gene,R2_entity_miss,right,same entity p16/CDKN2A
+T041,Caspase-3,caspase 3 cleavage||Process,R2_entity_miss,partial,caspase 3 cleavage process vs total caspase-3
+T042,BRD4,ARL4D||Gene,R3_unmapped_entity,wrong,ARL4D different gene
+T043,hsa-mir-518b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-518b
+T044,Stathmin,SCCHN||Disease,R3_unmapped_entity,wrong,SCCHN disease unrelated
+T045,Heregulin,increase in heregulin 1||Gene,R3_unmapped_entity,right,heregulin 1 is NRG1
+T046,hsa-mir-490,hsa-miR-424-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-490
+T047,PIK3CA,PIK3CA E545D||Mutation,reported_relation_miss,partial,specific PIK3CA variant vs gene-level mutation
+T048,ASXL2,ATRX mutation||Mutation,reported_relation_miss,wrong,ATRX mutation different gene
+T049,hsa-mir-31,hsa-miR-320a||Gene,R2_entity_miss,wrong,hsa-miR-320a is a different miRNA from hsa-mir-31
+T050,PDK1_pS241,PDK1||Protein,R3_unmapped_entity,wrong,neighbours show pyruvate dehydrogenase kinase PDK1 not PDPK1
+T051,PREX1,PROX1||Gene,R3_unmapped_entity,wrong,PROX1 different gene
+T052,EPPK1,PGK1||Protein,R3_unmapped_entity,wrong,PGK1 different gene
+T053,N-Cadherin,expression of N-cadherin||Protein,R3_unmapped_entity,right,N-cadherin expression = CDH2
+T054,hsa-mir-9-1,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-9-1
+T055,STAG2,TSC2 mutation||Mutation,reported_relation_miss,wrong,TSC2 mutation different gene
+T056,p62-LCK-ligand,Lck||Protein,R3_unmapped_entity,wrong,"Lck kinase, not SQSTM1"
+T057,CD49b,CD66b||Protein,R3_unmapped_entity,wrong,CD66b different from CD49b
+T058,STAG2,STAM2||Protein,R3_unmapped_entity,wrong,STAM2 different gene
+T059,Acetyl-a-Tubulin-Lys40,p40||Protein,R3_unmapped_entity,wrong,"p40 is deltaNp63, not tubulin"
+T060,ACVRL1,PVRL1||Gene,R3_unmapped_entity,wrong,PVRL1 different gene
+T061,IRF-1,IRF8||Gene,R3_unmapped_entity,wrong,IRF8 different from IRF1
+T062,hsa-mir-1269a,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-1269a
+T063,N-Ras,RAS||Protein,R2_entity_miss,partial,RAS family matched to member NRAS
+T064,IRS1,IRS I||ClinicalTrial,R3_unmapped_entity,wrong,IRS I clinical trial unrelated
+T065,Smad1,Smad7||Gene,R3_unmapped_entity,wrong,Smad7 different from Smad1
+T066,hsa-mir-141,hsa-miR-93-5p||Gene,R2_entity_miss,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-141
+T067,PEA15_pS116,pS6||Protein,R3_unmapped_entity,wrong,pS6 different protein
+T068,A-Raf_pS299,RASSF9||Gene,R3_unmapped_entity,wrong,RASSF9 different gene
+T069,hsa-mir-105-2,hsa-miR-20a-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-105-2
+T070,hsa-mir-483,hsa-miR-378a-3p||Transcript,R2_entity_miss,wrong,hsa-miR-378a-3p is a different miRNA from hsa-mir-483
+T071,hsa-mir-520b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-520b
+T072,hsa-mir-767,hsa-miR-17-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-17-5p is a different miRNA from hsa-mir-767
+T073,MEK1_pS217_S221,SIK1||Gene,R3_unmapped_entity,wrong,SIK1 different gene
+T074,PRDX1,PRDM1||Gene,R3_unmapped_entity,wrong,PRDM1 different gene
+T075,p90RSK_pT359_S363,89Sr||Compound,R3_unmapped_entity,wrong,89Sr radionuclide unrelated
+T076,hsa-mir-141,miR-140-3p||Transcript,reported_name_miss,wrong,miR-140 different from mir-141
+T077,hsa-mir-525,hsa-miR-1306-3p||Gene,R3_unmapped_entity,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-525
+T078,CD26,CT26||CellLine,R3_unmapped_entity,wrong,CT26 cell line unrelated
+T079,hsa-mir-519a-2,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-519a-2
+T080,hsa-mir-203a,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-203a
+T081,hsa-mir-517a,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-517a
+T082,Rab11,RPL11||Gene,R3_unmapped_entity,wrong,RPL11 unrelated to Rab11
+T083,CTLA4,anti–CTLA-4||Drug,reported_name_miss,wrong,"anti-CTLA-4 drug, not gene"
+T084,PKC-delta_pS664,PKC||Enzyme,R3_unmapped_entity,partial,PKC family vs PKC-delta phospho
+T085,MEK1,MEK inhibitors||Drug,R3_unmapped_entity,wrong,"MEK inhibitor drug, not protein"
+T086,C-Raf,C−||Cohort,R3_unmapped_entity,wrong,C- cohort string unrelated
+T087,hsa-mir-335,hsa-miR-320a||Transcript,R2_entity_miss,wrong,hsa-miR-320a is a different miRNA from hsa-mir-335
+T088,beta-Catenin,β‑catenin||Gene,R2_entity_miss reported_name_miss,right,beta-catenin = CTNNB1
+T089,hsa-mir-20b,hsa-miR-20a-5p||Gene,R3_unmapped_entity,wrong,miR-20a different from mir-20b
+T090,SYP,SYCP2||Gene,R2_entity_miss,wrong,SYCP2 different gene
+T091,ADAR1,DDR1||Receptor,R3_unmapped_entity,wrong,DDR1 different gene
+T092,PRAS40_pT246,p40||Protein,R3_unmapped_entity,wrong,p40 unrelated to PRAS40
+T093,Syk,SYK expression||Protein,R3_unmapped_entity,right,SYK expression = SYK
+T094,SCD,SCD||Disease,R3_unmapped_entity,wrong,SCD = sickle cell disease
+T095,PKC-alpha,PKC||Enzyme,R3_unmapped_entity,partial,PKC family vs PKC-alpha
+T096,hsa-mir-944,hsa-miR-424-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-944
+T097,DJ-1,Cadherin-1 (CDH1)||Protein,R3_unmapped_entity,wrong,CDH1 unrelated to DJ-1
+T098,pT3-4,T3-4||Stage,R3_unmapped_entity,right,T3-4 stage = pT3-4
+T099,ERCC5,ERCC2||Gene,R3_unmapped_entity,wrong,ERCC2 different from ERCC5
+T100,Rictor,RORE||Gene,R3_unmapped_entity,wrong,RORE unrelated
+T101,p90RSK,pZVR||Variant,R3_unmapped_entity,wrong,pZVR unrelated
+T102,PEA15,15 years||Phenotype,R3_unmapped_entity,wrong,15 years phenotype unrelated
+T103,UPK3A,"keratin 5, Gata3, and uroplakin 2||Gene",reported_name_miss,wrong,composite node of several markers
+T104,COG3,SOGA3||Gene,R3_unmapped_entity,wrong,SOGA3 different gene
+T105,DUSP4,DUSP5||Gene,R3_unmapped_entity,wrong,DUSP5 different from DUSP4
+T106,PKC-pan_BetaII_pS660,PKC||Enzyme,R3_unmapped_entity,partial,PKC family vs PKC-beta phospho
+T107,ELF3,cT3||Mutation,reported_relation_miss,wrong,cT3 is clinical T stage
+T108,hsa-mir-512-1,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-512-1
+T109,ERCC1,ERCC1 isoform expression||Gene,R3_unmapped_entity,right,ERCC1 expression (isoforms) same gene
+T110,c-Abl,BCR-ABL||Gene,R3_unmapped_entity,wrong,"BCR-ABL fusion, distinct composite entity"
+T111,cIAP,cIAP1 and cIAP2||Protein,R2_entity_miss,partial,cIAP1/cIAP2 node includes BIRC2 (cIAP1)
+T112,PKC-alpha_pS657,PKC||Enzyme,R3_unmapped_entity,partial,PKC family vs PKC-alpha phospho
+T113,TSC1,TSC2 mutation||Mutation,reported_relation_miss,wrong,"TSC2 mutation, different gene from TSC1"
+T114,CD20,CD20+ cells||Cell,R2_entity_miss reported_name_miss,partial,"CD20+ cell population, marker-defined concept"
+T115,hsa-mir-1247,hsa-miR-221-3p||Transcript,R3_unmapped_entity,wrong,hsa-miR-221-3p is a different miRNA from hsa-mir-1247
+T116,eEF2K,E2F1 KO tumors||CellType,R3_unmapped_entity,wrong,E2F1 KO tumors unrelated
+T117,hsa-mir-224,hsa-miR-424-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-224
+T118,Bcl-xL,BCL||Disease,R3_unmapped_entity,wrong,BCL = B-cell lymphoma disease
+T119,eEF2,EEF1E1||Gene,R3_unmapped_entity,wrong,EEF1E1 different gene
+T120,hsa-mir-99a,hsa-miR-20a-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-20a-5p is a different miRNA from hsa-mir-99a
+T121,PDK1,PDK1||Protein,R3_unmapped_entity,wrong,neighbours show pyruvate dehydrogenase kinase PDK1 not PDPK1
+T122,hsa-mir-9-3,hsa-miR-1306-3p||Gene,R3_unmapped_entity,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-9-3
+T123,hsa-mir-526b,hsa-miR-1306-3p||Gene,R3_unmapped_entity,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-526b
+T124,SF2,F2||Gene,R3_unmapped_entity,wrong,F2 prothrombin unrelated to SF2
+T125,hsa-mir-196a-1,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-196a-1
+T126,Caspase-7_cleavedD198,cleaved caspase-dependent apoptosis||Process,R3_unmapped_entity,partial,generic cleaved-caspase apoptosis includes caspase-7
+T127,14-3-3_zeta,KLK14||Gene,R3_unmapped_entity,wrong,KLK14 different gene
+T128,JAB1,JAK1||Gene,R3_unmapped_entity,wrong,JAK1 different from JAB1
+T129,GSK3-alpha-beta_pS21_S9,GSK3||Protein,R3_unmapped_entity,partial,phospho GSK3 matched to total GSK3
+T130,hsa-mir-519a-1,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-519a-1
+T131,Cyclin_E1,cyclin D1||Protein,R2_entity_miss,wrong,cyclin D1 different from cyclin E1
+T132,hsa-mir-934,hsa-miR-93-5p||Gene,R3_unmapped_entity,wrong,hsa-miR-93-5p is a different miRNA from hsa-mir-934
+T133,hsa-mir-520a,hsa-miR-320a||Gene,R3_unmapped_entity,wrong,hsa-miR-320a is a different miRNA from hsa-mir-520a
+T134,INPP4B,BEP×4||Drug,R3_unmapped_entity,wrong,BEP chemotherapy regimen
+T135,p38_MAPK,p38 MAPK pathway||Pathway,R2_entity_miss,partial,p38 MAPK pathway generic vs MAPK14
+T136,ERBB3,ERBB2 mutation||Mutation,reported_relation_miss,wrong,ERBB2 different from ERBB3
+T137,Smac,MVAC||Drug,R3_unmapped_entity,wrong,MVAC regimen unrelated
+T138,Smad4,anti-SMAD4||Antibody,R3_unmapped_entity,partial,"antibody reagent against SMAD4, not the protein node"
+T139,hsa-mir-452,hsa-miR-424-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-424-5p is a different miRNA from hsa-mir-452
+T140,Transglutaminase,transglutaminase 4||Enzyme,R3_unmapped_entity,wrong,TGM4 different from TGM2
+T141,P-Cadherin,P-cadherins||Receptor,R2_entity_miss,right,P-cadherin = CDH3
+T142,hsa-mir-518c,hsa-miR-1306-3p||Gene,R3_unmapped_entity,wrong,hsa-miR-1306-3p is a different miRNA from hsa-mir-518c
+T143,ERK2,the ERK1/2 signaling pathway||Pathway,R2_entity_miss,partial,ERK1/2 pathway generic vs ERK2
+T144,IGFBP2,IGF2BP2||Gene,R3_unmapped_entity,wrong,IGF2BP2 different from IGFBP2
+T145,Jak2,p-JAK2||Protein,R3_unmapped_entity,partial,phospho-JAK2 vs total JAK2
+T146,hsa-mir-517b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-517b
+T147,ELF3,ELF-EMF||Chemical,R3_unmapped_entity,wrong,ELF-EMF electromagnetic field
+T148,RB1,RB1 disruption||Mutation,reported_relation_miss,right,RB1 disruption matches mutation/deletion
+T149,Raptor,Rapa||Chemical,R3_unmapped_entity,wrong,"rapamycin, not Raptor"
+T150,Rab25,RAB35||Gene,R2_entity_miss,wrong,RAB35 different from RAB25
+T151,hsa-mir-196a-2,miRNA-196a2 (rs11614913)||Gene,R3_unmapped_entity,partial,rs11614913 variant of miR-196a2 rather than precursor itself
+T152,ASXL2,GLRX2||Protein,R3_unmapped_entity,wrong,GLRX2 different gene
+T153,ACC1,ACC||Disease,R2_entity_miss,wrong,ACC = adrenocortical carcinoma
+T154,stage III-IV,"Stage III–IV, T3–4, and N1–3 stages||Disease",R3_unmapped_entity,wrong,composite stage node mixing T and N stages
+T155,PR,PR||Process,R2_entity_miss reported_name_miss,wrong,PR non-protein sense (clinical/process context)
+T156,C-Raf_pS338,PA1233||CellLine,R3_unmapped_entity,wrong,PA1233 cell line unrelated
+T157,Rab25,G25||Gene,reported_name_miss,wrong,G25 unrelated
+T158,hsa-mir-203b,hsa-miR-19b-1-5p||Transcript,R3_unmapped_entity,wrong,hsa-miR-19b-1-5p is a different miRNA from hsa-mir-203b
+T159,MYC,MYCN amplification||Gene,reported_relation_miss,wrong,MYCN different gene from MYC
+T160,CDKN1A,Homozygous deletion of CDKN2A||Mutation,reported_relation_miss,wrong,"CDKN2A deletion, different gene"
+T161,IGF1R_pY1135_Y1136,IGF1/IGF-1R axis||Pathway,R3_unmapped_entity,partial,IGF1/IGF1R axis generic vs phospho-IGF1R
+T162,HSP70,HSP27||Protein,R2_entity_miss,wrong,HSP27 different from HSP70
+T163,HER3,HER2 score 3+||Phenotype,R2_entity_miss,wrong,"HER2 score, not HER3"

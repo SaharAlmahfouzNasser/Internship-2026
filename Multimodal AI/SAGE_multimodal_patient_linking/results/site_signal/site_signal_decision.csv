@@ -1,0 +1,9 @@
+encoder,arm,hospital_probe,chance,top5_ratio_site,bio_auc,bio_drop,removes_hospital_signal,keeps_biology,works
+keep_backbone,raw,0.717,0.05,2.08,0.644,0.0,False,True,False
+keep_backbone,center,0.018,0.05,1.29,0.616,0.028,True,False,False
+keep_backbone,combat,0.015,0.05,1.26,0.626,0.019,True,True,True
+keep_backbone,filter,0.174,0.05,1.79,0.527,0.118,False,False,False
+uni,raw,0.78,0.05,2.14,0.621,0.0,False,True,False
+uni,center,0.025,0.05,1.33,0.602,0.019,True,True,True
+uni,combat,0.025,0.05,1.29,0.608,0.013,True,True,True
+uni,filter,0.179,0.05,1.91,0.512,0.109,False,False,False

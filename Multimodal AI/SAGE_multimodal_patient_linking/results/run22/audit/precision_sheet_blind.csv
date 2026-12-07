@@ -1,0 +1,189 @@
+item,entity,entity_kind,genes,kg_node_id,kg_name,kg_type,kg_neighbours
+P000,Chk2_pT68,protein_antibody,CHEK2,CHEK2||Gene,CHEK2,Gene,increased risk of mortality; a range of kinases; DNA repair; C1 group; any copy number alteration
+P001,NDRG1_pT346,protein_antibody,NDRG1,NDRG1||Protein,NDRG1,Protein,stage of disease progression; bladder cancer; human hepatocellular carcinoma (HCC) samples; outcome in patients with bladder cancer; cell death
+P002,hsa-mir-141,mirna_precursor,,miR-141-3p||Gene,miR-141-3p,Gene,ZEB2
+P003,p27_pT157,protein_antibody,CDKN1B,CDKN1B||Gene,CDKN1B,Gene,siNETs; decreased disease-free survival; poor survival in bladder carcinoma; multiple endocrine neoplasia (MEN) syndrome MEN4; biochemical recurrence
+P004,PR,protein_antibody,PGR,PR||Gene,PR,Gene,HERPAI score; mutation status
+P005,MDM2,gene,MDM2,MDM2 amplification||Mutation,MDM2 amplification,Mutation,EGFR mutation
+P006,EGFR,protein_antibody,EGFR,EGFR||Gene,EGFR,Gene,lung cancer; Lung Adenocarcinoma (LUAD) and Lung Squamous Cell Carcinoma (LUSC); worse prognosis; proliferation and differentiation of breast epithelial cells; patients
+P007,YB-1,protein_antibody,YBX1,YB-1||Protein,YB-1,Protein,multiple solid tumors; XVir-N-31; squamous cell carcinoma of the bladder; BLCA; BlCA patients
+P008,YAP,protein_antibody,YAP1,YAP||Gene,YAP,Gene,CCT3; a neonatal-like pro-renewal niche; Fgfr2; High-Grade Serous Ovarian Cancer; FGF-2
+P009,YAP,protein_antibody,YAP1,YAP||Protein,YAP,Protein,DNA damage; p-H2AX foci; poor survival in glioblastoma patients; urothelial cell carcinoma from treatment-induced DNA damage; radioresistance
+P010,p38_MAPK,protein_antibody,MAPK14,Mapk14||Gene,Mapk14,Gene,colorectal cancer; AUC of 0.847; inflammatory cascade; neonatal septicemia; cytokine synthesis and apoptosis
+P011,Bid,protein_antibody,BID,Bid||Protein,Bid,Protein,caspases; initiator caspases
+P012,PDCD1,gene,PDCD1,PDCD1||Gene,PDCD1,Gene,CD274; 2q37.3 region in BRCA and LGG; the top 100 highest-weighted genes for CLF 6; HR group; CD8þ T cell
+P013,hsa-mir-200a,mirna_precursor,,miR-200a||Transcript,miR-200a,Transcript,anti-tumor function; invasive BC cells; tumor suppressor in triple-negative breast cancer; BC invasion; epithelial-mesenchymal transition
+P014,positive nodes,concept,,lymph node metastasis||Disease,lymph node metastasis,Disease,prostate cancer; XRCC2; Piwi-like 2; T1 appendiceal adenocarcinoma; Early-Onset Colorectal Cancer
+P015,NF1,gene,NF1,NF1||Gene,NF1,Gene,"Glioma; patients; imatinib; genetic mutations; breast cancer, lung cancer, colorectal cancer, pancreatic cancer, gastric cancer, cervix cancer, sarcoma, glioblastoma, kidney cancer, adenoid cystic cancer, endometrial cancer, desmoid cancer, urothelial cancer, liver cancer, Ewing cancer, brain cancer, adrenocortical cancer"
+P016,p27,protein_antibody,CDKN1B,p27||Protein,p27,Protein,CDKN1B; (−)-gochnatiolide B; EGFR actions; PROS1
+P017,ER-alpha_pS118,protein_antibody,ESR1,ER-α||Protein,ER-α,Protein,differentiated tumor and stromal regions; toremifene; CDH1; Hematoxylin & Eosin stained histology images; invasive lobular carcinoma
+P018,ATM,protein_antibody,ATM,ATM||Protein,ATM,Protein,DNA damage
+P019,FOXO3a,protein_antibody,FOXO3,FOXO3||Protein,FOXO3,Protein,AR-v19 depletion and overexpression; platinum sensitive and resistant epithelial ovarian cancer; worse outcome in bladder cancer; mTOR pathway
+P020,GSK3_pS9,protein_antibody,GSK3A GSK3B,GSK-3||Protein,GSK-3,Protein,CDK1; cyclin B1; 9-ING-41
+P021,TP53,gene,TP53,p53||Gene,p53,Gene,rhabdomyosarcoma; bladder cancer; Li-Fraumeni syndrome; outcome in patients with bladder cancer; muscle-invasive bladder cancer
+P022,HER2_pY1248,protein_antibody,ERBB2,HER2||Gene,HER2,Gene,; more aggressive phenotype; bladder cancer samples; tumors; human breast tumors
+P023,CDKN2A,gene,CDKN2A,Homozygous deletion of CDKN2A||Mutation,Homozygous deletion of CDKN2A,Mutation,muscle invasion in FGFR3-mutated tumours; Astrocytoma
+P024,Chk1_pS345,protein_antibody,CHEK1,CHK1||Gene,CHK1,Gene,chemoresistance in AML; relapse; cellular proliferation; apoptosis of MV4-11 cells; prognosis of AML patients
+P025,HER2_pY1248,protein_antibody,ERBB2,ERBB2||Gene,ERBB2,Gene,Cetuximab; favorable survival in LumB; MIBC; recurrence-free survival; HER2 amplicon markers
+P026,Bak,protein_antibody,BAK1,BAK1||Gene,BAK1,Gene,cell death; day 1; prognosis; adenocarcinoma
+P027,c-Met,protein_antibody,MET,c-MET||Protein,c-MET,Protein,TTP; prostate cancer; resistance to anti-angiogenic therapy; ESM-1; bone metastases
+P028,SETD2,protein_antibody,SETD2,SETD2||Gene,SETD2,Gene,clear cell RCC; bladder cancer; PRAD; metastasis in prostate cancer patients; renal cancer
+P029,JNK_pT183_pY185,protein_antibody,MAPK8,JNK||Protein,JNK,Protein,MMP-2; DICER1; senescence-like phenotype; viral infection; cell death
+P030,Bax,protein_antibody,BAX,BAX||Gene,BAX,Gene,cell death; both irradiated groups
+P031,c-Kit,protein_antibody,KIT,KIT||Protein,KIT,Protein,GRB7
+P032,STAT3_pY705,protein_antibody,STAT3,STAT3||Gene,STAT3,Gene,; AUC of 0.917; ECM stiffness-dependent progression in ovarian cancer; antibiotic resistance; metastasis of advanced ccRCC
+P033,CD274,gene,CD274,PD-L1||Protein,PD-L1,Protein,DTLL; NSCLC patients receiving anti-PD-1/anti-PD-L1 therapy; tumor infiltration by immune cells; gasdermin C expression; BCG
+P034,PPARG,gene,PPARG,PPARG||Gene,PPARG,Gene,differential expression in subcutaneous adipose tissue; urinary bladder carcinogenesis; neonatal septicemia; PND46 and PND90; PPAR pathway activation
+P035,Src_pY527,protein_antibody,SRC,SRC||Protein,SRC,Protein,HE
+P036,hsa-mir-200a,mirna_precursor,,miR-200a-3p||Gene,miR-200a-3p,Gene,Dicer protein translation; immune cell invasion; ZEB1; miR-16 binding to 3′-UTR of JNK2 mRNA; formation and metastasis of malignant tumors
+P037,RB1,gene,RB1,RB1||Protein,RB1,Protein,PSCCE; nondividing cells; 10 patients; R-point; Rb function
+P038,KRT5,gene,KRT5,KRT5||Gene,KRT5,Gene,luminal and basal molecular subtypes of bladder cancer; candidate basal markers; distinct prognostic subgroups of muscle-invasive urothelial bladder cancer; skin diseases; CDKN2A
+P039,hsa-mir-141,mirna_precursor,,miR-200 family||Gene,miR-200 family,Gene,epithelial phenotype of cancer cells; ZEB1 and SIP1; ZEB1; human ovarian carcinoma
+P040,DSC3,gene,DSC3,DSC3||Gene,DSC3,Gene,de novo MIBC groups; tumor progression in progressive and de novo MIBC; cancer progression
+P041,TP53,gene,TP53,p53||Protein,p53,Protein,Prostate cancer; Wilms tumor; S100P; ADSCs; corresponding transcription factors and target genes
+P042,p27_pT198,protein_antibody,CDKN1B,p27||Protein,p27,Protein,CDKN1B; (−)-gochnatiolide B; EGFR actions; PROS1
+P043,KRT20,gene,KRT20,KRT20||Gene,KRT20,Gene,hepatocellular carcinoma; distinct prognostic subgroups of muscle-invasive urothelial bladder cancer; CDKN2A; Neoplastic epithelial cells
+P044,TP53,gene,TP53,TP53||Gene,TP53,Gene,; cancer tumor; T24 cells; missense mutations; COAD
+P045,ERBB3,gene,ERBB3,ErbB3||Receptor,ErbB3,Receptor,BlCa tumor growth; HRG1; EGFR
+P046,Bim,protein_antibody,BCL2L11,Bim||Gene,Bim,Gene,the expression of Bim; apoptotic stimuli; the cytotoxicity of (−)-gochnatiolide B against T24 cells; (−)-gochnatiolide B
+P047,Akt,protein_antibody,AKT1 AKT2 AKT3,Akt||Protein,Akt,Protein,MK2206; SASH1; cell growth in vitro; DSS; siRNA
+P048,hsa-mir-210,mirna_precursor,,miR-210||Transcript,miR-210,Transcript,cRCC; HIF-1
+P049,FOXO3a_pS318_S321,protein_antibody,FOXO3,FOXO3||Protein,FOXO3,Protein,AR-v19 depletion and overexpression; platinum sensitive and resistant epithelial ovarian cancer; worse outcome in bladder cancer; mTOR pathway
+P050,hsa-mir-200b,mirna_precursor,,miR-200 family||Gene,miR-200 family,Gene,epithelial phenotype of cancer cells; ZEB1 and SIP1; ZEB1; human ovarian carcinoma
+P051,FOXO3a,protein_antibody,FOXO3,Foxo3||Gene,Foxo3,Gene,FOXO1; polyphyllin I-induced apoptosis and cell cycle arrest in bladder cancer; late passage PDXs
+P052,papillary,concept,,papillary||Phenotype,papillary,Phenotype,RAD50/BARD1; all patients with T1 tumors; FGFR3; FGFR-3 mutations
+P053,PDK1,protein_antibody,PDK1,PDK1||Protein,PDK1,Protein,metabolic activity; UCP2; SLC38A3; PDH; MCT1
+P054,p53,protein_antibody,TP53,p53||Gene,p53,Gene,rhabdomyosarcoma; bladder cancer; Li-Fraumeni syndrome; outcome in patients with bladder cancer; muscle-invasive bladder cancer
+P055,CCND1,gene,CCND1,CCND1||Gene,CCND1,Gene,poor survival in esophageal squamous cell carcinoma; UCB patients; IL-11; breast cancer; cell cycle progression
+P056,hsa-mir-200c,mirna_precursor,,miR-200 family||Gene,miR-200 family,Gene,epithelial phenotype of cancer cells; ZEB1 and SIP1; ZEB1; human ovarian carcinoma
+P057,Notch1,protein_antibody,NOTCH1,NOTCH1||Gene,NOTCH1,Gene,PSCCE; cancer tumor; CRC tumors; STAD tissues; a distinct subgroup of patients with adenoid cystic carcinoma
+P058,HER3,protein_antibody,ERBB3,ErbB3||Receptor,ErbB3,Receptor,BlCa tumor growth; HRG1; EGFR
+P059,c-Met,protein_antibody,MET,MET||Gene,MET,Gene,carbozantinib; TEX-related cancer driver genes; increased benefit from MET-directed targeted therapy; foretinib; renal cancer
+P060,p21,protein_antibody,CDKN1A,p21||Protein,p21,Protein,DNA damage; mitotic arrest; gene expression; p53; (−)-gochnatiolide B
+P061,ER-alpha,protein_antibody,ESR1,ER-α||Protein,ER-α,Protein,differentiated tumor and stromal regions; toremifene; CDH1; Hematoxylin & Eosin stained histology images; invasive lobular carcinoma
+P062,Chk1_pS296;CHEK1,protein_antibody,CHEK1,CHK1||Gene,CHK1,Gene,chemoresistance in AML; relapse; cellular proliferation; apoptosis of MV4-11 cells; prognosis of AML patients
+P063,ERK2,protein_antibody,MAPK1,ERK||Protein,ERK,Protein,acute and chronic inflammatory pain perception; ERBB2
+P064,PI3K-p110-alpha,protein_antibody,PIK3CA,PI3Kalpha||Protein,PI3Kalpha,Protein,cdks 4 and 6
+P065,c-Met_pY1235,protein_antibody,MET,MET||Gene,MET,Gene,carbozantinib; TEX-related cancer driver genes; increased benefit from MET-directed targeted therapy; foretinib; renal cancer
+P066,53BP1,protein_antibody,TP53BP1,53BP1||Protein,53BP1,Protein,"thyroid, skin and uterine cervical tumors; malignant potential of a range of human tumors; DNA-PKcs; the DNA damage response (DDR); Ki-67"
+P067,Bcl-2,protein_antibody,BCL2,BCL-2||Protein,BCL-2,Protein,emetine; Bcl-2 with bak or bim; GCTs; MDR development; apoptotic cascade
+P068,Bak,protein_antibody,BAK1,Bak||Protein,Bak,Protein,Vitamin K2
+P069,c-Kit,protein_antibody,KIT,KIT||Gene,KIT,Gene,chromosome 4; progression in the seminoma subtype of testicular germ cell tumors; 13.5% of cases; high-risk group
+P070,PR,protein_antibody,PGR,PGR||Gene,PGR,Gene,luminal markers; Mki67
+P071,KRT20,gene,KRT20,Cytokeratin 20||Protein,Cytokeratin 20,Protein,diagnostic marker
+P072,EGFR_pY1068,protein_antibody,EGFR,EGFR||Receptor,EGFR,Receptor,EGFR/Akt signaling; a receptor that is constitutively active; appropriate clinical management; bladder cancer; Negative or Indeterminate
+P073,YB-1_pS102,protein_antibody,YBX1,YB-1||Protein,YB-1,Protein,multiple solid tumors; XVir-N-31; squamous cell carcinoma of the bladder; BLCA; BlCA patients
+P074,mTOR_pS2448,protein_antibody,MTOR,mTOR||Protein,mTOR,Protein,"SASH1; niclosamide; cell growth in vitro; FL-AR, AR-v19 or T-AR; NKG7"
+P075,Bax,protein_antibody,BAX,Bax||Protein,Bax,Protein,cytochrome c; cells exposed to milk + δVB; cell death; after knockdown of LY6E; TP53
+P076,p27_pT198,protein_antibody,CDKN1B,CDKN1B||Gene,CDKN1B,Gene,siNETs; decreased disease-free survival; poor survival in bladder carcinoma; multiple endocrine neoplasia (MEN) syndrome MEN4; biochemical recurrence
+P077,MSH2,protein_antibody,MSH2,MSH2||Gene,MSH2,Gene,lung cancer; cells nuclei; prostate cancer bone metastasis; MSH6; normal epithelial cells
+P078,FASN,protein_antibody,FASN,FASN||Gene,FASN,Gene,bladder cancer; the most mutations; aerobic glycolysis; acute myeloid leukemia cells to differentiation therapy; chromosome 17
+P079,TP53,gene,TP53,mutant p53||Protein,mutant p53,Protein,U251; breast cancer; PBK/TOPK; chemoresistance of pancreatic adenocarcinoma cells to gemcitabine
+P080,EGFR_pY1068,protein_antibody,EGFR,EGFR||Gene,EGFR,Gene,lung cancer; Lung Adenocarcinoma (LUAD) and Lung Squamous Cell Carcinoma (LUSC); worse prognosis; proliferation and differentiation of breast epithelial cells; patients
+P081,BRCA2,gene,BRCA2,BRCA2 mutations||Mutation,BRCA2 mutations,Mutation,platinum-based chemotherapy sensitivity in ovarian cancer; Gleason score; patients; Talazoparib; predictive capacity for platinum-based chemotherapy outcomes
+P082,PI3K-p85,protein_antibody,PIK3R1 PIK3R2,PIK3R1||Gene,PIK3R1,Gene,HE; loss-of-function mutations; TCGA-LUAD cohort
+P083,GSK3_pS9,protein_antibody,GSK3A GSK3B,GSK3||Protein,GSK3,Protein,type 2 diabetes mellitus; Alzheimer’s disease
+P084,TAZ,protein_antibody,WWTR1,TAZ||Protein,TAZ,Protein,"progression, invasion, and metastasis; TERT-NHUC; Etv5; FGFR3; phosphorylation of proteins"
+P085,Src_pY416,protein_antibody,SRC,SRC||Protein,SRC,Protein,HE
+P086,Chk2_pT68,protein_antibody,CHEK2,CHK2||Gene,CHK2,Gene,13.5% of cases
+P087,Tuberin_pT1462,protein_antibody,TSC2,TSC2||Gene,TSC2,Gene,tuberin; TSC; angiomyolipoma; chromosome 16; LZTS2
+P088,hsa-mir-200a,mirna_precursor,,miR-200 family||Gene,miR-200 family,Gene,epithelial phenotype of cancer cells; ZEB1 and SIP1; ZEB1; human ovarian carcinoma
+P089,PDCD1,gene,PDCD1,PD-1||Gene,PD-1,Gene,cluster II; high-risk group
+P090,CDKN2A,gene,CDKN2A,CDKN2A||Gene,CDKN2A,Gene,KRT14; cell growth in vitro; worse outcome of MIBC patients; Prostate cancer; KRT6C
+P091,CTLA4,gene,CTLA4,CTLA-4||Receptor,CTLA-4,Receptor,RCC; antitumor therapy; high-risk group; B7-H1; immune checkpoint inhibitors
+P092,AR,protein_antibody,AR,AR||Receptor,AR,Receptor,prostate cancer; acetylation; androgens; a number of factors; DHT
+P093,P16INK4A;CDKN2A,protein_antibody,CDKN2A,CDKN2A||Gene,CDKN2A,Gene,KRT14; cell growth in vitro; worse outcome of MIBC patients; Prostate cancer; KRT6C
+P094,Rb,protein_antibody,RB1,RB1||Protein,RB1,Protein,PSCCE; nondividing cells; 10 patients; R-point; Rb function
+P095,hsa-mir-675,mirna_precursor,,miR-675||Gene,miR-675,Gene,TGF-β
+P096,Akt_pS473,protein_antibody,AKT1 AKT2 AKT3,Akt||Protein,Akt,Protein,MK2206; SASH1; cell growth in vitro; DSS; siRNA
+P097,HSP70,protein_antibody,HSPA1A,HSPA1A||Gene,HSPA1A,Gene,poorer outcomes; bladder cancer; Ovarian; HSPA1L
+P098,AMPK_pT172,protein_antibody,PRKAA1,AMPK||Protein,AMPK,Protein,siRNA; its function as a tumor suppressor; mitophagy and autophagy flux; cellular adaptation to energetic stress; glucose starvation
+P099,EGFR,protein_antibody,EGFR,EGFR||Receptor,EGFR,Receptor,EGFR/Akt signaling; a receptor that is constitutively active; appropriate clinical management; bladder cancer; Negative or Indeterminate
+P100,PIK3CA,gene,PIK3CA,PIK3CA||Gene,PIK3CA,Gene,all HR positive cases; lung adenocarcinoma tissues; cancer tumor; development of cancers; risk in CSCC patients
+P101,MYC,gene,MYC,MYC||Gene,MYC,Gene,cancer tumor; prostate cancer; 8q24.21; NMIBC recurrence; RRM1
+P102,HER3_pY1289,protein_antibody,ERBB3,ErbB3||Receptor,ErbB3,Receptor,BlCa tumor growth; HRG1; EGFR
+P103,KMT2C,gene,KMT2C,Kmt2c||Gene,Kmt2c,Gene,bladder cancer; BLCA; HIS patients; RA-BT group; EMT
+P104,Src,protein_antibody,SRC,SRC||Protein,SRC,Protein,HE
+P105,p27,protein_antibody,CDKN1B,CDKN1B||Gene,CDKN1B,Gene,siNETs; decreased disease-free survival; poor survival in bladder carcinoma; multiple endocrine neoplasia (MEN) syndrome MEN4; biochemical recurrence
+P106,FGFR3,gene,FGFR3,FGFR3||Gene,FGFR3,Gene,both groups; immunosuppressive TME in bladder cancer; PFS; human bladder and cervix carcinomas; 43.75% of the analyzed cohort
+P107,Lck,protein_antibody,LCK,LCK||Gene,LCK,Gene,PVRIG
+P108,PDCD1,gene,PDCD1,PD-1||Receptor,PD-1,Receptor,anti-PD-1 monoclonal antibody; bladder and kidney cancer; CD30; patients with high-risk AML; ICOS
+P109,TAZ,protein_antibody,WWTR1,TAZ||Gene,TAZ,Gene,poor prognosis; FGFR3; in cells with ETV5 knockdown; Etv5
+P110,FGFR3,gene,FGFR3,FGFR-3 mutations||Gene,FGFR-3 mutations,Gene,"papillary adenomas; tumors; the occurrence of NMIBC tumor; greater than 40% of invasive pT2 tumors; LG, HG NMIBC and normal urothelium"
+P111,NF-kB-p65_pS536,protein_antibody,RELA,RELA||Protein,RELA,Protein,Eif5a KO
+P112,SHP-2_pY542,protein_antibody,PTPN11,PTPN11||Gene,PTPN11,Gene,persistent EJ28Pi cells
+P113,Myosin-IIa_pS1943,protein_antibody,MYH9,MYH9||Gene,MYH9,Gene,squamous cell carcinoma; rare kidney disease producing glomerulosclerosis and podocyte effacement; genetic mutations
+P114,FGFR3,gene,FGFR3,FGFR3||Protein,FGFR3,Protein,FGFR3; MIBC; MAPK signaling pathway; Etv5
+P115,p38_pT180_Y182,protein_antibody,MAPK14,p38||Protein,p38,Protein,Dkk-1; immune inflammatory response; epidermal growth factor receptor
+P116,Bad_pS112,protein_antibody,BAD,BAD||Gene,BAD,Gene,day 1
+P117,E-Cadherin,protein_antibody,CDH1,E-cadherin||Protein,E-cadherin,Protein,worse survival; ADSCs; SYMPK; expression of N-cadherin; parental SUIT-2 cells
+P118,Cyclin_D1,protein_antibody,CCND1,CCND1||Gene,CCND1,Gene,poor survival in esophageal squamous cell carcinoma; UCB patients; IL-11; breast cancer; cell cycle progression
+P119,hsa-mir-210,mirna_precursor,,miR210||Gene,miR210,Gene,6.23-fold
+P120,EP300,gene,EP300,EP300||Gene,EP300,Gene,EJ28Pi; MIBC; RRAS2; persistent EJ28Pi cells
+P121,PTEN,protein_antibody,PTEN,PTEN||Gene,PTEN,Gene,poor survival; prostate cancer; aggressive tumor growth; ATRX; advanced prostatic cancer
+P122,ERBB2,gene,ERBB2,ERBB2 mutation||Mutation,ERBB2 mutation,Mutation,solid tumor
+P123,4E-BP1_pT70,protein_antibody,EIF4EBP1,4E-BP1||Protein,4E-BP1,Protein,survival of MIBC
+P124,Chk1,protein_antibody,CHEK1,CHK1||Gene,CHK1,Gene,chemoresistance in AML; relapse; cellular proliferation; apoptosis of MV4-11 cells; prognosis of AML patients
+P125,YAP_pS127,protein_antibody,YAP1,YAP||Protein,YAP,Protein,DNA damage; p-H2AX foci; poor survival in glioblastoma patients; urothelial cell carcinoma from treatment-induced DNA damage; radioresistance
+P126,p38_MAPK,protein_antibody,MAPK14,p38||Protein,p38,Protein,Dkk-1; immune inflammatory response; epidermal growth factor receptor
+P127,CHGA,gene,CHGA,CHGA||Gene,CHGA,Gene,COAD; GOT1 tumors
+P128,p38_pT180_Y182,protein_antibody,MAPK14,Mapk14||Gene,Mapk14,Gene,colorectal cancer; AUC of 0.847; inflammatory cascade; neonatal septicemia; cytokine synthesis and apoptosis
+P129,Bad_pS112,protein_antibody,BAD,BAD||Protein,BAD,Protein,CSTF2
+P130,hsa-mir-335,mirna_precursor,,miR-335-5p||Transcript,miR-335-5p,Transcript,tumor suppressor
+P131,c-Kit,protein_antibody,KIT,c-KIT||Receptor,c-KIT,Receptor,the development of pacemaker activity and peristalsis of the gut; spermatogonial stem cells; the human ureter; canine transitional cell carcinoma; impaired ureteral peristaltic activity
+P132,Cyclin_D1,protein_antibody,CCND1,cyclin D1||Protein,cyclin D1,Protein,MicroRNA-16; aggressive MCL; GLS; PROS1
+P133,c-Myc,protein_antibody,MYC,MYC||Gene,MYC,Gene,cancer tumor; prostate cancer; 8q24.21; NMIBC recurrence; RRM1
+P134,Akt,protein_antibody,AKT1 AKT2 AKT3,AKT1||Gene,AKT1,Gene,cancer progression in EWS; apoptotic signalling pathway; EWS samples; hAM homogenate; SAS-mediated ferroptosis
+P135,MAPK_pT202_Y204,protein_antibody,MAPK1 MAPK3,ERK||Protein,ERK,Protein,acute and chronic inflammatory pain perception; ERBB2
+P136,Bcl-2,protein_antibody,BCL2,BCL2||Gene,BCL2,Gene,paclitaxel resistance; prostate cancer; carcinogenesis and development of castrate resistance in prostate cancer; HRK; 177Lu-octreotate group
+P137,ERBB2,gene,ERBB2,ERBB2||Gene,ERBB2,Gene,Cetuximab; favorable survival in LumB; MIBC; recurrence-free survival; HER2 amplicon markers
+P138,KMT2D,gene,KMT2D,KMT2D mutation||Mutation,KMT2D mutation,Mutation,BBN tumors; Kdm6a; adenocarcinoma; tumorigenesis; untreated bladders
+P139,c-Met_pY1235,protein_antibody,MET,c-MET||Protein,c-MET,Protein,TTP; prostate cancer; resistance to anti-angiogenic therapy; ESM-1; bone metastases
+P140,PR,protein_antibody,PGR,PR||Receptor,PR,Receptor,FBC; G25; features of disease aggressiveness; AUROC of 0.89; clinical outcomes
+P141,HER2,protein_antibody,ERBB2,ERBB2||Gene,ERBB2,Gene,Cetuximab; favorable survival in LumB; MIBC; recurrence-free survival; HER2 amplicon markers
+P142,Caveolin-1,protein_antibody,CAV1,caveolin-1||Protein,caveolin-1,Protein,penile tissue of aged rats; metastatic spread; bilateral cavernous nerve injury; cell death; human ovarian carcinoma
+P143,PI3K-p110-alpha,protein_antibody,PIK3CA,PIK3CA||Gene,PIK3CA,Gene,all HR positive cases; lung adenocarcinoma tissues; cancer tumor; development of cancers; risk in CSCC patients
+P144,ERK2,protein_antibody,MAPK1,MAPK1||Protein,MAPK1,Protein,PAS; beta-catenin; cell cycle progression; HE
+P145,CTLA4,gene,CTLA4,CTLA-4||Protein,CTLA-4,Protein,COMMD6; cluster I; survival; TIGIT; COMMD2
+P146,ATM,protein_antibody,ATM,ATM||Gene,ATM,Gene,"Bladder Cancer Patients Treated With Immune Checkpoint Inhibitors; Experiment 2; immune cells, cytokines, and stromal cells; C1 group; veliparib"
+P147,hsa-mir-483,mirna_precursor,,miRNA-483-5p||Gene,miRNA-483-5p,Gene,AFW; hepatocellular carcinoma; AFP
+P148,Fibronectin,protein_antibody,FN1,FN1||Gene,FN1,Gene,metastatic spread; cell migration; BLCA cell motility; more aggressive phenotype; pterygium pathogenesis
+P149,high,concept,,"immune, stromal, and ESTIMATE scores||Measurement","immune, stromal, and ESTIMATE scores",Measurement,C1 immune subtype; RS group; CDS score; PROS1; Cluster 1
+P150,YAP_pS127,protein_antibody,YAP1,YAP1||Protein,YAP1,Protein,phosphorylation of proteins
+P151,Chk2,protein_antibody,CHEK2,CHEK2||Gene,CHEK2,Gene,increased risk of mortality; a range of kinases; DNA repair; C1 group; any copy number alteration
+P152,p27_pT157,protein_antibody,CDKN1B,p27||Protein,p27,Protein,CDKN1B; (−)-gochnatiolide B; EGFR actions; PROS1
+P153,mTOR,protein_antibody,MTOR,mTOR||Protein,mTOR,Protein,"SASH1; niclosamide; cell growth in vitro; FL-AR, AR-v19 or T-AR; NKG7"
+P154,hsa-mir-429,mirna_precursor,,miR-200 family||Gene,miR-200 family,Gene,epithelial phenotype of cancer cells; ZEB1 and SIP1; ZEB1; human ovarian carcinoma
+P155,Annexin-1,protein_antibody,ANXA1,Anxa1||Gene,Anxa1,Gene,Sox9; E-resi1 and E-resi2 clusters; resistant cells; mitochondrial fission; drug resistance in bladder cancer
+P156,KRT5,gene,KRT5,CK5||Protein,CK5,Protein,121 patients; OS; overall survival; 102 patients; BC 2.5D organoid cells
+P157,p53,protein_antibody,TP53,TP53||Gene,TP53,Gene,; cancer tumor; T24 cells; missense mutations; COAD
+P158,AR,protein_antibody,AR,AR||Protein,AR,Protein,"three distinct, modular domains; AR downstream target gene expression; RXFP2; high-grade sarcomas; CRPC samples"
+P159,JNK_pT183_pY185,protein_antibody,MAPK8,JNK||Enzyme,JNK,Enzyme,ALDH1A1 transcription
+P160,CDKN2A,gene,CDKN2A,p16||Protein,p16,Protein,HIF-1 alpha; primary and recurrent tumors; human papillomavirus; loss of p16ink4a; LGUC
+P161,Lck,protein_antibody,LCK,Lck||Protein,Lck,Protein,initiating typical biochemical signaling pathways downstream of the TCR
+P162,MAPK_pT202_Y204,protein_antibody,MAPK1 MAPK3,MAPK3||Gene,MAPK3,Gene,Rapa-PLGA NPs; bladder cancer; Sha-miR-71a; high-grade sarcomas; BBC
+P163,Akt_pT308,protein_antibody,AKT1 AKT2 AKT3,Akt||Protein,Akt,Protein,MK2206; SASH1; cell growth in vitro; DSS; siRNA
+P164,Shc_pY317,protein_antibody,SHC1,SHC1||Gene,SHC1,Gene,inhibitory immune tumor microenvironment
+P165,ERBB2,gene,ERBB2,HER2||Gene,HER2,Gene,; more aggressive phenotype; bladder cancer samples; tumors; human breast tumors
+P166,Rb_pS807_S811,protein_antibody,RB1,RB1||Protein,RB1,Protein,PSCCE; nondividing cells; 10 patients; R-point; Rb function
+P167,Tuberin,protein_antibody,TSC2,TSC2||Gene,TSC2,Gene,tuberin; TSC; angiomyolipoma; chromosome 16; LZTS2
+P168,NF2,protein_antibody,NF2,NF2||Gene,NF2,Gene,AUROC of 0·768 (0·750–0·801)
+P169,FoxM1,protein_antibody,FOXM1,FoxM1||Protein,FoxM1,Protein,DIB; DNA repair; ABCG2; cell migration
+P170,KRT20,gene,KRT20,CK 20||Protein,CK 20,Protein,Piwi-like 2; Piwi-like 1; GATA3-defined luminal subtype; 85%
+P171,hsa-mir-31,mirna_precursor,,miR-31||Gene,miR-31,Gene,differentiation of mesenchymal cells
+P172,hsa-mir-210,mirna_precursor,,miR-210||Gene,miR-210,Gene,cRCC
+P173,CD274,gene,CD274,PDL1||Protein,PDL1,Protein,PD-L1; C1 immune subtype; CXCL10+ macrophages; CXCL10 + macrophages
+P174,TP53,gene,TP53,TP53 mutation||Mutation,TP53 mutation,Mutation,poor survival prospects; DFS or MRD events; survival; FerrScore; tumour mutational burden (TMB)
+P175,YAP_pS127,protein_antibody,YAP1,YAP||Gene,YAP,Gene,CCT3; a neonatal-like pro-renewal niche; Fgfr2; High-Grade Serous Ovarian Cancer; FGF-2
+P176,CDKN1A,gene,CDKN1A,p21||Protein,p21,Protein,DNA damage; mitotic arrest; gene expression; p53; (−)-gochnatiolide B
+P177,Caspase-8,protein_antibody,CASP8,CASP8||Gene,CASP8,Gene,Head and neck; cell death; all immune cell types; lymphoma development; genetic mutations
+P178,high,concept,,tumor-infiltrating immune cells||Cell,tumor-infiltrating immune cells,Cell,tumor microvessels; trastuzumab benefit; HER2 positive breast carcinomas; necroptosis; miR-106a-5p
+P179,P16INK4A;CDKN2A,protein_antibody,CDKN2A,p16||Protein,p16,Protein,HIF-1 alpha; primary and recurrent tumors; human papillomavirus; loss of p16ink4a; LGUC
+P180,p53,protein_antibody,TP53,p53||Protein,p53,Protein,Prostate cancer; Wilms tumor; S100P; ADSCs; corresponding transcription factors and target genes
+P181,ERCC2,gene,ERCC2,ERCC2||Gene,ERCC2,Gene,DNA damage; cisplatin sensitivity; recurrence-free survival; RFs; missense mutations
+P182,PR,protein_antibody,PGR,PR||Protein,PR,Protein,differentiated tumor and stromal regions; CDH1; Hematoxylin & Eosin stained histology images; invasive lobular carcinoma; improved survival
+P183,high,concept,,higher immune cell infiltration||Process,higher immune cell infiltration,Process,MSH6; NT5E; necroptosis; PROS1; tumorigenesis
+P184,FBXW7,gene,FBXW7,FBXW7||Gene,FBXW7,Gene,detectable phenotype; gastric cancer; adenocarcinoma
+P185,PARP_cleaved,protein_antibody,PARP1,PARP||Protein,PARP,Protein,lower OS in patients undergoing autologous hematopoietic stem cell transplantation; bortezomib; repairing single-strand DNA breaks; high-risk group; AR-v19 depletion
+P186,CTLA4,gene,CTLA4,CTLA4||Gene,CTLA4,Gene,the surface of T cells; T-cell activation; RNF31; tumor immune environment; cRCC
+P187,EGFR_pY1173,protein_antibody,EGFR,EGFR||Gene,EGFR,Gene,lung cancer; Lung Adenocarcinoma (LUAD) and Lung Squamous Cell Carcinoma (LUSC); worse prognosis; proliferation and differentiation of breast epithelial cells; patients

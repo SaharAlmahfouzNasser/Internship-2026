@@ -1,0 +1,165 @@
+item,entity,entity_kind,genes,phospho_site,relation,kg_node_id,kg_name,kg_type,kg_neighbours
+T000,B-Raf,protein_antibody,BRAF,,,B-NHL samples||Cohort,B-NHL samples,Cohort,DLBCL
+T001,hsa-mir-1269b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T002,hsa-mir-9-2,mirna_precursor,,,,hsa-miR-93-5p||Gene,hsa-miR-93-5p,Gene,Chemosensitivity; FAT4 expression
+T003,hsa-mir-516a-2,mirna_precursor,,,,hsa-miR-1306-3p||Gene,hsa-miR-1306-3p,Gene,poor outcome; FJX1 expression; significantly reduced expression in COAD
+T004,A-Raf,protein_antibody,ARAF,,,AF−||Cohort,AF−,Cohort,ablation success
+T005,hsa-mir-205,mirna_precursor,,,,hsa-miR-20a-5p||Gene,hsa-miR-20a-5p,Gene,FAT4 expression
+T006,LKB1,protein_antibody,STK11,,,LKB1-AMPK signaling pathway||Pathway,LKB1-AMPK signaling pathway,Pathway,"SCAMP1-AS1; exosomes; SCAMP1-AS1; cell growth, polarity, and energy balance"
+T007,Bcl2A1,protein_antibody,BCL2A1,,,BCL2||Gene,BCL2,Gene,prostate cancer; cell death; genetic mutations; GFI1; localized prostate cancer; CXCL10; GFI1ΔCD8 CD8+ T cells; mTOR
+T008,G6PD,protein_antibody,G6PD,,,glucose-6-phosphate dehydrogenase (G6PD) deficiency||Mutation,glucose-6-phosphate dehydrogenase (G6PD) deficiency,Mutation,nitrofurantoin
+T009,hsa-mir-105-1,mirna_precursor,,,,hsa-miR-20a-5p||Gene,hsa-miR-20a-5p,Gene,FAT4 expression
+T010,Rictor_pT1135,protein_antibody,RICTOR,T1135,,MR image||Image,MR image,Image,prostate; same sparse coeﬃcient vector (c)
+T011,14-3-3_epsilon,protein_antibody,YWHAE,,,ST14||Gene,ST14,Gene,PD-L1; poor prognosis; cancer progression; macrophages; higher immune cell infiltration; tumor microenvironment (TME); Tregs; normal epithelial cells
+T012,ASNS,protein_antibody,ASNS,,,asONs||Chemical,asONs,Chemical,circTRAM1-56
+T013,CDKN1A,gene,CDKN1A,,has_mutation,CDKN2A||Gene,CDKN2A,Gene,bladder cancer; tumors; BC; gene expression; MIBC; DFS; FGFR3; pancreatic cancer
+T014,hsa-mir-375,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T015,Rad51,protein_antibody,RAD51,,,RAD51 activity||Process,RAD51 activity,Process,RAD51D
+T016,hsa-mir-518f,mirna_precursor,,,,hsa-miR-378a-3p||Transcript,hsa-miR-378a-3p,Transcript,"BRCA2; HTN; lncRNAs (XR-927199.2, NR-149049.1, ENST00000626251, ENST00000602290, XR-001755028.1, NR-0397904.1, NR-036480.1); thyroid cancer development"
+T017,Paxillin,protein_antibody,PXN,,,Pentoxifylline||Drug,Pentoxifylline,Drug,hypotension; TGF-β1–mediated pathway of inflammation
+T018,hsa-mir-135b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T019,hsa-mir-516a-1,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T020,Dvl3,protein_antibody,DVL3,,,Dvl2||Protein,Dvl2,Protein,Wnt/beta-catenin signal pathway
+T021,PAI-1,protein_antibody,SERPINE1,,,PAI-1||Chemical,PAI-1,Chemical,testosterone levels
+T022,STAT3_pY705,protein_antibody,STAT3,Y705,,STAT3||Gene,STAT3,Gene,"PD-L1; autophagy; ; immune regulation; STAT3 transcription factor; neonatal septicemia; growth, proliferation, migration and invasion; PD-L1 activity"
+T023,ENO2,gene,ENO2,,,ENO3||Gene,ENO3,Gene,signature MRDEGs; Hprt1; GPCPD1
+T024,Collagen_VI,protein_antibody,COL6A1,,,"collagen alpha-1 chains V, VI and FGA||Protein","collagen alpha-1 chains V, VI and FGA",Protein,the relapse of BC
+T025,RBM15,protein_antibody,RBM15,,,RBMS1||Gene,RBMS1,Gene,"higher immune cell infiltration; ferroptosis regulation; cell growth in vitro; endothelial cells; immune cells, cytokines, and stromal cells; colon cancer metastasis; oxaliplatin-resistant colorectal cancer cells; ferroptosis resistance"
+T026,14-3-3_beta,protein_antibody,YWHAB,,,the BR3 branch||Variant,the BR3 branch,Variant,CAFs; E_SPP1
+T027,hsa-mir-512-2,mirna_precursor,,,,hsa-miR-320a||Transcript,hsa-miR-320a,Transcript,GLB1
+T028,Claudin-7,protein_antibody,CLDN7,,,claudin-16||Protein,claudin-16,Protein,claudin-19
+T029,hsa-mir-200a,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T030,hsa-mir-522,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T031,MIG-6,protein_antibody,ERRFI1,,,6||Variant,6,Variant,voiding dysfunction; NKG2A+ DP CD8 TILs; NKG2A− DP CD8 TILs
+T032,hsa-mir-675,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T033,Cyclin_E2,protein_antibody,CCNE2,,,cyclin D2 gene||Gene,cyclin D2 gene,Gene,Prostate cancer
+T034,GAB2,protein_antibody,GAB2,,,MYBL2||Gene,MYBL2,Gene,SNAIL1
+T035,hsa-mir-187,mirna_precursor,,,,hsa-miR-17-5p||Gene,hsa-miR-17-5p,Gene,FAT4 expression
+T036,Annexin_VII,protein_antibody,ANXA7,,,annexin V||Protein,annexin V,Protein,cell death; CASP3
+T037,Mre11,protein_antibody,MRE11,,,RPL11||Gene,RPL11,Gene,patients with bladder disease; prospective cohort
+T038,GSK3-alpha-beta,protein_antibody,GSK3A GSK3B,,,GSK3||Protein,GSK3,Protein,Alzheimer’s disease; type 2 diabetes mellitus
+T039,STAT5-alpha,protein_antibody,STAT5A,,,STAT5 signaling||Process,STAT5 signaling,Process,PD-L1; Pd1−/− Treg cells
+T040,P16INK4A;CDKN2A,protein_antibody,CDKN2A,,,P16/CDKN2A||Gene,P16/CDKN2A,Gene,urothelial carcinoma; gene silencing; 9p21
+T041,Caspase-3,protein_antibody,CASP3,,,caspase 3 cleavage||Process,caspase 3 cleavage,Process,EHDV-TAU
+T042,BRD4,protein_antibody,BRD4,,,ARL4D||Gene,ARL4D,Gene,BLCA diagnosis and prognosis
+T043,hsa-mir-518b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T044,Stathmin,protein_antibody,STMN1,,,SCCHN||Disease,SCCHN,Disease,OGG1
+T045,Heregulin,protein_antibody,NRG1,,,increase in heregulin 1||Gene,increase in heregulin 1,Gene,cisplatin
+T046,hsa-mir-490,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T047,PIK3CA,gene,PIK3CA,,has_mutation,PIK3CA E545D||Mutation,PIK3CA E545D,Mutation,wild-type
+T048,ASXL2,gene,ASXL2,,has_mutation,ATRX mutation||Mutation,ATRX mutation,Mutation,"Glioblastoma, IDH1-wildtype; AS tumors; targeted adjuvant therapy"
+T049,hsa-mir-31,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T050,PDK1_pS241,protein_antibody,PDPK1,S241,,PDK1||Protein,PDK1,Protein,SLC38A3; metabolic activity; PDH; UCP2; MCT1
+T051,PREX1,protein_antibody,PREX1,,,PROX1||Gene,PROX1,Gene,neurogenesis
+T052,EPPK1,protein_antibody,EPPK1,,,PGK1||Protein,PGK1,Protein,carcinoma; Parkinson's disease; RT4; RT4 cells; ATP generation; amyloid plaques; amyloid-related neuropathies; prognosis in most cancers
+T053,N-Cadherin,protein_antibody,CDH2,,,expression of N-cadherin||Protein,expression of N-cadherin,Protein,cell migration; E-cadherin; the risk of recurrence; hypoxic conditions; SFXN1; hAM homogenate; Nanaomycin K; SHMT2
+T054,hsa-mir-9-1,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T055,STAG2,gene,STAG2,,has_mutation,TSC2 mutation||Mutation,TSC2 mutation,Mutation,renal cysts; mammalian target of rapamycin (mTOR) pathway; TSC2 protein; hyperactivation of the mTOR pathway
+T056,p62-LCK-ligand,protein_antibody,SQSTM1,,,Lck||Protein,Lck,Protein,initiating typical biochemical signaling pathways downstream of the TCR
+T057,CD49b,protein_antibody,ITGA2,,,CD66b||Protein,CD66b,Protein,overall survival
+T058,STAG2,gene,STAG2,,has_mutation,STAM2||Protein,STAM2,Protein,modulating tumor growth and progression; metastatic spread; STAM2; JAK/STAT pathway; BC cell proliferation and migration; BCa cells; Stat3 signal transduction pathway; GFAT1
+T059,Acetyl-a-Tubulin-Lys40,protein_antibody,TUBA1B,,,p40||Protein,p40,Protein,squamous carcinoma of the cervix
+T060,ACVRL1,protein_antibody,ACVRL1,,,PVRL1||Gene,PVRL1,Gene,PVR
+T061,IRF-1,protein_antibody,IRF1,,,IRF8||Gene,IRF8,Gene,bladder cancer; overall survival; prognosis; OS; CD8+; improved survival; immunotherapy; PFS
+T062,hsa-mir-1269a,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T063,N-Ras,protein_antibody,NRAS,,,RAS||Protein,RAS,Protein,GRB7
+T064,IRS1,protein_antibody,IRS1,,,IRS I||ClinicalTrial,IRS I,ClinicalTrial,radical prostatectomy
+T065,Smad1,protein_antibody,SMAD1,,,Smad7||Gene,Smad7,Gene,"PD-L1; gemcitabine; pancreatic cancer; progression, invasion, and metastasis; VHL; PDAC; bowel disease; NF-κB"
+T066,hsa-mir-141,mirna_precursor,,,,hsa-miR-93-5p||Gene,hsa-miR-93-5p,Gene,Chemosensitivity; FAT4 expression
+T067,PEA15_pS116,protein_antibody,PEA15,S116,,pS6||Protein,pS6,Protein,a pattern of recurrence; PI3K; risk of recurrence and progression; HER2 positive breast carcinomas; lymph node status; relapse; CTL; predicting disease progression and recurrence risk
+T068,A-Raf_pS299,protein_antibody,ARAF,S299,,RASSF9||Gene,RASSF9,Gene,adverse prognostic factor
+T069,hsa-mir-105-2,mirna_precursor,,,,hsa-miR-20a-5p||Gene,hsa-miR-20a-5p,Gene,FAT4 expression
+T070,hsa-mir-483,mirna_precursor,,,,hsa-miR-378a-3p||Transcript,hsa-miR-378a-3p,Transcript,"BRCA2; HTN; lncRNAs (XR-927199.2, NR-149049.1, ENST00000626251, ENST00000602290, XR-001755028.1, NR-0397904.1, NR-036480.1); thyroid cancer development"
+T071,hsa-mir-520b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T072,hsa-mir-767,mirna_precursor,,,,hsa-miR-17-5p||Gene,hsa-miR-17-5p,Gene,FAT4 expression
+T073,MEK1_pS217_S221,protein_antibody,MAP2K1,S217_S221,,SIK1||Gene,SIK1,Gene,BC invasion
+T074,PRDX1,protein_antibody,PRDX1,,,PRDM1||Gene,PRDM1,Gene,genetic mutations
+T075,p90RSK_pT359_S363,protein_antibody,RPS6KA1,T359_S363,,89Sr||Compound,89Sr,Compound,bone pain
+T076,hsa-mir-141,mirna_precursor,,,,miR-140-3p||Transcript,miR-140-3p,Transcript,cellular proliferation; pro-regenerative miRNAs
+T077,hsa-mir-525,mirna_precursor,,,,hsa-miR-1306-3p||Gene,hsa-miR-1306-3p,Gene,poor outcome; FJX1 expression; significantly reduced expression in COAD
+T078,CD26,protein_antibody,DPP4,,,CT26||CellLine,CT26,CellLine,OATD-02
+T079,hsa-mir-519a-2,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T080,hsa-mir-203a,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T081,hsa-mir-517a,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T082,Rab11,protein_antibody,RAB11A RAB11B,,,RPL11||Gene,RPL11,Gene,patients with bladder disease; prospective cohort
+T083,CTLA4,gene,CTLA4,,,anti–CTLA-4||Drug,anti–CTLA-4,Drug,bladder cancer; anti–PD-1; NSCLC; melanoma; Nf1-OPG; MSI or dMMR status; Nf1-OPG mice; men with localized prostate cancer
+T084,PKC-delta_pS664,protein_antibody,PRKCD,S664,,PKC||Enzyme,PKC,Enzyme,phosphorylation of proteins; DG; transcription of connective tissue constituents
+T085,MEK1,protein_antibody,MAP2K1,,,MEK inhibitors||Drug,MEK inhibitors,Drug,poor prognosis
+T086,C-Raf,protein_antibody,RAF1,,,C−||Cohort,C−,Cohort,shape differences
+T087,hsa-mir-335,mirna_precursor,,,,hsa-miR-320a||Transcript,hsa-miR-320a,Transcript,GLB1
+T088,beta-Catenin,protein_antibody,CTNNB1,,,β‑catenin||Gene,β‑catenin,Gene,neuronal bladder cancer
+T089,hsa-mir-20b,mirna_precursor,,,,hsa-miR-20a-5p||Gene,hsa-miR-20a-5p,Gene,FAT4 expression
+T090,SYP,gene,SYP,,,SYCP2||Gene,SYCP2,Gene,cell growth in vitro; Factor 1
+T091,ADAR1,protein_antibody,ADAR,,,DDR1||Receptor,DDR1,Receptor,STAT3 transcription factor
+T092,PRAS40_pT246,protein_antibody,AKT1S1,T246,,p40||Protein,p40,Protein,squamous carcinoma of the cervix
+T093,Syk,protein_antibody,SYK,,,SYK expression||Protein,SYK expression,Protein,Ticagrelor
+T094,SCD,protein_antibody,SCD,,,SCD||Disease,SCD,Disease,priapism; ischemic priapism; NETosis; Ischemic priapism; invasive bacterial infections; 85% of men; stuttering ischemic priapism; ischemic priapism
+T095,PKC-alpha,protein_antibody,PRKCA,,,PKC||Enzyme,PKC,Enzyme,phosphorylation of proteins; DG; transcription of connective tissue constituents
+T096,hsa-mir-944,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T097,DJ-1,protein_antibody,PARK7,,,Cadherin-1 (CDH1)||Protein,Cadherin-1 (CDH1),Protein,expression
+T098,pT3-4,concept,,,has_clinical_finding,T3-4||Stage,T3-4,Stage,worse OS and CSS
+T099,ERCC5,protein_antibody,ERCC5,,,ERCC2||Gene,ERCC2,Gene,prognosis; RFs; recurrence-free survival; DNA damage; missense mutations; cisplatin sensitivity; cisplatin sensitivity
+T100,Rictor,protein_antibody,RICTOR,,,RORE||Gene,RORE,Gene,REVERBA
+T101,p90RSK,protein_antibody,RPS6KA1,,,pZVR||Variant,pZVR,Variant,prostate cancer
+T102,PEA15,protein_antibody,PEA15,,,15 years||Phenotype,15 years,Phenotype,bladder cancer
+T103,UPK3A,gene,UPK3A,,,"keratin 5, Gata3, and uroplakin 2||Gene","keratin 5, Gata3, and uroplakin 2",Gene,Vimentin
+T104,COG3,protein_antibody,COG3,,,SOGA3||Gene,SOGA3,Gene,autophagy
+T105,DUSP4,protein_antibody,DUSP4,,,DUSP5||Gene,DUSP5,Gene,bladder cancer; overall survival; cellular proliferation; antitumor immunity; RFs; CD8 T-cell infiltration; MAPK signaling pathway; compound 27
+T106,PKC-pan_BetaII_pS660,protein_antibody,PRKCB,S660,,PKC||Enzyme,PKC,Enzyme,phosphorylation of proteins; DG; transcription of connective tissue constituents
+T107,ELF3,gene,ELF3,,has_mutation,cT3||Mutation,cT3,Mutation,patient DFS and OS
+T108,hsa-mir-512-1,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T109,ERCC1,protein_antibody,ERCC1,,,ERCC1 isoform expression||Gene,ERCC1 isoform expression,Gene,non-small cell lung carcinoma
+T110,c-Abl,protein_antibody,ABL1,,,BCR-ABL||Gene,BCR-ABL,Gene,chronic myeloid leukemia (CML)
+T111,cIAP,protein_antibody,BIRC2,,,cIAP1 and cIAP2||Protein,cIAP1 and cIAP2,Protein,cell death
+T112,PKC-alpha_pS657,protein_antibody,PRKCA,S657,,PKC||Enzyme,PKC,Enzyme,phosphorylation of proteins; DG; transcription of connective tissue constituents
+T113,TSC1,protein_antibody,TSC1,,has_mutation,TSC2 mutation||Mutation,TSC2 mutation,Mutation,renal cysts; mammalian target of rapamycin (mTOR) pathway; TSC2 protein; hyperactivation of the mTOR pathway
+T114,CD20,protein_antibody,MS4A1,,,CD20+ cells||Cell,CD20+ cells,Cell,prognosis; CD8+; reduced infiltration of CD20+ cells
+T115,hsa-mir-1247,mirna_precursor,,,,hsa-miR-221-3p||Transcript,hsa-miR-221-3p,Transcript,Metformin; HTN; GAS5; FJX1; this work; FJX1; lower OS rates; COAD tissues
+T116,eEF2K,protein_antibody,EEF2K,,,E2F1 KO tumors||CellType,E2F1 KO tumors,CellType,E2F1
+T117,hsa-mir-224,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T118,Bcl-xL,protein_antibody,BCL2L1,,,BCL||Disease,BCL,Disease,angiogenesis
+T119,eEF2,protein_antibody,EEF2,,,EEF1E1||Gene,EEF1E1,Gene,higher immune cell infiltration; cytokine therapy; immune infiltrate
+T120,hsa-mir-99a,mirna_precursor,,,,hsa-miR-20a-5p||Gene,hsa-miR-20a-5p,Gene,FAT4 expression
+T121,PDK1,protein_antibody,PDPK1,,,PDK1||Protein,PDK1,Protein,SLC38A3; metabolic activity; PDH; UCP2; MCT1
+T122,hsa-mir-9-3,mirna_precursor,,,,hsa-miR-1306-3p||Gene,hsa-miR-1306-3p,Gene,poor outcome; FJX1 expression; significantly reduced expression in COAD
+T123,hsa-mir-526b,mirna_precursor,,,,hsa-miR-1306-3p||Gene,hsa-miR-1306-3p,Gene,poor outcome; FJX1 expression; significantly reduced expression in COAD
+T124,SF2,protein_antibody,SRSF1,,,F2||Gene,F2,Gene,bladder cancer
+T125,hsa-mir-196a-1,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T126,Caspase-7_cleavedD198,protein_antibody,CASP7,,,cleaved caspase-dependent apoptosis||Process,cleaved caspase-dependent apoptosis,Process,LY96
+T127,14-3-3_zeta,protein_antibody,YWHAZ,,,KLK14||Gene,KLK14,Gene,prognosis; elevated risk of prostate-specific antigen relapse
+T128,JAB1,protein_antibody,COPS5,,,JAK1||Gene,JAK1,Gene,TEX-related cancer driver genes
+T129,GSK3-alpha-beta_pS21_S9,protein_antibody,GSK3A GSK3B,S21_S9,,GSK3||Protein,GSK3,Protein,Alzheimer’s disease; type 2 diabetes mellitus
+T130,hsa-mir-519a-1,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T131,Cyclin_E1,protein_antibody,CCNE1,,,cyclin D1||Protein,cyclin D1,Protein,GLS; PROS1; aggressive MCL; MicroRNA-16
+T132,hsa-mir-934,mirna_precursor,,,,hsa-miR-93-5p||Gene,hsa-miR-93-5p,Gene,Chemosensitivity; FAT4 expression
+T133,hsa-mir-520a,mirna_precursor,,,,hsa-miR-320a||Gene,hsa-miR-320a,Gene,GLB1; retinoic acid; RUNX2; GLB1 expression; glucocorticoid-induced ONFH
+T134,INPP4B,protein_antibody,INPP4B,,,BEP×4||Drug,BEP×4,Drug,HDCT; EP×4; patients with intermediate-risk and poor-risk disease; advanced GCT with intermediate-risk and poor-risk features; Ifosfamide-based regimens; the standard regimen for advanced GCT
+T135,p38_MAPK,protein_antibody,MAPK14,,,p38 MAPK pathway||Pathway,p38 MAPK pathway,Pathway,DUSP5; compound 27
+T136,ERBB3,gene,ERBB3,,has_mutation,ERBB2 mutation||Mutation,ERBB2 mutation,Mutation,solid tumor
+T137,Smac,protein_antibody,DIABLO,,,MVAC||Drug,MVAC,Drug,neoadjuvant therapy; MVAC; patients who progress following treatment with gemcitabine/cisplatin; single-agent cisplatin; patients with pT3b/T4a and/or N+ disease; CISCA
+T138,Smad4,protein_antibody,SMAD4,,,anti-SMAD4||Antibody,anti-SMAD4,Antibody,Smad3
+T139,hsa-mir-452,mirna_precursor,,,,hsa-miR-424-5p||Transcript,hsa-miR-424-5p,Transcript,HTN
+T140,Transglutaminase,protein_antibody,TGM2,,,transglutaminase 4||Enzyme,transglutaminase 4,Enzyme,semenogelins I and II
+T141,P-Cadherin,protein_antibody,CDH3,,,P-cadherins||Receptor,P-cadherins,Receptor,placenta
+T142,hsa-mir-518c,mirna_precursor,,,,hsa-miR-1306-3p||Gene,hsa-miR-1306-3p,Gene,poor outcome; FJX1 expression; significantly reduced expression in COAD
+T143,ERK2,protein_antibody,MAPK1,,,the ERK1/2 signaling pathway||Pathway,the ERK1/2 signaling pathway,Pathway,SASH1; SEMA3C
+T144,IGFBP2,protein_antibody,IGFBP2,,,IGF2BP2||Gene,IGF2BP2,Gene,BCa diagnosis; BCa cell lines and tissues; MAFG-DT
+T145,Jak2,protein_antibody,JAK2,,,p-JAK2||Protein,p-JAK2,Protein,PUGNAc
+T146,hsa-mir-517b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T147,ELF3,gene,ELF3,,has_mutation,ELF-EMF||Chemical,ELF-EMF,Chemical,cell death
+T148,RB1,gene,RB1,,has_deep_deletion has_mutation,RB1 disruption||Mutation,RB1 disruption,Mutation,reduction in survival; PSCCE
+T149,Raptor,protein_antibody,RPTOR,,,Rapa||Chemical,Rapa,Chemical,anti-proliferative effects; Akt-FOXO-mTOR signaling pathway
+T150,Rab25,protein_antibody,RAB25,,,RAB35||Gene,RAB35,Gene,exosomes from bladder urine
+T151,hsa-mir-196a-2,mirna_precursor,,,,miRNA-196a2 (rs11614913)||Gene,miRNA-196a2 (rs11614913),Gene,breast cancer (BCa)
+T152,ASXL2,gene,ASXL2,,has_mutation,GLRX2||Protein,GLRX2,Protein,plasma cells; immune-activated cells; mitochondrial function and cell death; normal mitochondrial functions; BC specimens
+T153,ACC1,protein_antibody,ACACA,,,ACC||Disease,ACC,Disease,GARS1; Adrenal Cortical Carcinoma; Adrenal adenomas; SYMPK; CPSF2; glycolysis pathway; oxidative phosphorylation pathway; functional
+T154,stage III-IV,concept,,,has_clinical_finding,"Stage III–IV, T3–4, and N1–3 stages||Disease","Stage III–IV, T3–4, and N1–3 stages",Disease,higher risk scores
+T155,PR,protein_antibody,PGR,,,PR||Process,PR,Process,N stage; MIA; postoperative elevated CA199; tumor site (antrum); preoperative elevated CEA
+T156,C-Raf_pS338,protein_antibody,RAF1,S338,,PA1233||CellLine,PA1233,CellLine,gemcitabine
+T157,Rab25,protein_antibody,RAB25,,,G25||Gene,G25,Gene,MYC; mitosis counting methods; histologic structure; ER; invasive lobular carcinoma; HER-2(neu/ErbB2); PR; ER and PR status
+T158,hsa-mir-203b,mirna_precursor,,,,hsa-miR-19b-1-5p||Transcript,hsa-miR-19b-1-5p,Transcript,"MAPK signaling pathway; circRNA-06154; mRNAs (MAPK10 and ASTN1); circRNAs (circRNA-06154, circRNA-11809, circRNA-05080, circRNA-05031, circRNA-06462) and mRNAs (RYR1, IL6R, ASTN1, SIAE, etc.)"
+T159,MYC,gene,MYC,,has_amplification,MYCN amplification||Gene,MYCN amplification,Gene,prognosis; rapid disease progression; EFS for infants without MYCN amplification
+T160,CDKN1A,gene,CDKN1A,,has_mutation,Homozygous deletion of CDKN2A||Mutation,Homozygous deletion of CDKN2A,Mutation,Astrocytoma; muscle invasion in FGFR3-mutated tumours
+T161,IGF1R_pY1135_Y1136,protein_antibody,IGF1R,Y1135_Y1136,,IGF1/IGF-1R axis||Pathway,IGF1/IGF-1R axis,Pathway,"proliferation, metastasis and invasion in BLCA cells"
+T162,HSP70,protein_antibody,HSPA1A,,,HSP27||Protein,HSP27,Protein,hormone-refractory prostate cancer
+T163,HER3,protein_antibody,ERBB3,,,HER2 score 3+||Phenotype,HER2 score 3+,Phenotype,set of training examples

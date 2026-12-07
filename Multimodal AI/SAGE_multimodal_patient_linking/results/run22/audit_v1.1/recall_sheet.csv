@@ -1,0 +1,41 @@
+item,entity,genes,candidates
+U000,Jak2,JAK2,"phospho-JAK2 (p-JAK2)||Protein [Protein, degree 1] ;; p-JAK2||Protein [Protein, degree 1] ;; JAK2 and STAT3 phosphorylation||Protein [Protein, degree 1]"
+U001,A-Raf_pS299,ARAF,(none)
+U002,hsa-mir-516a-1,,(none)
+U003,STAG2,STAG2,(none)
+U004,C-Raf_pS338,RAF1,(none)
+U005,SF2,SRSF1,"CPSF2||Gene [Gene, degree 8] ;; CSF2||Gene [Gene, degree 4] ;; TNFRSF25||Gene [Gene, degree 2] ;; SRSF2||Gene [Gene, degree 2] ;; CPSF2||Protein [Protein, degree 1]"
+U006,Rictor_pT1135,RICTOR,(none)
+U007,Cyclin_E2,CCNE2,"high mRNA expression of CCNE1, CCNE2, CDK2, E2F1, E2F2, E2F3||Gene [Gene, degree 1]"
+U008,p90RSK_pT359_S363,RPS6KA1,(none)
+U009,hsa-mir-1247,,(none)
+U010,N-Cadherin,CDH2,"expression of N-cadherin||Protein [Protein, degree 20]"
+U011,p62-LCK-ligand,SQSTM1,"Sequestosome-1 (p62/SQSTM1)||Protein [Protein, degree 1] ;; expression of P62||Protein [Protein, degree 1] ;; expression of P62, Beclin-1 and LC3B II||Protein [Protein, degree 1]"
+U012,IGF1R_pY1135_Y1136,IGF1R,"IGF1R mutation||Mutation [Mutation, degree 1]"
+U013,hsa-mir-525,,(none)
+U014,PKC-pan_BetaII_pS660,PRKCB,(none)
+U015,hsa-mir-9-2,,"miR-93-5p||Gene [Gene, degree 3] ;; hsa-miR-93-5p||Gene [Gene, degree 2] ;; miR-93||Gene [Gene, degree 2] ;; microRNA-92a||Gene [Gene, degree 2] ;; miR-106a, miR-17-5p, and miR-93-5p||Gene [Gene, degree 1] ;; Exosomal MicroRNA-9-3p||RNA [RNA, degree 1]"
+U016,hsa-mir-135b,,(none)
+U017,hsa-mir-9-1,,"miR-93-5p||Gene [Gene, degree 3] ;; hsa-miR-93-5p||Gene [Gene, degree 2] ;; miR-93||Gene [Gene, degree 2] ;; microRNA-92a||Gene [Gene, degree 2] ;; miR-106a, miR-17-5p, and miR-93-5p||Gene [Gene, degree 1] ;; Exosomal MicroRNA-9-3p||RNA [RNA, degree 1]"
+U018,c-Abl,ABL1,(none)
+U019,Rab11,RAB11A RAB11B,(none)
+U020,Annexin_VII,ANXA7,(none)
+U021,ACVRL1,ACVRL1,(none)
+U022,hsa-mir-105-2,,(none)
+U023,Bcl-xL,BCL2L1,"the expression of Bcl-xl, Mcl-1, XIAP and survivin||Gene [Gene, degree 1] ;; pro-apoptotic mitochondrial pore proteins BAK1, BIM (BCL2L11), DIABLO and BAX||Protein [Protein, degree 1] ;; BCL2L11||Protein [Protein, degree 1]"
+U024,hsa-mir-518f,,(none)
+U025,Smad1,SMAD1,(none)
+U026,hsa-mir-1269a,,(none)
+U027,JAB1,COPS5,(none)
+U028,SCD,SCD,"cytotoxic markers CD107a, granzyme B and perforin||Protein [Protein, degree 1] ;; natural killer cell receptors CD94/NKG2A||Receptor [Receptor, degree 1] ;; Scd||Gene [Gene, degree 1]"
+U029,stage III-IV,,(none)
+U030,ASNS,ASNS,(none)
+U031,hsa-mir-490,,(none)
+U032,ERCC5,ERCC5,(none)
+U033,hsa-mir-512-1,,(none)
+U034,hsa-mir-522,,(none)
+U035,hsa-mir-187,,(none)
+U036,PRAS40_pT246,AKT1S1,(none)
+U037,MEK1_pS217_S221,MAP2K1,(none)
+U038,COG3,COG3,(none)
+U039,hsa-mir-1269b,,(none)

@@ -1,0 +1,189 @@
+item,entity,kg_node_id,tier,stratum,flag,is_primary,degree_choice
+P000,Chk2_pT68,CHEK2||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P001,NDRG1_pT346,NDRG1||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P002,hsa-mir-141,miR-141-3p||Gene,exact,mirna_precursor|exact,,True,True
+P003,p27_pT157,CDKN1B||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P004,PR,PR||Gene,exact,protein_antibody|exact,short,False,False
+P005,MDM2,MDM2 amplification||Mutation,relation,gene|relation,,False,False
+P006,EGFR,EGFR||Gene,exact,protein_antibody|exact,,True,True
+P007,YB-1,YB-1||Protein,exact,protein_antibody|exact,short,True,True
+P008,YAP,YAP||Gene,exact,protein_antibody|exact,short,False,False
+P009,YAP,YAP||Protein,exact,protein_antibody|exact,short,True,True
+P010,p38_MAPK,Mapk14||Gene,exact,protein_antibody|exact,,True,True
+P011,Bid,Bid||Protein,exact,protein_antibody|exact,short,True,False
+P012,PDCD1,PDCD1||Gene,exact,gene|exact,,True,True
+P013,hsa-mir-200a,miR-200a||Transcript,exact,mirna_precursor|exact,,False,False
+P014,positive nodes,lymph node metastasis||Disease,curated,concept|curated,,True,False
+P015,NF1,NF1||Gene,exact,gene|exact,short,True,False
+P016,p27,p27||Protein,exact,protein_antibody|exact,short,False,False
+P017,ER-alpha_pS118,ER-α||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P018,ATM,ATM||Protein,exact,protein_antibody|exact,short,False,False
+P019,FOXO3a,FOXO3||Protein,exact,protein_antibody|exact,,True,True
+P020,GSK3_pS9,GSK-3||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P021,TP53,p53||Gene,exact,gene|exact,short,False,False
+P022,HER2_pY1248,HER2||Gene,phospho_to_total,protein_antibody|phospho_to_total,,False,False
+P023,CDKN2A,Homozygous deletion of CDKN2A||Mutation,relation,gene|relation,,False,False
+P024,Chk1_pS345,CHK1||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P025,HER2_pY1248,ERBB2||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P026,Bak,BAK1||Gene,exact,protein_antibody|exact,,True,True
+P027,c-Met,c-MET||Protein,exact,protein_antibody|exact,,True,True
+P028,SETD2,SETD2||Gene,exact,protein_antibody|exact,,True,False
+P029,JNK_pT183_pY185,JNK||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P030,Bax,BAX||Gene,exact,protein_antibody|exact,short,False,False
+P031,c-Kit,KIT||Protein,exact,protein_antibody|exact,short,False,False
+P032,STAT3_pY705,STAT3||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,False
+P033,CD274,PD-L1||Protein,exact,gene|exact,,True,True
+P034,PPARG,PPARG||Gene,exact,gene|exact,,True,True
+P035,Src_pY527,SRC||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,False
+P036,hsa-mir-200a,miR-200a-3p||Gene,exact,mirna_precursor|exact,,True,True
+P037,RB1,RB1||Protein,exact,gene|exact,short,True,False
+P038,KRT5,KRT5||Gene,exact,gene|exact,,True,True
+P039,hsa-mir-141,miR-200 family||Gene,family_partial,mirna_precursor|family_partial,,False,False
+P040,DSC3,DSC3||Gene,exact,gene|exact,,True,True
+P041,TP53,p53||Protein,exact,gene|exact,short,False,False
+P042,p27_pT198,p27||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P043,KRT20,KRT20||Gene,exact,gene|exact,,True,True
+P044,TP53,TP53||Gene,exact,gene|exact,,True,True
+P045,ERBB3,ErbB3||Receptor,exact,gene|exact,,True,True
+P046,Bim,Bim||Gene,exact,protein_antibody|exact,short,True,True
+P047,Akt,Akt||Protein,family_partial,protein_antibody|family_partial,short,True,True
+P048,hsa-mir-210,miR-210||Transcript,exact,mirna_precursor|exact,,True,True
+P049,FOXO3a_pS318_S321,FOXO3||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P050,hsa-mir-200b,miR-200 family||Gene,family_partial,mirna_precursor|family_partial,,True,False
+P051,FOXO3a,Foxo3||Gene,exact,protein_antibody|exact,,False,False
+P052,papillary,papillary||Phenotype,curated_partial,concept|curated_partial,generic,True,False
+P053,PDK1,PDK1||Protein,exact,protein_antibody|exact,,True,False
+P054,p53,p53||Gene,exact,protein_antibody|exact,short,False,False
+P055,CCND1,CCND1||Gene,exact,gene|exact,,True,True
+P056,hsa-mir-200c,miR-200 family||Gene,family_partial,mirna_precursor|family_partial,,True,False
+P057,Notch1,NOTCH1||Gene,exact,protein_antibody|exact,,True,True
+P058,HER3,ErbB3||Receptor,exact,protein_antibody|exact,,True,True
+P059,c-Met,MET||Gene,exact,protein_antibody|exact,short,False,False
+P060,p21,p21||Protein,exact,protein_antibody|exact,short,True,False
+P061,ER-alpha,ER-α||Protein,exact,protein_antibody|exact,,True,True
+P062,Chk1_pS296;CHEK1,CHK1||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P063,ERK2,ERK||Protein,exact,protein_antibody|exact,short,False,False
+P064,PI3K-p110-alpha,PI3Kalpha||Protein,exact,protein_antibody|exact,,False,False
+P065,c-Met_pY1235,MET||Gene,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P066,53BP1,53BP1||Protein,exact,protein_antibody|exact,,True,False
+P067,Bcl-2,BCL-2||Protein,exact,protein_antibody|exact,,False,False
+P068,Bak,Bak||Protein,exact,protein_antibody|exact,short,False,False
+P069,c-Kit,KIT||Gene,exact,protein_antibody|exact,short,False,False
+P070,PR,PGR||Gene,exact,protein_antibody|exact,short,False,False
+P071,KRT20,Cytokeratin 20||Protein,exact,gene|exact,,False,False
+P072,EGFR_pY1068,EGFR||Receptor,phospho_to_total,protein_antibody|phospho_to_total,,False,False
+P073,YB-1_pS102,YB-1||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P074,mTOR_pS2448,mTOR||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P075,Bax,Bax||Protein,exact,protein_antibody|exact,short,True,True
+P076,p27_pT198,CDKN1B||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P077,MSH2,MSH2||Gene,exact,protein_antibody|exact,,True,False
+P078,FASN,FASN||Gene,exact,protein_antibody|exact,,True,True
+P079,TP53,mutant p53||Protein,relation,gene|relation,,False,False
+P080,EGFR_pY1068,EGFR||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P081,BRCA2,BRCA2 mutations||Mutation,relation,gene|relation,,False,False
+P082,PI3K-p85,PIK3R1||Gene,family_partial,protein_antibody|family_partial,,True,False
+P083,GSK3_pS9,GSK3||Protein,phospho_to_total,protein_antibody|phospho_to_total,,False,False
+P084,TAZ,TAZ||Protein,exact,protein_antibody|exact,short,True,True
+P085,Src_pY416,SRC||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,False
+P086,Chk2_pT68,CHK2||Gene,phospho_to_total,protein_antibody|phospho_to_total,,False,False
+P087,Tuberin_pT1462,TSC2||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P088,hsa-mir-200a,miR-200 family||Gene,family_partial,mirna_precursor|family_partial,,False,False
+P089,PDCD1,PD-1||Gene,exact,gene|exact,short,False,False
+P090,CDKN2A,CDKN2A||Gene,exact,gene|exact,,True,True
+P091,CTLA4,CTLA-4||Receptor,exact,gene|exact,,False,False
+P092,AR,AR||Receptor,exact,protein_antibody|exact,short,False,False
+P093,P16INK4A;CDKN2A,CDKN2A||Gene,exact,protein_antibody|exact,,True,True
+P094,Rb,RB1||Protein,exact,protein_antibody|exact,short,True,False
+P095,hsa-mir-675,miR-675||Gene,exact,mirna_precursor|exact,,True,False
+P096,Akt_pS473,Akt||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P097,HSP70,HSPA1A||Gene,exact,protein_antibody|exact,,True,False
+P098,AMPK_pT172,AMPK||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P099,EGFR,EGFR||Receptor,exact,protein_antibody|exact,,False,False
+P100,PIK3CA,PIK3CA||Gene,exact,gene|exact,,True,True
+P101,MYC,MYC||Gene,exact,gene|exact,short,True,True
+P102,HER3_pY1289,ErbB3||Receptor,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P103,KMT2C,Kmt2c||Gene,exact,gene|exact,,True,False
+P104,Src,SRC||Protein,exact,protein_antibody|exact,short,True,False
+P105,p27,CDKN1B||Gene,exact,protein_antibody|exact,,True,True
+P106,FGFR3,FGFR3||Gene,exact,gene|exact,,True,True
+P107,Lck,LCK||Gene,exact,protein_antibody|exact,short,True,True
+P108,PDCD1,PD-1||Receptor,exact,gene|exact,short,False,False
+P109,TAZ,TAZ||Gene,exact,protein_antibody|exact,short,False,False
+P110,FGFR3,FGFR-3 mutations||Gene,relation,gene|relation,,False,False
+P111,NF-kB-p65_pS536,RELA||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,False
+P112,SHP-2_pY542,PTPN11||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P113,Myosin-IIa_pS1943,MYH9||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,False
+P114,FGFR3,FGFR3||Protein,exact,gene|exact,,False,False
+P115,p38_pT180_Y182,p38||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P116,Bad_pS112,BAD||Gene,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P117,E-Cadherin,E-cadherin||Protein,exact,protein_antibody|exact,,True,True
+P118,Cyclin_D1,CCND1||Gene,exact,protein_antibody|exact,,True,True
+P119,hsa-mir-210,miR210||Gene,exact,mirna_precursor|exact,,False,False
+P120,EP300,EP300||Gene,exact,gene|exact,,True,True
+P121,PTEN,PTEN||Gene,exact,protein_antibody|exact,,True,True
+P122,ERBB2,ERBB2 mutation||Mutation,relation,gene|relation,,False,False
+P123,4E-BP1_pT70,4E-BP1||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,False
+P124,Chk1,CHK1||Gene,exact,protein_antibody|exact,,True,True
+P125,YAP_pS127,YAP||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P126,p38_MAPK,p38||Protein,exact,protein_antibody|exact,short,False,False
+P127,CHGA,CHGA||Gene,exact,gene|exact,,True,True
+P128,p38_pT180_Y182,Mapk14||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P129,Bad_pS112,BAD||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P130,hsa-mir-335,miR-335-5p||Transcript,exact,mirna_precursor|exact,,True,False
+P131,c-Kit,c-KIT||Receptor,exact,protein_antibody|exact,,True,True
+P132,Cyclin_D1,cyclin D1||Protein,exact,protein_antibody|exact,,False,False
+P133,c-Myc,MYC||Gene,exact,protein_antibody|exact,short,True,True
+P134,Akt,AKT1||Gene,family_partial,protein_antibody|family_partial,,False,False
+P135,MAPK_pT202_Y204,ERK||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P136,Bcl-2,BCL2||Gene,exact,protein_antibody|exact,,True,True
+P137,ERBB2,ERBB2||Gene,exact,gene|exact,,True,True
+P138,KMT2D,KMT2D mutation||Mutation,relation,gene|relation,,False,False
+P139,c-Met_pY1235,c-MET||Protein,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P140,PR,PR||Receptor,exact,protein_antibody|exact,short,False,False
+P141,HER2,ERBB2||Gene,exact,protein_antibody|exact,,True,True
+P142,Caveolin-1,caveolin-1||Protein,exact,protein_antibody|exact,,True,True
+P143,PI3K-p110-alpha,PIK3CA||Gene,exact,protein_antibody|exact,,True,True
+P144,ERK2,MAPK1||Protein,exact,protein_antibody|exact,,True,True
+P145,CTLA4,CTLA-4||Protein,exact,gene|exact,,True,True
+P146,ATM,ATM||Gene,exact,protein_antibody|exact,short,True,True
+P147,hsa-mir-483,miRNA-483-5p||Gene,exact,mirna_precursor|exact,,True,False
+P148,Fibronectin,FN1||Gene,exact,protein_antibody|exact,short,True,True
+P149,high,"immune, stromal, and ESTIMATE scores||Measurement",curated,concept|curated,,False,False
+P150,YAP_pS127,YAP1||Protein,phospho_to_total,protein_antibody|phospho_to_total,,False,False
+P151,Chk2,CHEK2||Gene,exact,protein_antibody|exact,,True,True
+P152,p27_pT157,p27||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P153,mTOR,mTOR||Protein,exact,protein_antibody|exact,,True,True
+P154,hsa-mir-429,miR-200 family||Gene,family_partial,mirna_precursor|family_partial,,True,False
+P155,Annexin-1,Anxa1||Gene,exact,protein_antibody|exact,,True,True
+P156,KRT5,CK5||Protein,exact,gene|exact,short,False,False
+P157,p53,TP53||Gene,exact,protein_antibody|exact,,True,True
+P158,AR,AR||Protein,exact,protein_antibody|exact,short,True,True
+P159,JNK_pT183_pY185,JNK||Enzyme,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P160,CDKN2A,p16||Protein,exact,gene|exact,short,False,False
+P161,Lck,Lck||Protein,exact,protein_antibody|exact,short,False,False
+P162,MAPK_pT202_Y204,MAPK3||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True
+P163,Akt_pT308,Akt||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,True
+P164,Shc_pY317,SHC1||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,False
+P165,ERBB2,HER2||Gene,exact,gene|exact,,False,False
+P166,Rb_pS807_S811,RB1||Protein,phospho_to_total,protein_antibody|phospho_to_total,short,True,False
+P167,Tuberin,TSC2||Gene,exact,protein_antibody|exact,,True,True
+P168,NF2,NF2||Gene,exact,protein_antibody|exact,short,True,False
+P169,FoxM1,FoxM1||Protein,exact,protein_antibody|exact,,True,True
+P170,KRT20,CK 20||Protein,exact,gene|exact,,False,False
+P171,hsa-mir-31,miR-31||Gene,exact,mirna_precursor|exact,,True,False
+P172,hsa-mir-210,miR-210||Gene,exact,mirna_precursor|exact,,False,False
+P173,CD274,PDL1||Protein,exact,gene|exact,,False,False
+P174,TP53,TP53 mutation||Mutation,relation,gene|relation,,False,False
+P175,YAP_pS127,YAP||Gene,phospho_to_total,protein_antibody|phospho_to_total,short,False,False
+P176,CDKN1A,p21||Protein,exact,gene|exact,short,True,False
+P177,Caspase-8,CASP8||Gene,exact,protein_antibody|exact,,True,True
+P178,high,tumor-infiltrating immune cells||Cell,curated,concept|curated,,False,False
+P179,P16INK4A;CDKN2A,p16||Protein,exact,protein_antibody|exact,short,False,False
+P180,p53,p53||Protein,exact,protein_antibody|exact,short,False,False
+P181,ERCC2,ERCC2||Gene,exact,gene|exact,,True,False
+P182,PR,PR||Protein,exact,protein_antibody|exact,short,True,True
+P183,high,higher immune cell infiltration||Process,curated,concept|curated,,True,False
+P184,FBXW7,FBXW7||Gene,exact,gene|exact,,True,False
+P185,PARP_cleaved,PARP||Protein,exact,protein_antibody|exact,,True,True
+P186,CTLA4,CTLA4||Gene,exact,gene|exact,,False,False
+P187,EGFR_pY1173,EGFR||Gene,phospho_to_total,protein_antibody|phospho_to_total,,True,True

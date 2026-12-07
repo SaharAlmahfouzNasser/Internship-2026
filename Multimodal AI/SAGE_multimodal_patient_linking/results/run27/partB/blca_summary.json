@@ -1,0 +1,167 @@
+{
+ "cohort": "blca",
+ "n_patients": 411,
+ "hospitals": 35,
+ "features": [
+  "mut: TP53",
+  "mut: ARID1A",
+  "mut: KDM6A",
+  "mut: PIK3CA",
+  "mut: KMT2D",
+  "mut: KMT2C",
+  "mut: RB1",
+  "mut: EP300",
+  "mut: FGFR3",
+  "mut: STAG2",
+  "mut: ERBB2",
+  "mut: ELF3",
+  "mut: CREBBP",
+  "mut: ATM",
+  "mut: TSC1",
+  "mut: ERCC2",
+  "mut: CDKN1A",
+  "mut: FBXW7",
+  "mut: ERBB3",
+  "mut: BRCA2",
+  "mut: FAT1",
+  "mut: NF1",
+  "mut: ASXL2",
+  "cna: CDKN2A deletion",
+  "cna: RB1 deletion",
+  "cna: CCND1 amplification",
+  "cna: E2F3 amplification",
+  "cna: PPARG amplification",
+  "cna: MDM2 amplification",
+  "cna: MYC amplification",
+  "dclin: papillary",
+  "dclin: stage III-IV",
+  "dclin: pT3-4",
+  "dclin: positive nodes",
+  "rna: immune/stromal high",
+  "demo: age >= 70",
+  "demo: male",
+  "outcome: death within 3 years"
+ ],
+ "counts": {
+  "cna": 7,
+  "dclin": 4,
+  "demo": 2,
+  "mut": 23,
+  "outcome": 1,
+  "rna": 1
+ },
+ "evaluable": true,
+ "code_sha256": "6bd0ae2c57e8b054b5a973093e97ffcc62245c2f8aa0a619f5ffeda4d001e9c7",
+ "smoke": false,
+ "site": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": -0.020931798776941422,
+   "lo": -0.05521101800086173,
+   "hi": 0.008901698218001129,
+   "mol": 0.027039162404067597,
+   "clin": 0.04797096118100902
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": -0.03265595580925346,
+   "lo": -0.059901308120282284,
+   "hi": -0.004766470352524709,
+   "mol": 0.006308937085532366,
+   "clin": 0.03896489289478583
+  },
+  "same_hospital_ratio": 1.0538752062497863,
+  "lift_by_group": {
+   "cna": {
+    "edges": 1.2981271682671471,
+    "nonedges": 0.8470385081793823
+   },
+   "dclin": {
+    "edges": 1.0550163309929919,
+    "nonedges": 0.9725566923388504
+   },
+   "demo": {
+    "edges": 1.0074057400692429,
+    "nonedges": 0.9885259759909666
+   },
+   "mut": {
+    "edges": 1.0287367521174768,
+    "nonedges": 0.8832742261651936
+   },
+   "outcome": {
+    "edges": 1.0220286507992302,
+    "nonedges": 0.9839614813977318
+   },
+   "rna": {
+    "edges": 1.7076220291135753,
+    "nonedges": 0.8662951385384227
+   }
+  }
+ },
+ "random": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": -0.04188034881432084,
+   "lo": -0.07736736023162895,
+   "hi": -0.0023515494927613297,
+   "mol": 0.024778759571083726,
+   "clin": 0.06665910838540456
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": -0.03861839809988568,
+   "lo": -0.07383503520887474,
+   "hi": -0.005561612278108261,
+   "mol": -0.0093872847890861,
+   "clin": 0.029231113310799584
+  },
+  "same_hospital_ratio": 1.218060742548423,
+  "lift_by_group": {
+   "cna": {
+    "edges": 1.3263982614141632,
+    "nonedges": 0.8387851782008556
+   },
+   "dclin": {
+    "edges": 1.0946678944492303,
+    "nonedges": 0.9677628586344721
+   },
+   "demo": {
+    "edges": 1.01375095285721,
+    "nonedges": 0.9875204292955304
+   },
+   "mut": {
+    "edges": 1.0792142498340602,
+    "nonedges": 0.8801121457953067
+   },
+   "outcome": {
+    "edges": 1.0181529520901211,
+    "nonedges": 0.9838381562744567
+   },
+   "rna": {
+    "edges": 1.7592047205829902,
+    "nonedges": 0.8654278029514484
+   }
+  }
+ },
+ "primary_holds": false,
+ "M4": {
+  "gene+meth": 0.756,
+  "gene+meth+mirna": 0.82,
+  "gene+meth+mirna+rppa": 0.873,
+  "gene+meth+rppa": 0.804,
+  "gene+mirna": 0.784,
+  "gene+mirna+rppa": 0.834,
+  "gene+rppa": 0.753,
+  "gene+slide": 0.753,
+  "gene+slide+meth": 0.82,
+  "gene+slide+meth+mirna": 0.881,
+  "gene+slide+meth+rppa": 0.875,
+  "gene+slide+mirna": 0.824,
+  "gene+slide+mirna+rppa": 0.884,
+  "gene+slide+rppa": 0.811,
+  "slide": 0.526
+ },
+ "M3": {
+  "median_own": 0.5133742450113907,
+  "null_median": -0.014775091820240234,
+  "null_95": 0.44829113992327035,
+  "passes": false,
+  "n_pairs": 1640
+ }
+}

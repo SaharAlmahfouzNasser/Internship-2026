@@ -1,0 +1,12 @@
+contrast,mean,share,passes
+omics_shared minus random,0.01862797534822599,0.68,False
+all_shared_slide_DX minus random,0.024517071278514862,0.88,True
+gene_slide_shared_slide_DX minus random,0.016961083747095276,0.76,False
+all_shared_slide_frozen minus random,0.035471568110464945,0.84,True
+gene_slide_shared_slide_frozen minus random,0.0382088273851288,0.88,True
+omics_shared_frozen_space minus random,0.02086507783456794,0.76,False
+all_shared_slide_frozen minus all_shared_slide_DX,0.010954496831950085,0.76,False
+all_shared_slide_frozen minus omics_shared,0.016843592762238953,0.88,False
+all_shared_slide_frozen minus omics_shared_frozen_space,0.014606490275897008,0.84,False
+all_shared_slide_DX minus omics_shared,0.00588909593028887,0.68,False
+gene_slide_shared_slide_frozen minus gene_slide_shared_slide_DX,0.02124774363803352,0.8,True
