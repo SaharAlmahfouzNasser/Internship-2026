@@ -1,0 +1,91 @@
+{
+ "cohort": "cptac",
+ "n_patients": 228,
+ "hospitals": 1,
+ "features": [
+  "mut: TP53",
+  "mut: KRAS",
+  "mut: EGFR",
+  "mut: STK11",
+  "cna: CDKN2A deletion",
+  "cna: NKX2-1 amplification",
+  "cna: MYC amplification",
+  "cna: TERT amplification",
+  "cna: EGFR amplification",
+  "cna: MDM2 amplification",
+  "cna: CCND1 amplification",
+  "dclin: stage III-IV",
+  "dclin: pT2-4",
+  "dclin: positive nodes",
+  "demo: age >= 70",
+  "outcome: death within 3 years"
+ ],
+ "counts": {
+  "cna": 7,
+  "dclin": 3,
+  "demo": 1,
+  "mut": 4,
+  "outcome": 1
+ },
+ "evaluable": true,
+ "code_sha256": "7bea6855e2508e00eb3fd8329eea6a49b97ca83924d2a817a1d52fe5ddb030eb",
+ "smoke": false,
+ "random": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": 0.019403065889024435,
+   "lo": -0.02758068951175702,
+   "hi": 0.06925704865373042,
+   "mol": 0.024036968437358575,
+   "clin": 0.004633902548334142
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": 0.011436627884127942,
+   "lo": -0.036417693314749006,
+   "hi": 0.060527285382192125,
+   "mol": 0.004574208718069784,
+   "clin": -0.0068624191660581575
+  },
+  "same_hospital_ratio": 1.0,
+  "lift_by_group": {
+   "cna": {
+    "edges": 1.0989401374532901,
+    "nonedges": 0.9606222505121422
+   },
+   "dclin": {
+    "edges": 1.0110032662217396,
+    "nonedges": 0.9796649549651071
+   },
+   "demo": {
+    "edges": 1.1519783815495115,
+    "nonedges": 0.9463566096377859
+   },
+   "mut": {
+    "edges": 1.7604624636873318,
+    "nonedges": 0.861389207325786
+   },
+   "outcome": {
+    "edges": 1.007355704505565,
+    "nonedges": 0.9623622647762708
+   }
+  }
+ },
+ "primary_scheme": "random",
+ "primary_holds": false,
+ "M4": {
+  "gene+meth": 0.726,
+  "gene+meth+mirna": 0.808,
+  "gene+mirna": 0.729,
+  "gene+slide": 0.714,
+  "gene+slide+meth": 0.816,
+  "gene+slide+meth+mirna": 1.0,
+  "gene+slide+mirna": 0.812,
+  "slide": 0.417
+ },
+ "M3": {
+  "median_own": 0.5641763370756732,
+  "null_median": 0.017264098054845592,
+  "null_95": 0.6711440295542246,
+  "passes": false,
+  "n_pairs": 910
+ }
+}

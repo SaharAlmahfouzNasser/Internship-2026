@@ -1,0 +1,196 @@
+{
+ "n_planned": 250,
+ "n_analysed": 248,
+ "dropped": 2,
+ "compromised": false,
+ "hospitals": {
+  "CV": 76,
+  "CN": 34,
+  "CQ": 22,
+  "BA": 18,
+  "BB": 12,
+  "UF": 11,
+  "D6": 11,
+  "QK": 9,
+  "HD": 8,
+  "P3": 8,
+  "DQ": 8,
+  "F7": 6,
+  "IQ": 6,
+  "MT": 3,
+  "CX": 3,
+  "TN": 2,
+  "KU": 2,
+  "T2": 2,
+  "H7": 1,
+  "MZ": 1,
+  "C9": 1,
+  "HL": 1,
+  "RS": 1,
+  "T3": 1,
+  "WA": 1
+ },
+ "held_out_fold_sizes": [
+  [
+   43,
+   43,
+   43,
+   43,
+   76
+  ],
+  [
+   43,
+   43,
+   43,
+   43,
+   76
+  ],
+  [
+   43,
+   43,
+   43,
+   43,
+   76
+  ],
+  [
+   43,
+   43,
+   43,
+   43,
+   76
+  ],
+  [
+   43,
+   43,
+   43,
+   43,
+   76
+  ]
+ ],
+ "held_out_folds_ok": true,
+ "HD1_pass": true,
+ "verdict": [
+  {
+   "scheme": "random",
+   "method": "cca",
+   "mean": 0.127,
+   "share_pos": 1.0,
+   "share_over_003": 1.0,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "random",
+   "method": "direct",
+   "mean": 0.1218,
+   "share_pos": 0.96,
+   "share_over_003": 0.92,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "random",
+   "method": "direct_uni",
+   "mean": 0.1552,
+   "share_pos": 1.0,
+   "share_over_003": 1.0,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "site",
+   "method": "cca",
+   "mean": 0.1232,
+   "share_pos": 1.0,
+   "share_over_003": 1.0,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "site",
+   "method": "direct",
+   "mean": 0.1097,
+   "share_pos": 1.0,
+   "share_over_003": 0.92,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "site",
+   "method": "direct_uni",
+   "mean": 0.1442,
+   "share_pos": 0.96,
+   "share_over_003": 0.96,
+   "n": 25,
+   "passes": true
+  }
+ ],
+ "tile_matched_verdict": [
+  {
+   "scheme": "random",
+   "method": "direct",
+   "mean": 0.1216,
+   "share_pos": 0.96,
+   "share_over_003": 0.92,
+   "n": 25,
+   "passes": true
+  },
+  {
+   "scheme": "site",
+   "method": "direct",
+   "mean": 0.1102,
+   "share_pos": 1.0,
+   "share_over_003": 1.0,
+   "n": 25,
+   "passes": true
+  }
+ ],
+ "hpv_counts": {
+  "missing": 199,
+  "negative": 36,
+  "positive": 13
+ },
+ "subgroups": {
+  "hpv_negative": {
+   "random": {
+    "n": 36,
+    "gain": 0.11039867255475123,
+    "ci": [
+     -0.005157564778110516,
+     0.23229293165758705
+    ],
+    "underpowered": true
+   },
+   "site": {
+    "n": 36,
+    "gain": 0.09518507845900508,
+    "ci": [
+     -0.02487517483634657,
+     0.18500504563589804
+    ],
+    "underpowered": true
+   }
+  },
+  "oral_cavity": {
+   "random": {
+    "n": 156,
+    "gain": 0.12255950408952894,
+    "ci": [
+     0.06832524651765659,
+     0.17676589982926846
+    ],
+    "underpowered": false
+   },
+   "site": {
+    "n": 156,
+    "gain": 0.13948380631986573,
+    "ci": [
+     0.061643146928285125,
+     0.1831617468569436
+    ],
+    "underpowered": false
+   }
+  }
+ },
+ "fail_reading": "no frozen advantage of about 0.07 or more in HNSC; frozen claim restated as 2 of 3 cancers"
+}

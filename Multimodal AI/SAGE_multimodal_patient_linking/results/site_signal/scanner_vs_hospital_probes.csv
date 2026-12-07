@@ -1,0 +1,17 @@
+encoder,probe,within,n_classes,n_slides,balanced_acc,chance
+keep_backbone,hospital,scanner SS1436CNTLR,2,15,1.0,0.5
+keep_backbone,hospital,scanner SS1534CNTLR,3,24,0.6571428571428571,0.3333333333333333
+keep_backbone,hospital,scanner SS1552CNTLR,3,24,0.9074074074074074,0.3333333333333333
+keep_backbone,hospital,scanner SS1763CNTLR,4,51,0.9545454545454546,0.25
+keep_backbone,hospital,scanner SS1764CNTLR,5,164,0.9506655042138913,0.2
+keep_backbone,scanner,hospital CF,2,14,0.6428571428571428,0.5
+keep_backbone,scanner,hospital FD,3,48,0.9888888888888889,0.3333333333333333
+keep_backbone,scanner,hospital G2,2,63,1.0,0.5
+uni,hospital,scanner SS1436CNTLR,2,15,1.0,0.5
+uni,hospital,scanner SS1534CNTLR,3,24,0.7523809523809524,0.3333333333333333
+uni,hospital,scanner SS1552CNTLR,3,24,0.9629629629629629,0.3333333333333333
+uni,hospital,scanner SS1763CNTLR,4,51,0.9772727272727273,0.25
+uni,hospital,scanner SS1764CNTLR,5,164,0.9452600988084858,0.2
+uni,scanner,hospital CF,2,14,0.8571428571428571,0.5
+uni,scanner,hospital FD,3,48,1.0,0.3333333333333333
+uni,scanner,hospital G2,2,63,1.0,0.5

@@ -1,0 +1,2 @@
+contrast,diff,lo,hi,seed_sd_of_diff,cohorts_same_sign,diff_TCGA-BLCA,diff_TCGA-KIRC,diff_CPTAC-LUAD,diff_HTMCP-CC,primary_passes,guard_label_transfer,guard_silhouette_immune,guard_distance_spearman,guard_loco_lift,harmony_helps
+"H3 minus H1p (slide query, agreement AUC)",0.015248887682402401,-0.0005297603787410647,0.029924036821030744,0.009784532352681044,3,0.005550983081847205,0.053351997431820175,-0.03450061557402273,0.024687685901249368,False,False,True,False,False,False

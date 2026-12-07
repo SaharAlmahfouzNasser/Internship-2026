@@ -1,0 +1,57 @@
+{
+ "stage_hint_within_tcga_dx_keep": {
+  "T1/T2": [
+   3.121,
+   2.89,
+   3.32,
+   116
+  ],
+  "T3/T4": [
+   3.143,
+   2.987,
+   3.299,
+   236
+  ],
+  "all": [
+   3.127,
+   3.0,
+   3.246,
+   382
+  ]
+ },
+ "tcga_pathologic_T_counts": {
+  "T3b": 82,
+  "T3a": 71,
+  "T2b": 56,
+  "T4a": 43,
+  "T3": 42,
+  "T2": 38,
+  "[Not Available]": 32,
+  "T2a": 26,
+  "T4": 11,
+  "T4b": 5,
+  "T1": 3,
+  "TX": 1,
+  "T0": 1
+ },
+ "frozen_training_arm_to_chimera_new_keep": {
+  "tcga_patients": 406,
+  "lift": [
+   2.222,
+   1.982,
+   2.468,
+   173
+  ],
+  "diagnostic_arm_for_reference": [
+   2.212,
+   1.945,
+   2.467,
+   173
+  ],
+  "frozen_minus_diagnostic_lift": [
+   0.01,
+   -0.288,
+   0.309
+  ]
+ }
+}

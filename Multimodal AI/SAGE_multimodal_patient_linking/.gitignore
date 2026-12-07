@@ -1,0 +1,21 @@
+# Never commit data, embeddings, model weights, caches, environments or secrets
+*.npy
+*.npz
+*.h5
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.svs
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.log
+*.out
+mimiciv*/
+physionet.org/

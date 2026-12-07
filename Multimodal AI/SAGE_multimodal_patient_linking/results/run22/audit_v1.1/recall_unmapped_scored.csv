@@ -1,0 +1,41 @@
+item,entity,mapped_nodes,true_nodes,note,extra_true_nodes,primary,missed,truth
+U000,Jak2,,none,only phospho-JAK2 nodes (p-JAK2) and a composite; phospho form of total-JAK2 antibody = partial at best,,,False,
+U001,A-Raf_pS299,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U002,hsa-mir-516a-1,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U003,STAG2,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U004,C-Raf_pS338,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U005,SF2,,none,SRSF2/CPSF2/CSF2 are different genes; SF2=SRSF1 not in graph,,,False,
+U006,Rictor_pT1135,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U007,Cyclin_E2,,none,only composite multi-gene phrase,,,False,
+U008,p90RSK_pT359_S363,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U009,hsa-mir-1247,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U010,N-Cadherin,,expression of N-cadherin||Protein,single-entity expression phrase for CDH2,,,True,expression of N-cadherin||Protein
+U011,p62-LCK-ligand,,Sequestosome-1 (p62/SQSTM1)||Protein | expression of P62||Protein,"third candidate is composite (P62, Beclin-1, LC3B)",,,True,Sequestosome-1 (p62/SQSTM1)||Protein | expression of P62||Protein
+U012,IGF1R_pY1135_Y1136,,IGF1R mutation||Mutation,gene mutation node; IGF1/IGF-1R axis pathway excluded,,,True,IGF1R mutation||Mutation
+U013,hsa-mir-525,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U014,PKC-pan_BetaII_pS660,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U015,hsa-mir-9-2,,Exosomal MicroRNA-9-3p||RNA,miR-9-3p is a mature product shared by mir-9-1/9-2/9-3; miR-93/92a are different,,,True,Exosomal MicroRNA-9-3p||RNA
+U016,hsa-mir-135b,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U017,hsa-mir-9-1,,Exosomal MicroRNA-9-3p||RNA,miR-9-3p is a mature product shared by mir-9-1/9-2/9-3; miR-93/92a are different,,,True,Exosomal MicroRNA-9-3p||RNA
+U018,c-Abl,,none,"only BCR-ABL fusion nodes found, not ABL1 itself",,,False,
+U019,Rab11,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U020,Annexin_VII,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U021,ACVRL1,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U022,hsa-mir-105-2,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U023,Bcl-xL,,none,"candidates composite or BCL2L11 (BIM), a different gene; phosphorylation of Bcl-2 and Bcl-XL||Process also composite",,,False,
+U024,hsa-mir-518f,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U025,Smad1,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U026,hsa-mir-1269a,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U027,JAB1,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U028,SCD,,Scd||Gene,"mouse-cased Scd; SCD||Disease is sickle cell disease; stearoyl CoA desaturase 1 activity||Enzyme is an activity phrase (borderline, not added)",,,True,Scd||Gene
+U029,stage III-IV,,none,not a molecular entity (clinical stage),,,False,
+U030,ASNS,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U031,hsa-mir-490,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U032,ERCC5,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U033,hsa-mir-512-1,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U034,hsa-mir-522,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U035,hsa-mir-187,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U036,PRAS40_pT246,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U037,MEK1_pS217_S221,,none,only MEK family/pathway/drug phrases found,,,False,
+U038,COG3,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,
+U039,hsa-mir-1269b,,none,no candidates; graph search for symbol/synonyms found nothing,,,False,

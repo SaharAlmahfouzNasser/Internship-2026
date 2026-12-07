@@ -1,0 +1,22 @@
+{
+ "gate_pass": true,
+ "replication_absdiff_max": 2.86102294921875e-06,
+ "cpu_disagreements": [],
+ "self_resolution": "36244/36431",
+ "transformers": "4.57.6",
+ "tokenizer_lowercases": true,
+ "model": "BAAI/bge-large-en-v1.5",
+ "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+ "device": "cuda",
+ "torch": "2.14.1+cu130",
+ "n_nodes": 36431,
+ "n_edges": 52913,
+ "graph_md5": "0e59362d087102185032aa704f218300",
+ "map_release": "kg_map_blca_v1.1_20261128",
+ "replication_cos_min": 0.9999997615814209,
+ "replication_cos_mean": 1.0000000149011612,
+ "cpu_top1_agreement": "200/200",
+ "smoke": false,
+ "seconds": 174,
+ "code_md5": "6ea581d7109f60dedd3ea55ae1f9bfed"
+}

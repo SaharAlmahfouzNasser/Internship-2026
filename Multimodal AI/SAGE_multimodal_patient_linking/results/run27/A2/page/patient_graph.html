@@ -1,0 +1,235 @@
+<title>BLCA Patient Graph</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a working tool. Controls in one row, the graph on the left, the selected patient's neighbourhood on the right; stacks on phones. */
+:root {
+  --bg: #f7f7f4; --panel: #ffffff; --fg: #1b1d1f; --muted: #5d615f; --line: #dcdcd6;
+  --edge: #b9b8b2; --pos: #2a78d6; --neg: #d8d7d2; --sel: #eb6834; --nb: #1baf7a; --ring: #1b1d1f;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #161818; --panel: #1f2222; --fg: #ecece8; --muted: #a8aba7; --line: #343837;
+  --edge: #4a4e4c; --pos: #3987e5; --neg: #4b4f4d; --sel: #d95926; --nb: #199e70; --ring: #ecece8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #161818; --panel: #1f2222; --fg: #ecece8; --muted: #a8aba7; --line: #343837;
+  --edge: #4a4e4c; --pos: #3987e5; --neg: #4b4f4d; --sel: #d95926; --nb: #199e70; --ring: #ecece8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-ui); font-size: 14px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 32px; }
+.wrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 14px; }
+h1 { font-size: 1.35rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 2px 0 0; max-width: 75ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.controls label { display: grid; gap: 3px; font-size: 12px; color: var(--muted); letter-spacing: .02em; }
+select, input[type="search"] { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; min-width: 9rem; }
+select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid var(--pos); outline-offset: 1px; }
+button { font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 14px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.stage { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; position: relative; min-width: 0; }
+svg { display: block; width: 100%; height: auto; touch-action: manipulation; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 12px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.key { display: inline-flex; gap: 6px; align-items: center; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.side { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; display: grid; gap: 10px; }
+.side h2 { font-size: 1rem; margin: 0; font-weight: 600; }
+.mono { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; font-size: 13px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.tablewrap { overflow-x: auto; max-height: 420px; overflow-y: auto; border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { position: sticky; top: 0; background: var(--panel); color: var(--muted); font-weight: 500; font-size: 12px; }
+tr.dim td { opacity: .45; }
+.note { font-size: 12px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; margin: 0; border-radius: 0; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font-size: 12px; max-width: 260px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.chip { display: inline-block; padding: 1px 6px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); font-size: 11.5px; margin: 1px 2px 1px 0; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>TCGA-BLCA patient graph</h1>
+    <p class="sub">411 patients, 2,057 edges (release <span class="mono">pg_blca_v1_20261127</span>). An edge links two patients whose profiles are close in the shared space: RNA, methylation, miRNA, protein and frozen slide. By default patients are placed by a UMAP of the shared space and the graph's edges are drawn on top; a long line is an edge the 2-D drawing could not keep short. Distances in any 2-D drawing are approximate.</p>
+  </header>
+
+  <div class="controls" role="group" aria-label="View controls">
+    <label for="layout">Place patients by
+      <select id="layout">
+        <option value="umap">shared space (UMAP)</option>
+        <option value="graph">graph edges (force-directed)</option>
+      </select>
+    </label>
+    <label for="colour">Colour patients by
+      <select id="colour">
+        <option value="stage">Stage III–IV vs I–II</option>
+        <option value="papillary">Papillary vs non-papillary</option>
+        <option value="FGFR3">FGFR3 mutation</option>
+        <option value="TP53">TP53 mutation</option>
+        <option value="hospital">Hospital (7 largest)</option>
+        <option value="mods">Number of modalities</option>
+      </select>
+    </label>
+    <label for="fstage">Neighbours: stage
+      <select id="fstage"><option value="">any</option><option value="same">same group as patient</option><option value="I-II">I–II</option><option value="III-IV">III–IV</option></select>
+    </label>
+    <label for="fage">Neighbours: age
+      <select id="fage"><option value="">any</option><option value="lt70">under 70</option><option value="ge70">70 or older</option></select>
+    </label>
+    <label for="fsex">Neighbours: sex
+      <select id="fsex"><option value="">any</option><option value="Male">male</option><option value="Female">female</option></select>
+    </label>
+    <label for="find">Find a patient
+      <input id="find" type="search" placeholder="TCGA-…" list="ids" autocomplete="off">
+      <datalist id="ids"></datalist>
+    </label>
+    <button id="clear" type="button">Clear selection</button>
+  </div>
+
+  <div class="main">
+    <div class="stage" id="stage">
+      <svg id="g" viewBox="0 0 1000 720" role="img" aria-label="Patient graph drawing"></svg>
+      <div class="legend" id="legend"></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="side" id="side" aria-live="polite"></aside>
+  </div>
+</div>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const CAT = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6"];
+const OTHER = "#9d9c96";
+const MODC = { 5: "#104281", 4: "#5598e7", 3: "#b7d3f6", 2: "#b7d3f6" };
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const svg = document.getElementById("g"), tip = document.getElementById("tip"), side = document.getElementById("side");
+let D, ids, P, nbrs = {}, edgeEls = [], dotEls = {}, sel = null, topHosp = [];
+
+function stageGroup(s) { if (!s) return null; if (/^Stage (III|IV)/.test(s)) return "III-IV"; if (/^Stage (I|II)$/.test(s)) return "I-II"; return null; }
+function traitVal(p, key) {
+  const n = D.nodes[p];
+  if (key === "stage") { const g = stageGroup(n.stage); return g === null ? null : g === "III-IV" ? 1 : 0; }
+  if (key === "papillary") { return n.histological_subtype === "Papillary" ? 1 : n.histological_subtype === "Non-Papillary" ? 0 : null; }
+  if (key === "FGFR3" || key === "TP53") { return n.profiled ? (n.mut.includes(key) ? 1 : 0) : null; }
+  return null;
+}
+function fill(p, key) {
+  const n = D.nodes[p];
+  if (key === "hospital") { const i = topHosp.indexOf(n.hospital); return i >= 0 ? CAT[i] : OTHER; }
+  if (key === "mods") return MODC[Math.min(5, Math.max(2, n.n_modalities))];
+  const v = traitVal(p, key); return v === 1 ? css("--pos") : v === 0 ? css("--neg") : "none";
+}
+
+function draw() {
+  svg.innerHTML = ""; edgeEls = []; dotEls = {}; nbrs = {};
+  const kx = document.getElementById("layout").value === "graph" ? "gx" : "x", ky = kx === "gx" ? "gy" : "y";
+  const xs = ids.map(p => D.nodes[p][kx]), ys = ids.map(p => D.nodes[p][ky]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  P = {}; ids.forEach(p => { P[p] = [30 + (D.nodes[p][kx] - x0) / (x1 - x0) * 940, 30 + (y1 - D.nodes[p][ky]) / (y1 - y0) * 660]; });
+  const ge = document.createElementNS(NS, "g"), gn = document.createElementNS(NS, "g");
+  D.edges.forEach(([a, b, c, f]) => {
+    const l = document.createElementNS(NS, "line");
+    l.setAttribute("x1", P[a][0]); l.setAttribute("y1", P[a][1]); l.setAttribute("x2", P[b][0]); l.setAttribute("y2", P[b][1]);
+    l.setAttribute("stroke", "var(--edge)"); l.setAttribute("stroke-width", f ? 1.4 : 0.6); l.setAttribute("stroke-opacity", f ? 0.9 : 0.35);
+    if (f) l.setAttribute("stroke-dasharray", "4 3");
+    ge.appendChild(l); edgeEls.push([l, a, b]);
+    (nbrs[a] ||= []).push([b, c, f]); (nbrs[b] ||= []).push([a, c, f]);
+  });
+  ids.forEach(p => {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", P[p][0]); c.setAttribute("cy", P[p][1]); c.setAttribute("r", 4.2);
+    c.setAttribute("stroke-width", 0.8); c.dataset.p = p; c.setAttribute("tabindex", "-1");
+    gn.appendChild(c); dotEls[p] = c;
+    if (D.nodes[p].no_rna) {
+      const r = document.createElementNS(NS, "circle");
+      r.setAttribute("cx", P[p][0]); r.setAttribute("cy", P[p][1]); r.setAttribute("r", 8); r.setAttribute("fill", "none");
+      r.setAttribute("stroke", "var(--ring)"); r.setAttribute("stroke-width", 1.2); r.setAttribute("pointer-events", "none"); gn.appendChild(r);
+    }
+  });
+  svg.append(ge, gn);
+}
+
+function recolour() {
+  const key = document.getElementById("colour").value;
+  ids.forEach(p => {
+    const f = fill(p, key), c = dotEls[p];
+    c.setAttribute("fill", f === "none" ? css("--panel") : f);
+    c.setAttribute("stroke", f === "none" ? "#8a8984" : css("--panel"));
+  });
+  const L = document.getElementById("legend"); L.innerHTML = "";
+  const add = (col, txt, hollow) => { const s = document.createElement("span"); s.className = "key";
+    s.innerHTML = `<span class="dot" style="background:${hollow ? "transparent" : col};border:1px solid ${hollow ? "#8a8984" : col}"></span>${txt}`; L.appendChild(s); };
+  if (key === "hospital") { topHosp.forEach((h, i) => add(CAT[i], `hospital ${h}`)); add(OTHER, "other hospitals"); }
+  else if (key === "mods") { add(MODC[5], "5 modalities"); add(MODC[4], "4"); add(MODC[3], "2–3"); }
+  else { add(css("--pos"), key === "stage" ? "stage III–IV" : key === "papillary" ? "papillary" : `${key} mutated`); add(css("--neg"), key === "stage" ? "stage I–II" : key === "papillary" ? "non-papillary" : "not mutated"); add("", "not profiled or not recorded", true); }
+  const s = document.createElement("span"); s.className = "key"; s.innerHTML = `<span class="dot" style="border:1.5px solid var(--ring);width:12px;height:12px"></span>no RNA (4)`; L.appendChild(s);
+  const f = document.createElement("span"); f.className = "key"; f.textContent = "dashed line = forced edge (2)"; L.appendChild(f);
+  if (sel) select(sel);
+}
+
+function passes(q, p) {
+  const n = D.nodes[q], fs = document.getElementById("fstage").value, fa = document.getElementById("fage").value, fx = document.getElementById("fsex").value;
+  if (fs) { const g = stageGroup(n.stage), want = fs === "same" ? stageGroup(D.nodes[p].stage) : fs; if (!g || !want || g !== want) return false; }
+  if (fa) { if (n.age == null) return false; if (fa === "lt70" ? n.age >= 70 : n.age < 70) return false; }
+  if (fx && n.sex !== fx) return false;
+  return true;
+}
+
+function esc(s) { return String(s ?? "—").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function chips(n) { const all = [...n.mut.map(m => m), ...n.cna]; return n.profiled ? (all.length ? all.map(x => `<span class="chip">${esc(x)}</span>`).join("") : "none of the tracked calls") : "not profiled"; }
+
+function select(p) {
+  sel = p; const nb = (nbrs[p] || []).slice().sort((a, b) => b[1] - a[1]);
+  const keep = new Set(nb.filter(([q]) => passes(q, p)).map(([q]) => q));
+  ids.forEach(q => { const c = dotEls[q]; c.setAttribute("opacity", q === p || keep.has(q) ? 1 : 0.18); c.setAttribute("r", q === p ? 7 : keep.has(q) ? 5.5 : 4.2);
+    if (q === p) { c.setAttribute("stroke", css("--sel")); c.setAttribute("stroke-width", 2.5); } else if (keep.has(q)) { c.setAttribute("stroke", css("--nb")); c.setAttribute("stroke-width", 2); } else { c.setAttribute("stroke-width", 0.8); } });
+  edgeEls.forEach(([l, a, b]) => { const on = (a === p && keep.has(b)) || (b === p && keep.has(a)); l.setAttribute("stroke", on ? "var(--nb)" : "var(--edge)"); l.setAttribute("stroke-opacity", on ? 0.95 : 0.12); l.setAttribute("stroke-width", on ? 1.6 : 0.6); });
+  const n = D.nodes[p], filtered = keep.size < nb.length;
+  side.innerHTML = `<h2 class="mono">${esc(p)}</h2>
+    <dl class="facts"><dt>Hospital</dt><dd class="mono">${esc(n.hospital)}</dd><dt>Modalities</dt><dd>${n.n_modalities}${n.no_rna ? " (no RNA)" : ""}</dd>
+    <dt>Age, sex</dt><dd>${esc(n.age)}, ${esc(n.sex)}</dd><dt>Stage</dt><dd>${esc(n.stage)} (${esc(n.pT)}, ${esc(n.pN)})</dd>
+    <dt>Type, grade</dt><dd>${esc(n.histological_subtype)}, ${esc(n.grade)}</dd><dt>Calls</dt><dd>${chips(n)}</dd></dl>
+    <p class="note">${nb.length} neighbours${filtered ? `; ${keep.size} pass the filters (${nb.length - keep.size} dimmed)` : ""}. Edges are suggestions: retraining on 80% of patients keeps about 44% of them.${filtered && keep.size < 5 ? " Fewer than 5 neighbours left after filtering: too few to summarise." : ""}</p>
+    <div class="tablewrap"><table><thead><tr><th>Neighbour</th><th>Cosine</th><th>Stage</th><th>Calls</th></tr></thead><tbody>
+    ${nb.map(([q, c, f]) => { const m = D.nodes[q]; return `<tr class="${keep.has(q) ? "" : "dim"}"><td class="mono"><button type="button" data-go="${esc(q)}" style="padding:0 4px;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer">${esc(q.slice(5))}</button>${f ? " (forced)" : ""}</td><td class="mono">${c.toFixed(3)}</td><td>${esc(stageGroup(m.stage) || "—")}</td><td>${chips(m)}</td></tr>`; }).join("")}
+    </tbody></table></div>
+    <h2>Neighbourhood summary</h2>
+    ${(n.enriched || []).length ? `<div class="tablewrap" style="max-height:none"><table><thead><tr><th>Enriched call</th><th>Neighbours carrying</th><th>Cohort rate</th></tr></thead><tbody>
+      ${n.enriched.map(([f, c, k, b]) => `<tr><td>${esc(f)}</td><td class="mono">${c} of ${k}</td><td class="mono">${(b * 100).toFixed(0)}%</td></tr>`).join("")}</tbody></table></div>`
+      : `<p class="note">No mutation or copy-number call is enriched among this patient's neighbours. That is the usual case: about 1 patient in 5 has one.</p>`}
+    <p class="note">Enriched = more neighbours carry it than the cohort rate predicts (binomial test, corrected across the calls, at least 3 carriers). Uses all neighbours; the filters above do not change it. Tested on held-out patients (run 27, A5): an enriched call matched the patient's own status 63% of the time, against a 18% base rate and 8% for 10 random patients. Summaries shift when the cohort changes (stability check below its bar), so treat them as leads.</p>`;
+  side.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => select(b.dataset.go)));
+}
+
+function clearSel() {
+  sel = null; ids.forEach(q => { const c = dotEls[q]; c.setAttribute("opacity", 1); c.setAttribute("r", 4.2); });
+  edgeEls.forEach(([l, a, b]) => { const f = l.hasAttribute("stroke-dasharray"); l.setAttribute("stroke", "var(--edge)"); l.setAttribute("stroke-opacity", f ? 0.9 : 0.35); l.setAttribute("stroke-width", f ? 1.4 : 0.6); });
+  recolour();
+  side.innerHTML = `<h2>Select a patient</h2><p class="note">Click a dot, or type a TCGA barcode above. The panel lists that patient's neighbours with their cosine, stage and mutation and copy-number calls. Filters narrow the neighbours by the neighbours' own clinical traits.</p>
+  <dl class="facts"><dt>Cutoff</dt><dd class="mono">cosine ≥ 0.409 (top 2.4% of pairs)</dd><dt>Neighbours</dt><dd>about 10 per patient on average</dd><dt>Hospital mixing</dt><dd>same-hospital neighbours 1.05 × chance (held out)</dd></dl>`;
+}
+
+svg.addEventListener("mousemove", e => {
+  const p = e.target.dataset && e.target.dataset.p; if (!p) { tip.hidden = true; return; }
+  const n = D.nodes[p], r = document.getElementById("stage").getBoundingClientRect();
+  tip.innerHTML = `<div class="mono">${esc(p)}</div>${n.n_modalities} modalities · ${esc(stageGroup(n.stage) || "stage —")} · ${n.degree} neighbours<br>${chips(n)}`;
+  tip.style.left = Math.min(e.clientX - r.left + 12, r.width - 270) + "px"; tip.style.top = (e.clientY - r.top + 12) + "px"; tip.hidden = false;
+});
+svg.addEventListener("mouseleave", () => { tip.hidden = true; });
+svg.addEventListener("click", e => { const p = e.target.dataset && e.target.dataset.p; if (p) select(p); });
+["colour"].forEach(id => document.getElementById(id).addEventListener("change", recolour));
+document.getElementById("layout").addEventListener("change", () => { const s = sel; draw(); recolour(); if (s) select(s); });
+["fstage", "fage", "fsex"].forEach(id => document.getElementById(id).addEventListener("change", () => { if (sel) select(sel); }));
+document.getElementById("find").addEventListener("change", e => { const v = e.target.value.trim().toUpperCase(); if (D.nodes[v]) select(v); });
+document.getElementById("clear").addEventListener("click", clearSel);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", recolour);
+
+fetch("graph.json").then(r => r.json()).then(d => {
+  D = d; ids = Object.keys(D.nodes).sort();
+  const cnt = {}; ids.forEach(p => { const h = D.nodes[p].hospital; cnt[h] = (cnt[h] || 0) + 1; });
+  topHosp = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 7).map(x => x[0]);
+  document.getElementById("ids").innerHTML = ids.map(p => `<option value="${p}">`).join("");
+  draw(); clearSel();
+}).catch(() => { side.innerHTML = `<h2>Graph data did not load</h2><p class="note">The page reads graph.json published next to it. Reload the page; if it still fails, the data file is missing from this version.</p>`; });
+</script>

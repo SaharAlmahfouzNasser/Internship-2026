@@ -1,0 +1,61 @@
+item,entity,genes,candidates
+R000,TP53,TP53,"TP53||Gene [Gene, degree 205] || p53||Protein [Protein, degree 52] || TP53 mutation||Mutation [Mutation, degree 45] || p53||Gene [Gene, degree 8] || mutant p53||Protein [Protein, degree 4] || TP53/KRAS/BRAF mutation||Mutation [Mutation, degree 3] || TP53 and RB1 alterations||Mutation [Mutation, degree 3] || TP53 and PTEN mutations||Mutation [Mutation, degree 3] || p53 deletions||Mutation [Mutation, degree 2] || TP53 MUT status||Mutation [Mutation, degree 2] || TP53 mutant cases||Variant [Variant, degree 2] || higher TP53 mutation rate||Mutation [Mutation, degree 2] || mt-p53||Protein [Protein, degree 2] || more frequent TP53 mutations||Mutation [Mutation, degree 1] || TP53 codon 72||Mutation [Mutation, degree 1] || IDH1 mutation, TP53 mutation and loss||Mutation [Mutation, degree 1] || APC/RAS and p53 mutations||Mutation [Mutation, degree 1] || TNT, TP53, and RYR3 mutations||Mutation [Mutation, degree 1] || key genes, such as TP53||Gene [Gene, degree 1] || mt-p53 expression levels||Protein [Protein, degree 1] || negative p53 expression||Variant [Variant, degree 1] || mt-P53||Gene [Gene, degree 1] || SHH, TP53 mutations||Mutation [Mutation, degree 1] || wild type of P53||Variant [Variant, degree 1] || mutated form of P53||Variant [Variant, degree 1]"
+R001,CD274,CD274,"PD-L1||Protein [Protein, degree 261] || sPD-L1||Protein [Protein, degree 25] || CD274||Gene [Gene, degree 16] || PD-L1 expression||Gene [Gene, degree 10] || B7-H1||Protein [Protein, degree 8] || PD-1 / PD-L1 axis||Receptor [Receptor, degree 5] || CD274 (PD-L1)||Protein [Protein, degree 4] || high PD-L1 status||Variant [Variant, degree 4] || PDL1||Protein [Protein, degree 4] || tumor CD274||Protein [Protein, degree 4] || PD-L1 expression on the cell surface||Protein [Protein, degree 3] || PD-L1||Transcript [Transcript, degree 3] || CD274, CTLA4, LAG3, PDCD1, CD44, and CD276||Protein [Protein, degree 3] || LAG-3, PD-1, TIM-3, and PD-L1 expression||Protein [Protein, degree 3] || immune checkpoint gene expressions (CD274, PDCD1, PDCD1LG2, TIGIT)||Gene [Gene, degree 2] || PD-L1 and IDO1||Protein [Protein, degree 2] || PD-L1 positivity||Gene [Gene, degree 2] || aPD-L1||Protein [Protein, degree 2] || High CD274 (PDL1) expression||Protein [Protein, degree 2] || CD274||Transcript [Transcript, degree 1] || high pMLKL and high PD-L1||Variant [Variant, degree 1] || PD-L1 expression in TCs||Protein [Protein, degree 1] || exosomal PD-L1||Protein [Protein, degree 1] || PD-L1 tumour proportion score||Protein [Protein, degree 1] || PD-L1 Fc chimera protein||Protein [Protein, degree 1]"
+R002,ERBB2,ERBB2,"HER2 protein||Protein [Protein, degree 37] || ERBB2||Gene [Gene, degree 25] || HER2||Gene [Gene, degree 23] || her2+||Variant [Variant, degree 8] || HER-2(neu/ErbB2)||Receptor [Receptor, degree 7] || ERBB2||Protein [Protein, degree 7] || ER/PR+ HER2+ tumors||Variant [Variant, degree 6] || HER2-low status||Variant [Variant, degree 6] || CNV in ERBB2||Gene [Gene, degree 6] || perineural invasion||Mutation [Mutation, degree 4] || neutrophil marker genes||Gene [Gene, degree 2] || HER2 score||Gene [Gene, degree 2] || carbapenem-resistant Klebsiella pneumoniae||Variant [Variant, degree 2] || NEUROD1||Gene [Gene, degree 2] || neutrophil elastase||Protein [Protein, degree 2] || Her2-status||Gene [Gene, degree 2] || HER2-positive and triple-negative subtypes||Variant [Variant, degree 2] || neuroinflammatory genes||Gene [Gene, degree 1] || aneuploidy (tetrasomy) of chromosomes 3, 7, and 17||Variant [Variant, degree 1] || SATB-1 and Her2||Protein [Protein, degree 1] || ERBB2 mutation||Mutation [Mutation, degree 1] || Klebsiella pneumoniae ST17||Variant [Variant, degree 1] || neurotropism specific genes||Gene [Gene, degree 1] || HR+/HER2−||Receptor [Receptor, degree 1] || HER2‑Zero||Variant [Variant, degree 1]"
+R003,CDKN2A,CDKN2A,"CDKN2A||Gene [Gene, degree 67] || p16||Protein [Protein, degree 23] || P16/CDKN2A||Gene [Gene, degree 3] || DUSP16||Gene [Gene, degree 3] || Homozygous deletion of CDKN2A||Mutation [Mutation, degree 2] || TP16 (INK4A)||Protein [Protein, degree 1] || TP14ARF||Protein [Protein, degree 1] || p16 expression loss||Mutation [Mutation, degree 1] || cyclins D and E, cdk4, E2F, p16 and p27||Protein [Protein, degree 1] || p16INK4a and p14ARF genes||Gene [Gene, degree 1] || TP53 and CDKN2A/B genes||Gene [Gene, degree 1] || CEP164||Protein [Protein, degree 1]"
+R004,CDKN1A,CDKN1A,"p21||Protein [Protein, degree 5] || CYP21A2||Gene [Gene, degree 3] || p21 gene||Gene [Gene, degree 3] || p21(WAF1) protein expression||Protein [Protein, degree 2] || chromosome 6p21-cen||Variant [Variant, degree 1] || CYP21 pseudogene (CYP21PA1)||Gene [Gene, degree 1] || complete deletion of the genes C4B and CYP21B||Mutation [Mutation, degree 1] || NUP214||Gene [Gene, degree 1] || p21, cyclin A, cyclin B1 and p53 protein expressions||Protein [Protein, degree 1]"
+R005,RB1,RB1,"RB1||Protein [Protein, degree 25] || HLA-DRB1||Gene [Gene, degree 8] || TP53 and RB1 alterations||Mutation [Mutation, degree 3] || HLA-DRB1 expression||Protein [Protein, degree 2] || RB1 disruption||Mutation [Mutation, degree 2] || NPR-B||Receptor [Receptor, degree 1] || RB1 and EGFR||Gene [Gene, degree 1] || HLA-DRB1, HLA-DRB5, CD74, HLA-DMB, HLA-DPB1||Protein [Protein, degree 1] || ALOX5 AP, FCGR1 C, GBP2, IL21R, KLRB1, PIK3 CG||Gene [Gene, degree 1] || KLRB1||Gene [Gene, degree 1] || RB1 mRNA||Transcript [Transcript, degree 1] || LILRB1||Transcript [Transcript, degree 1] || human leukocyte antigen (HLA) DRB1*1501-DRB5*0101-DQB1*0602 haplotypes||Variant [Variant, degree 1]"
+R006,FGFR3,FGFR3,"FGFR3||Gene [Gene, degree 58] || FGFR-3 mutations||Gene [Gene, degree 20] || FGFR-3||Gene [Gene, degree 9] || FGFR3||Protein [Protein, degree 5] || TERT and FGFR3 mutation||Mutation [Mutation, degree 1] || S249C mutant FGFR3||Variant [Variant, degree 1]"
+R007,KDM6A,KDM6A,"Kdm6a||Gene [Gene, degree 5]"
+R008,PIK3CA,PIK3CA,"PIK3CA||Gene [Gene, degree 46] || PIK3CA-altered tumors||Mutation [Mutation, degree 5] || PI3K p110α||Protein [Protein, degree 5] || PIK3CA/AKT1/PTEN-altered tumors||Variant [Variant, degree 3] || PIK3CA hotspot mutations||Mutation [Mutation, degree 3] || PIK3CA antibody||Protein [Protein, degree 1] || KRAS and PIK3CA bi-mutations||Mutation [Mutation, degree 1] || PIK3CA p.H1047R variant||Variant [Variant, degree 1] || PIK3CA E545D||Mutation [Mutation, degree 1] || PI3Kalpha||Protein [Protein, degree 1] || KRAS, NRAS, and PIK3CA||Gene [Gene, degree 1]"
+R009,MYC,MYC,"MYC||Gene [Gene, degree 40] || MYCN amplification||Variant [Variant, degree 4] || MYCN oncogene||Gene [Gene, degree 3] || cMyc||Gene [Gene, degree 3] || Cmyc||Gene [Gene, degree 3] || MYCN amplification||Gene [Gene, degree 3] || MYCN||Gene [Gene, degree 2] || MYCN status||Gene [Gene, degree 2] || CNV in MYC||Gene [Gene, degree 2] || proto-oncogene MYC||Gene [Gene, degree 1] || increased expression of Myc||Gene [Gene, degree 1] || the expression of MYC and CCND1||Gene [Gene, degree 1] || MYC signaling pathway genes||Gene [Gene, degree 1] || Mycobacterial DNA binding protein 1||Protein [Protein, degree 1] || MYC targets v1 and v2||Gene [Gene, degree 1] || DNA repair-related and MYC target genes||Gene [Gene, degree 1] || MYC/KRAS||Gene [Gene, degree 1] || MYCN oncogene amplification||Gene [Gene, degree 1] || MYCN amplification||Mutation [Mutation, degree 1] || MYC CNA status||Mutation [Mutation, degree 1] || 16% to 24% resistance rate to azithromycin||Variant [Variant, degree 1] || N-Myc Downstream-Regulated Gene 2||Gene [Gene, degree 1]"
+R010,CCND1,CCND1,"CCND1||Gene [Gene, degree 5] || cyclin D1||Protein [Protein, degree 4] || CNV in CCND1||Gene [Gene, degree 2] || elevated expression of cyclin D1||Protein [Protein, degree 1] || levels of important proliferation markers like Ki-67 and Cyclin D1||Protein [Protein, degree 1] || the expression of MYC and CCND1||Gene [Gene, degree 1]"
+R011,E2F3,E2F3,"E2F3||Gene [Gene, degree 15] || high mRNA expression of CCNE1, CCNE2, CDK2, E2F1, E2F2, E2F3||Gene [Gene, degree 1]"
+R012,MDM2,MDM2,"MDM2||Gene [Gene, degree 10] || Mdm2 protein||Protein [Protein, degree 8] || MDM2 amplification||Mutation [Mutation, degree 1]"
+R013,PPARG,PPARG,"PPARG||Gene [Gene, degree 8] || PPARGC1A||Gene [Gene, degree 3] || PPAR-γ||Protein [Protein, degree 2] || lower expression of PPARGC1A, MTUS1, and MSRA||Gene [Gene, degree 1]"
+R014,GATA3,GATA3,"Gata3||Gene [Gene, degree 30] || GATA 3 staining||Protein [Protein, degree 2] || keratin 5, Gata3, and uroplakin 2||Gene [Gene, degree 1]"
+R015,KRT5,KRT5,"KRT5||Gene [Gene, degree 7] || CK5||Protein [Protein, degree 5] || KRT5/6||Protein [Protein, degree 3] || CK5/6 expression||Protein [Protein, degree 2] || CK5/6||Gene [Gene, degree 1] || CK5/6, EGFR, CK14 and/or CK17||Protein [Protein, degree 1]"
+R016,beta-Catenin,CTNNB1,"beta-catenin||Protein [Protein, degree 25] || CTNNB1 mutations||Mutation [Mutation, degree 23] || mutations in WT1, WTX and CTNNB1||Mutation [Mutation, degree 1] || CTNNB1 plasmid||Transcript [Transcript, degree 1] || alterations in TERT promoter, CTNNB1 and NFE2L2||Mutation [Mutation, degree 1]"
+R017,E-Cadherin,CDH1,"E-cadherin||Protein [Protein, degree 34] || CDH1||Gene [Gene, degree 16] || CDH19||Gene [Gene, degree 6] || CDH19||Protein [Protein, degree 6] || E-cadherins||Receptor [Receptor, degree 1] || E-cadherin, ZO-1, uroplakin, and chondroitin sulfate||Protein [Protein, degree 1] || CDH17||Gene [Gene, degree 1] || protein expression of the epithelial marker E-cadherin||Protein [Protein, degree 1] || E-cadherin expression||Gene [Gene, degree 1] || Cadherin-1 (CDH1)||Protein [Protein, degree 1]"
+R018,hsa-mir-200c,,
+R019,hsa-mir-205,,
+U020,AMPK_alpha,PRKAA1,"AMPKα1||Protein [Protein, degree 1]"
+U021,Paxillin,PXN,(none)
+U022,hsa-mir-203a,,(none)
+U023,hsa-mir-517a,,(none)
+U024,hsa-mir-375,,(none)
+U025,ERCC1,ERCC1,"ERCC1 isoform expression||Gene [Gene, degree 1]"
+U026,KMT2D,KMT2D,"KMT2D mutation||Mutation [Mutation, degree 8]"
+U027,GAB2,GAB2,(none)
+U028,Raptor,RPTOR,(none)
+U029,Dvl3,DVL3,(none)
+U030,Smac,DIABLO,"pro-apoptotic mitochondrial pore proteins BAK1, BIM (BCL2L11), DIABLO and BAX||Protein [Protein, degree 1] || plasma cell gene signature||Gene [Gene, degree 1]"
+U031,ADAR1,ADAR,(none)
+U032,Collagen_VI,COL6A1,(none)
+U033,hsa-mir-517b,,(none)
+U034,ASXL2,ASXL2,(none)
+U035,Mre11,MRE11,(none)
+U036,p70S6K_pT389,RPS6KB1,"P70 S6 kinase protein||Protein [Protein, degree 1]"
+U037,hsa-mir-196a-1,,"miR-196a2 rs11614913||Gene [Gene, degree 1] || miR-196a2 rs11614913||Variant [Variant, degree 1]"
+U038,A-Raf,ARAF,(none)
+U039,hsa-mir-203b,,(none)
+U040,PKC-alpha,PRKCA,(none)
+U041,hsa-mir-224,,(none)
+U042,DJ-1,PARK7,(none)
+U043,PEA15_pS116,PEA15,(none)
+U044,PEA15,PEA15,(none)
+U045,IRF-1,IRF1,(none)
+U046,hsa-mir-944,,(none)
+U047,S6_pS240_S244,RPS6,"RPS6KA4||Gene [Gene, degree 5]"
+U048,S6,RPS6,"RPS6KA4||Gene [Gene, degree 5]"
+U049,C-Raf,RAF1,(none)
+U050,Rab25,RAB25,"Ras-related protein 25 (RAB25)||Protein [Protein, degree 1]"
+U051,hsa-mir-934,,(none)
+U052,BRD4,BRD4,(none)
+U053,Stathmin,STMN1,(none)
+U054,Transglutaminase,TGM2,"transglutaminase 4||Enzyme [Enzyme, degree 1]"
+U055,MEK1,MAP2K1,(none)
+U056,Bcl2A1,BCL2A1,(none)
+U057,hsa-mir-196a-2,,"miR-196a2 rs11614913||Gene [Gene, degree 1] || miR-196a2 rs11614913||Variant [Variant, degree 1]"
+U058,hsa-mir-767,,(none)
+U059,hsa-mir-20b,,(none)

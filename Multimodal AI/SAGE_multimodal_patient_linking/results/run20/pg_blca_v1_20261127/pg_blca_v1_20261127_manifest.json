@@ -1,0 +1,101 @@
+{
+  "version": "pg_blca_v1_20261127",
+  "built": "2026-11-27",
+  "space": {
+    "hub": "gene",
+    "spokes": [
+      "slide",
+      "meth",
+      "mirna",
+      "rppa"
+    ],
+    "slide": "TCGA-BLCA frozen, KEEP backbone, primary tumour",
+    "centering": "hospital (tissue source site), unsupervised",
+    "pca": 64,
+    "top_var": {
+      "gene": 2000,
+      "meth": 2000
+    },
+    "heads": "linear",
+    "objective": "direct contrastive (InfoNCE) spoke-to-hub",
+    "cfg": {
+      "dim": 64,
+      "epochs": 300,
+      "lr": 0.001,
+      "wd": 0.01,
+      "dropout": 0.2,
+      "n_pca": 64,
+      "center": true
+    },
+    "training_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "vector": "mean of unit modality vectors present, averaged over seeds, unit length",
+  "edge_rule": {
+    "average_degree": 10,
+    "threshold": 0.4089623711496857,
+    "forced_nearest_neighbour": true
+  },
+  "validation": {
+    "mean_auc_site_aligned": 0.6098287302266735,
+    "mean_auc_site_shuffled": 0.5793577404331882,
+    "mean_auc_site_raw": 0.6086904491304145,
+    "diff_vs_shuffled": 0.03047098979348528,
+    "diff_vs_shuffled_lo": 0.012058761547309973,
+    "diff_vs_shuffled_hi": 0.04911456009721073,
+    "mean_auc_random_aligned": 0.6311874043901474,
+    "mean_auc_random_lo": 0.6159995716048073,
+    "mean_auc_random_hi": 0.6462026466704235,
+    "recovered": 16,
+    "recovered_shuffled": 10,
+    "recovered_raw": 16,
+    "recovered_k5": 14,
+    "recovered_noforced": 16,
+    "null_recovered_95": 1.0,
+    "null_recovered_mean": 0.07,
+    "same_hospital_ratio": 1.0538752062497863,
+    "same_hospital_ratio_k5": 1.133054872057941,
+    "seed_overlap_top10": 0.8920924574209248,
+    "seed_jaccard_rule": 0.8214025963127433,
+    "diff_vs_raw": 0.0011382810962590195,
+    "diff_vs_raw_lo": -0.008889785774593043,
+    "diff_vs_raw_hi": 0.016003752445685505,
+    "R1_usable": true,
+    "R2_hospital": true,
+    "R3_stability": true,
+    "R4_not_worse_than_raw": true
+  },
+  "release": {
+    "version": "pg_blca_v1_20261127",
+    "patients": 411,
+    "edges": 2057,
+    "forced_edges": 2,
+    "threshold": 0.4089623711496857,
+    "mean_degree": 10.009732360097324,
+    "isolated_before_forcing": 2,
+    "hubness_skew_k10": 0.7630223132790447,
+    "max_k_occurrence": 33,
+    "subsample80_edge_jaccard": 0.28272704911348767,
+    "seed_pair_top10_overlap_released": 0.8720194647201948
+  },
+  "code_sha256": {
+    "run20_patient_graph.py": "2512a6c55bd10dd71372d95edc5010edd1b14556379a85f6dcdbee5ec2ec9a80",
+    "run1_frozen_shared.py": "af46bc4d289afb4bfaa0f8d5e6d6f161f8a8bbaf1067699e3b3bd9f2479c7b55",
+    "joint_space_utils.py": "a3edd2d6d6803e7a5932e4611f19d0b75fa6f048a6111320763d34c13f9030fc",
+    "alignment_utils.py": "a29e2d456d3b823bed0cd0505fce15bc54abca5c781f8f972d7e226f21a15201",
+    "omics_loaders.py": "a78635f903a6645a276120f2d77addfc8e0035cf4784cb3fb009d4a7f990ba35",
+    "tcga_preproc_check.py": "1681c26c25bdeb44e9f4536f72375dad4d0a7e4ddf967e982a6cfeaa93caf2a2"
+  },
+  "input_sha256": {
+    "/path/to/ice_home/scratch/phx_copy/omics_retrain/mirna_log1p_matrix.csv": "da86cb19afdeb8ce32026e2a03dffc4b213b1ce9ae77c28b776386878cc3080b",
+    "/path/to/ice_home/scratch/phx_copy/TCGA/blca_tcga_pub_2017/data_clinical_patient.txt": "471dfb27ef3c1bde1f588df65ffaf1b104cebd7e610705f1e2752f1e5f8dc801",
+    "/path/to/ice_home/scratch/TCGA-BLCA-frozen/features_none/slide_embeddings_keep_backbone.npy": "e7a391b1385c1caf7c000db9732fb9113df63e8fffda9b4b8e46890795874ef8",
+    "/path/to/ice_home/scratch/runs_nov25/run1/embeddings.pkl": "838b46f58158565ca7a68ba472de438cd29374af5415f70509b4040f373d70ff"
+  },
+  "note": "Cosines are only comparable within this version. Patients with a slide are those with both frozen and diagnostic slides (as run 1)."
+}

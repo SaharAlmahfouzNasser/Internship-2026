@@ -1,0 +1,65 @@
+item,entity,kg_node_id,tier,stratum,flag,is_primary,degree_choice,added_from_audit
+P000,GAPDH,GAPDH||Protein,exact,protein_antibody|exact,,True,False,False
+P001,PAI-1,PAI-1||Protein,exact,protein_antibody|exact,,True,False,False
+P002,UPK1B,UPK1B||Gene,exact,gene|exact,,True,False,False
+P003,JNK2,JNK2||Gene,exact,protein_antibody|exact,,True,False,False
+P004,Rad51,RAD51||Protein,exact,protein_antibody|exact,,True,False,False
+P005,ACC1,Acetyl-CoA carboxylase-a (Acaca)||Gene,exact,protein_antibody|exact,,True,False,False
+P006,ETS-1,ETS1||Gene,exact,protein_antibody|exact,,True,False,False
+P007,eIF4G,EIF4G1||Protein,exact,protein_antibody|exact,,True,False,False
+P008,PDCD4,PDCD4||Gene,exact,protein_antibody|exact,,True,False,False
+P009,TIGAR,TIGAR||Gene,exact,protein_antibody|exact,,True,False,False
+P010,P-Cadherin,CDH3||Gene,exact,protein_antibody|exact,,True,False,False
+P011,UPK3A,uroplakin III gene||Gene,exact,gene|exact,,True,True,False
+P012,MSH6,MSH6||Gene,exact,protein_antibody|exact,,True,False,False
+P013,HER2,HER2 protein||Protein,exact,protein_antibody|exact,,True,True,False
+P014,XRCC1,XRCC1||Protein,exact,protein_antibody|exact,,True,False,False
+P015,TFRC,TFRC||Gene,exact,protein_antibody|exact,,True,False,False
+P016,ARID1A,ARID1A||Gene,exact,protein_antibody|exact,,True,False,False
+P017,PCNA,PCNA||Protein,exact,protein_antibody|exact,,True,False,False
+P018,MYH11,MYH11||Gene,exact,protein_antibody|exact,,True,False,False
+P019,CD44,CD44||Gene,exact,gene|exact,,True,False,False
+P020,XBP1,XBP1||Gene,exact,protein_antibody|exact,,True,False,False
+P021,ENO2,neuron-specific enolase (NSE)||Protein,exact,gene|exact,,True,False,False
+P022,MDM2,MDM2||Gene,exact,gene|exact,,True,True,False
+P023,cIAP,BIRC2||Gene,exact,protein_antibody|exact,,True,False,False
+P024,DIRAS3,DIRAS3||Gene,exact,protein_antibody|exact,,True,False,False
+P025,VEGFR2,VEGFR-2 (Flk-1)||Receptor,exact,protein_antibody|exact,,True,False,False
+P026,UPK2,UPK2||Gene,exact,gene|exact,,True,False,False
+P027,Snail,Snail||Protein,exact,protein_antibody|exact,,True,False,False
+P028,LKB1,STK11||Gene,exact,protein_antibody|exact,,True,False,False
+P029,TSC1,TSC1||Gene,exact,protein_antibody|exact,,True,False,False
+P030,KRT6A,KRT6A||Gene,exact,gene|exact,,True,False,False
+P031,c-Jun_pS73,p-c-Jun||Protein,phospho_exact,protein_antibody|phospho_exact,,True,True,False
+P032,Caspase-3,CASP3||Protein,exact,protein_antibody|exact,,True,False,False
+P033,FAT1,FAT1||Gene,exact,gene|exact,,True,False,False
+P034,Ku80,Ku80||Protein,exact,protein_antibody|exact,,True,False,False
+P035,KRT16,KRT16||Gene,exact,gene|exact,,True,False,False
+P036,SYP,synaptophysin||Protein,exact,gene|exact,,True,False,False
+P037,FOXA1,FOXA1||Gene,exact,gene|exact,,True,False,False
+P038,B-Raf,BRAF||Gene,exact,protein_antibody|exact,,True,False,False
+P039,Claudin-7,CLDN7||Gene,exact,protein_antibody|exact,,True,False,False
+P040,KRT14,KRT14||Gene,exact,gene|exact,,True,False,False
+P041,KDM6A,Kdm6a||Gene,exact,gene|exact,,True,False,False
+P042,Rab25,Ras-related protein 25 (RAB25)||Protein,exact,protein_antibody|exact,,True,False,False
+P043,beta-Catenin,beta-catenin||Protein,exact,protein_antibody|exact,,True,False,False
+P044,Smad3,Smad3||Protein,exact,protein_antibody|exact,,True,False,False
+P045,E2F3,E2F3||Gene,exact,gene|exact,,True,False,False
+P046,hsa-mir-9-3,miR-93-5p||Gene,exact,mirna_precursor|exact,,True,True,False
+P047,ERBB2,HER2 protein||Protein,exact,gene|exact,,True,True,False
+P048,GATA3,Gata3||Gene,exact,protein_antibody|exact,,True,False,False
+P049,Bap1-c-4,BAP1||Gene,exact,protein_antibody|exact,,True,False,False
+P050,STAT3_pY705,pSTAT3||Protein,phospho_exact,protein_antibody|phospho_exact,,True,True,False
+P051,Beclin,Beclin 1||Protein,exact,protein_antibody|exact,,True,False,False
+P052,eIF4E,eIF4E||Protein,exact,protein_antibody|exact,,True,False,False
+P053,4E-BP1,4E-BP1||Protein,exact,protein_antibody|exact,,True,False,False
+P054,Cyclin_E1,CCNE1||Gene,exact,protein_antibody|exact,,True,False,False
+P055,14-3-3_epsilon,YWHAE||Gene,exact,protein_antibody|exact,,True,False,False
+P056,Cyclin_B1,cyclin B1||Protein,exact,protein_antibody|exact,,True,False,False
+P057,BRCA2,BRCA2||Gene,exact,gene|exact,,True,False,False
+P058,CDK1,CDK1||Gene,exact,protein_antibody|exact,,True,False,False
+P059,CD31,CD31||Gene,exact,protein_antibody|exact,,True,False,False
+P060,CD20,CD20||Protein,exact,protein_antibody|exact,,True,False,False
+P061,CREBBP,CREBBP||Gene,exact,gene|exact,,True,False,False
+P062,Rad50,RAD50||Gene,exact,protein_antibody|exact,,True,False,False
+P063,N-Ras,NRAS||Gene,exact,protein_antibody|exact,,True,False,False

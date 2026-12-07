@@ -1,0 +1,4 @@
+task,best_rep,best_auc,simplest_within_tol,its_auc,n_within_tol,hospital_only,pick_auc,pick_above_hospital_by,carries_signal
+stage,raw: slide,0.583,raw: slide,0.583,2,0.583,0.566,-0.017,False
+survival,raw: slide+text,0.619,raw: slide+text,0.619,1,0.633,0.604,-0.029,False
+recurrence,aligned: gene+text,0.658,raw: mirna+text,0.654,3,0.568,0.615,0.047,True

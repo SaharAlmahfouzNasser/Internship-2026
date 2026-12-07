@@ -1,0 +1,146 @@
+{
+ "cohort": "kirc",
+ "n_patients": 493,
+ "hospitals": 18,
+ "features": [
+  "mut: VHL",
+  "mut: PBRM1",
+  "mut: SETD2",
+  "mut: BAP1",
+  "cna: SQSTM1 amplification",
+  "cna_shallow: VHL loss (3p)",
+  "cna_shallow: CDKN2A loss (9p)",
+  "cna_shallow: PTEN loss (10q)",
+  "cna_shallow: NF2 loss (22q)",
+  "cna_shallow: SQSTM1 gain (5q)",
+  "cna_shallow: MYC gain (8q)",
+  "dclin: stage III-IV",
+  "dclin: grade G3-4",
+  "dclin: pT3-4",
+  "demo: age >= 70",
+  "demo: male",
+  "outcome: death within 3 years"
+ ],
+ "counts": {
+  "cna": 1,
+  "cna_shallow": 6,
+  "dclin": 3,
+  "demo": 2,
+  "mut": 4,
+  "outcome": 1
+ },
+ "evaluable": true,
+ "code_sha256": "6bd0ae2c57e8b054b5a973093e97ffcc62245c2f8aa0a619f5ffeda4d001e9c7",
+ "smoke": false,
+ "site": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": 0.033257401060155,
+   "lo": -0.015763647593888774,
+   "hi": 0.0858259349425876,
+   "mol": 0.04998329917516094,
+   "clin": 0.01672589811500595
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": -0.010236210124990444,
+   "lo": -0.07328149233776271,
+   "hi": 0.06003652180327713,
+   "mol": -0.007891490963263225,
+   "clin": 0.002344719161727219
+  },
+  "same_hospital_ratio": 1.0409034547630123,
+  "lift_by_group": {
+   "cna": {
+    "edges": 0.8341031780096557,
+    "nonedges": 0.8582526245875682
+   },
+   "cna_shallow": {
+    "edges": 1.3945471572250099,
+    "nonedges": 0.8855116424471744
+   },
+   "dclin": {
+    "edges": 1.079741345054513,
+    "nonedges": 0.964029934745017
+   },
+   "demo": {
+    "edges": 1.0759458476127772,
+    "nonedges": 0.9663082468675794
+   },
+   "mut": {
+    "edges": 1.8279972309404058,
+    "nonedges": 0.7980790213223828
+   },
+   "outcome": {
+    "edges": 1.039513073915392,
+    "nonedges": 0.9298264596829376
+   }
+  }
+ },
+ "random": {
+  "mol_minus_clin_vs_shuffled": {
+   "point": -0.03091246877139587,
+   "lo": -0.0760288385443471,
+   "hi": 0.016885733267902183,
+   "mol": 0.051844206963116236,
+   "clin": 0.0827566757345121
+  },
+  "mol_minus_clin_vs_rna_only": {
+   "point": -0.029630579561817322,
+   "lo": -0.06963158577516346,
+   "hi": 0.01000470965738256,
+   "mol": -0.023984843329009853,
+   "clin": 0.0056457362328074705
+  },
+  "same_hospital_ratio": 1.1361487880043548,
+  "lift_by_group": {
+   "cna": {
+    "edges": 1.0354939765743023,
+    "nonedges": 0.8269412995719161
+   },
+   "cna_shallow": {
+    "edges": 1.41389648664162,
+    "nonedges": 0.8841309080171383
+   },
+   "dclin": {
+    "edges": 1.190269239360784,
+    "nonedges": 0.9555233292134676
+   },
+   "demo": {
+    "edges": 1.0840012669261148,
+    "nonedges": 0.9669976559715222
+   },
+   "mut": {
+    "edges": 1.644502773756343,
+    "nonedges": 0.8199465042751205
+   },
+   "outcome": {
+    "edges": 1.1248211096995702,
+    "nonedges": 0.9338980018832413
+   }
+  }
+ },
+ "primary_holds": false,
+ "M4": {
+  "gene+meth": 0.733,
+  "gene+meth+mirna": 0.797,
+  "gene+meth+mirna+rppa": 0.863,
+  "gene+meth+rppa": 0.79,
+  "gene+mirna": 0.742,
+  "gene+mirna+rppa": 0.802,
+  "gene+rppa": 0.736,
+  "gene+slide": 0.718,
+  "gene+slide+meth": 0.799,
+  "gene+slide+meth+mirna": 0.868,
+  "gene+slide+meth+rppa": 0.862,
+  "gene+slide+mirna": 0.792,
+  "gene+slide+mirna+rppa": 0.854,
+  "gene+slide+rppa": 0.783,
+  "slide": 0.445
+ },
+ "M3": {
+  "median_own": 0.6635889057438058,
+  "null_median": 0.011695305368815839,
+  "null_95": 0.7711349178130056,
+  "passes": false,
+  "n_pairs": 1970
+ }
+}

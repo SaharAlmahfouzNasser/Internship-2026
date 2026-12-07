@@ -1,0 +1,118 @@
+{
+ "n_chimera": 173,
+ "chance": 0.25,
+ "lift_pool20": {
+  "old_uni": [
+   1.6817572254335265,
+   1.4295164739884394,
+   1.9237254335260114
+  ],
+  "new_uni": [
+   2.0226242774566474,
+   1.7595627167630057,
+   2.2664372832369937
+  ],
+  "new_keep": [
+   2.2118959537572254,
+   1.9455679190751443,
+   2.469260693641619
+  ]
+ },
+ "PRIMARY_new_keep_minus_old_uni_hit": {
+  "mean": 0.13253468208092486,
+  "lo": 0.061973843930635854,
+  "hi": 0.20734089595375724,
+  "lift_units": [
+   0.5301387283236995,
+   0.24789537572254342,
+   0.829363583815029
+  ],
+  "reading": "positive and interval above 0 = the matched pipeline transfers better"
+ },
+ "pipeline_only_new_uni_minus_old_uni": [
+  0.3408670520231213,
+  0.08953786127167633,
+  0.5907997109826588
+ ],
+ "encoder_only_new_keep_minus_new_uni": [
+  0.18927167630057803,
+  -0.024962716763005724,
+  0.39774450867052014
+ ],
+ "FLOOR_new_keep": {
+  "rule": "lift >= 2.0 and lower bound > 1.5",
+  "passes": true
+ },
+ "shuffled_control": {
+  "old_uni": {
+   "real_lift": 1.6817572254335265,
+   "perm95": 1.2074797687861272,
+   "real_minus_shuffled_hit": [
+    0.17575650289017342,
+    0.11289895231213874,
+    0.23646119942196525
+   ],
+   "passes": true
+  },
+  "new_uni": {
+   "real_lift": 2.0226242774566474,
+   "perm95": 1.2488554913294798,
+   "real_minus_shuffled_hit": [
+    0.2503836705202312,
+    0.18505979046242776,
+    0.3107516618497108
+   ],
+   "passes": true
+  },
+  "new_keep": {
+   "real_lift": 2.2118959537572254,
+   "perm95": 1.1747369942196535,
+   "real_minus_shuffled_hit": [
+    0.3081842485549132,
+    0.23909907875722541,
+    0.3754665823699421
+   ],
+   "passes": true
+  }
+ },
+ "whole_cohort": {
+  "old_uni": {
+   "whole_cohort_hit": 0.09884393063583816,
+   "whole_cohort_lift": 3.4200000000000004,
+   "pool76_lift": 2.5863283236994223
+  },
+  "new_uni": {
+   "whole_cohort_hit": 0.1601156069364162,
+   "whole_cohort_lift": 5.54,
+   "pool76_lift": 3.807292485549133
+  },
+  "new_keep": {
+   "whole_cohort_hit": 0.14913294797687862,
+   "whole_cohort_lift": 5.16,
+   "pool76_lift": 4.405232369942198,
+   "within_chimera_ceiling_lift": 2.544693641618497,
+   "transfer_over_ceiling": 0.8692189572770721
+  }
+ },
+ "by_group": {
+  "old_uni": {
+   "3A": 1.5525280000000001,
+   "3B": 2.018291666666667
+  },
+  "new_uni": {
+   "3A": 2.007808,
+   "3B": 2.0612083333333335
+  },
+  "new_keep": {
+   "3A": 2.257328,
+   "3B": 2.0935833333333336
+  }
+ },
+ "earlier_reference": "earlier transfer (old pipeline): development half 3.12, reserved half 1.83 (control 0.83), all ~2.5; 2.68 at pool 76",
+ "minutes": 10.7,
+ "by_BRS_new_keep": {
+  "BRS1": 2.092188679245283,
+  "BRS2": 2.301382352941176,
+  "BRS3": 2.216884615384615
+ }
+}

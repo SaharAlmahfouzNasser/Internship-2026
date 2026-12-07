@@ -1,0 +1,3 @@
+export GEM_HOME=/path/to/scratch/conda_envs/aspera/share/rubygems GEM_PATH=/path/to/scratch/conda_envs/aspera/share/rubygems PATH=/path/to/scratch/conda_envs/aspera/share/rubygems/bin:/path/to/scratch/conda_envs/aspera/bin:$PATH
+URL="https://faspex.cancerimagingarchive.net/aspera/faspex/public/package?context=eyJyZXNvdXJjZSI6InBhY2thZ2VzIiwidHlwZSI6ImV4dGVybmFsX2Rvd25sb2FkX3BhY2thZ2UiLCJpZCI6Ijc0NyIsInBhc3Njb2RlIjoiODY5ZmVkMGY2MmIwYjAyOTIwMzIwMGYzZTRhOTI1MjYwNWYxZjdmOSIsInBhY2thZ2VfaWQiOiI3NDciLCJlbWFpbCI6ImhlbHBAY2FuY2VyaW1hZ2luZ2FyY2hpdmUubmV0In0="
+ascli faspex5 packages receive --url="$URL" --to-folder=/path/to/scratch/PTRC-HGSOC/slides --progress-bar=no

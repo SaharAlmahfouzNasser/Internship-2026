@@ -1,0 +1,98 @@
+{
+ "version": "kg_map_blca_v1_20261128",
+ "rule_version": "run22 final 2026-11-28",
+ "kg_file": "external/sage_repo/UI/default_graphs/bladder_cancer_kg_latest.graphml",
+ "kg_sha256": "fb426ba050d7312e91d90dc67a852834aff4b96cebdad6e6a80c964f6f676167",
+ "sage_repo_commit": "ae6fa07",
+ "kg_nodes": 41053,
+ "kg_edges": 56338,
+ "giant_component_nodes": 36431,
+ "entity_link": "el_blca_v1_20261127",
+ "entities_sha256": "c6ab08adfd2bfbf86a4592633e6a77ce24ae8e974e044662765a321c2bc8b038",
+ "code_sha256": "2ac902958d569faad0a481072596ef98d33ef4a8185e70f89d6142a5f7e7a43d",
+ "node_id_form": "name||Type (SAGE pin form)",
+ "not_checked": "round trip through SAGE's embedding resolver (find_best_fitting_node_list)",
+ "coverage": [
+  {
+   "group": "all",
+   "entities": 313,
+   "with_primary": 183,
+   "share": 0.585,
+   "primary_exact_or_curated": 137,
+   "primary_partial": 46,
+   "primary_in_giant": 181,
+   "with_relation_node": 7
+  },
+  {
+   "group": "concept",
+   "entities": 5,
+   "with_primary": 3,
+   "share": 0.6,
+   "primary_exact_or_curated": 2,
+   "primary_partial": 1,
+   "primary_in_giant": 3,
+   "with_relation_node": 0
+  },
+  {
+   "group": "gene",
+   "entities": 43,
+   "with_primary": 38,
+   "share": 0.884,
+   "primary_exact_or_curated": 38,
+   "primary_partial": 0,
+   "primary_in_giant": 38,
+   "with_relation_node": 7
+  },
+  {
+   "group": "mirna_precursor",
+   "entities": 50,
+   "with_primary": 10,
+   "share": 0.2,
+   "primary_exact_or_curated": 7,
+   "primary_partial": 3,
+   "primary_in_giant": 9,
+   "with_relation_node": 0
+  },
+  {
+   "group": "protein_antibody",
+   "entities": 215,
+   "with_primary": 132,
+   "share": 0.614,
+   "primary_exact_or_curated": 90,
+   "primary_partial": 42,
+   "primary_in_giant": 131,
+   "with_relation_node": 0
+  },
+  {
+   "group": "non_input (34)",
+   "entities": 33,
+   "with_primary": 27,
+   "share": 0.818,
+   "primary_exact_or_curated": 26,
+   "primary_partial": 1,
+   "primary_in_giant": 27,
+   "with_relation_node": 7
+  },
+  {
+   "group": "input-derived only",
+   "entities": 280,
+   "with_primary": 156,
+   "share": 0.557,
+   "primary_exact_or_curated": 111,
+   "primary_partial": 45,
+   "primary_in_giant": 154,
+   "with_relation_node": 0
+  }
+ ],
+ "tiers": {
+  "mention": 1076,
+  "exact": 223,
+  "phospho_to_total": 75,
+  "family_partial": 8,
+  "relation": 8,
+  "curated": 4,
+  "curated_partial": 1
+ },
+ "audit_items": 188,
+ "recall_items": 60
+}

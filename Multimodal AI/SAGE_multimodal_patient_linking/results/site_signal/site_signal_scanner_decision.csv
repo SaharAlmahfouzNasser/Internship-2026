@@ -1,0 +1,13 @@
+encoder,arm,hospital_probe,top5_hosp_site,scanner_probe,top5_scan_site,bio_auc,bio_drop,removes_hospital,removes_scanner,keeps_biology,works_primary,works_scanner
+keep_backbone,raw,0.734,1.89,0.659,1.99,0.642,0.0,False,False,True,False,False
+keep_backbone,center,0.02,1.24,0.242,1.45,0.615,0.027,True,False,False,False,False
+keep_backbone,combat,0.021,1.2,0.264,1.43,0.625,0.016,True,False,True,True,False
+keep_backbone,center_scanner,0.525,1.74,0.107,1.72,0.583,0.059,False,False,False,False,False
+keep_backbone,combat_scanner,0.518,1.7,0.103,1.64,0.6,0.042,False,False,False,False,False
+keep_backbone,center_scanner_stored,0.566,1.99,0.111,2.14,0.629,0.013,False,False,True,False,False
+uni,raw,0.781,1.93,0.679,2.07,0.621,0.0,False,False,True,False,False
+uni,center,0.024,1.24,0.284,1.49,0.591,0.03,True,False,False,False,False
+uni,combat,0.026,1.25,0.29,1.51,0.599,0.022,True,False,False,False,False
+uni,center_scanner,0.593,1.8,0.108,1.77,0.559,0.062,False,False,False,False,False
+uni,combat_scanner,0.592,1.77,0.11,1.7,0.571,0.05,False,False,False,False,False
+uni,center_scanner_stored,0.636,2.01,0.115,2.2,0.604,0.017,False,False,True,False,False

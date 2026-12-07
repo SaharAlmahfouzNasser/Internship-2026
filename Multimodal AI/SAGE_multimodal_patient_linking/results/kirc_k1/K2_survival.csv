@@ -1,0 +1,5 @@
+contrast,mean,share,passes
+all_shared_frozen minus random_control,0.006992865497710956,0.52,False
+all_shared_frozen minus omics_shared,6.379706657539952e-05,0.48,False
+gene_slide_shared minus random_control,-0.0004346269958504001,0.52,False
+omics_shared minus random_control,0.006929068431135557,0.48,False

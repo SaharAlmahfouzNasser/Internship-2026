@@ -1,0 +1,5 @@
+stratum,n,right,right_or_partial,wrong
+gene|exact,17,17,17,0
+mirna_precursor|exact,1,0,0,1
+protein_antibody|exact,44,44,44,0
+protein_antibody|phospho_exact,2,2,2,0

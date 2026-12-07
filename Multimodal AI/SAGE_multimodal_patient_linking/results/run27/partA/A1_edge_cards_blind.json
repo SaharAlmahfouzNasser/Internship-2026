@@ -1,0 +1,1226 @@
+[
+ {
+  "card": 1,
+  "patient_A": {
+   "age": "66",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T4a",
+   "pN": "N1",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "E7",
+   "mutations": [
+    "KDM6A",
+    "EP300",
+    "STAG2",
+    "BRCA2",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "CCND1 amplification",
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "66",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "E7",
+   "mutations": [
+    "KDM6A",
+    "KMT2C",
+    "EP300",
+    "ERBB2",
+    "ASXL2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 2,
+  "patient_A": {
+   "age": "64",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T4b",
+   "pN": "N2",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "E5",
+   "mutations": [
+    "TP53",
+    "ARID1A",
+    "KMT2C",
+    "RB1",
+    "CREBBP",
+    "ERBB3",
+    "FAT1",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "E2F3 amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "69",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3a",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "XF",
+   "mutations": [
+    "FGFR3",
+    "ERBB2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 3,
+  "patient_A": {
+   "age": "72",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "BT",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "ASXL2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "83",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "GC",
+   "mutations": [
+    "KMT2D",
+    "CREBBP",
+    "FBXW7"
+   ],
+   "copy_number": [
+    "MDM2 amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 4,
+  "patient_A": {
+   "age": "75",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "BT",
+   "mutations": [
+    "TP53",
+    "PIK3CA",
+    "CREBBP",
+    "ERCC2",
+    "FBXW7",
+    "FAT1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "68",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 5,
+  "patient_A": {
+   "age": "74",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "BT",
+   "mutations": [
+    "STAG2",
+    "ATM"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "59",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "K4",
+   "mutations": [
+    "TP53",
+    "ARID1A",
+    "PIK3CA",
+    "KMT2D",
+    "RB1",
+    "EP300",
+    "FAT1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 6,
+  "patient_A": {
+   "age": "61",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "KDM6A",
+    "FGFR3",
+    "CREBBP"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "72",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "NX",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "E7",
+   "mutations": [
+    "ARID1A",
+    "KDM6A",
+    "KMT2C",
+    "FGFR3",
+    "STAG2",
+    "CREBBP"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 7,
+  "patient_A": {
+   "age": "73",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "CREBBP"
+   ],
+   "copy_number": [
+    "CDKN2A deletion",
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "82",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "NX",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "ZF",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "ELF3",
+    "BRCA2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 8,
+  "patient_A": {
+   "age": "34",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [
+    "KMT2C",
+    "CDKN1A"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "78",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "E7",
+   "mutations": [
+    "ERCC2",
+    "FBXW7"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 9,
+  "patient_A": {
+   "age": "41",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "72",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "NX",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "E7",
+   "mutations": [
+    "ARID1A",
+    "KDM6A",
+    "KMT2C",
+    "FGFR3",
+    "STAG2",
+    "CREBBP"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 10,
+  "patient_A": {
+   "age": "50",
+   "sex": "Male",
+   "stage": "Stage I",
+   "pT": "T1",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "CF",
+   "mutations": [
+    "FGFR3"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "61",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "KDM6A",
+    "FGFR3",
+    "CREBBP"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 11,
+  "patient_A": {
+   "age": "65",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "4Z",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "NF1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "79",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T4a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "KMT2D",
+    "RB1",
+    "ELF3",
+    "CDKN1A",
+    "BRCA2",
+    "ASXL2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 12,
+  "patient_A": {
+   "age": "75",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "G2",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "PIK3CA",
+    "KMT2D",
+    "KMT2C",
+    "ATM",
+    "TSC1",
+    "ERBB3",
+    "BRCA2",
+    "FAT1",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "75",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "UY",
+   "mutations": [
+    "TP53",
+    "ELF3"
+   ],
+   "copy_number": [
+    "CCND1 amplification",
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 13,
+  "patient_A": {
+   "age": "85",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3",
+   "pN": "N2",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "TP53",
+    "ARID1A",
+    "RB1",
+    "STAG2",
+    "CREBBP"
+   ],
+   "copy_number": [
+    "RB1 deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "54",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "GC",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "EP300"
+   ],
+   "copy_number": [
+    "E2F3 amplification",
+    "PPARG amplification",
+    "MYC amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 14,
+  "patient_A": {
+   "age": "66",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T4",
+   "pN": "N3",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "TP53",
+    "KMT2C",
+    "BRCA2",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "RB1 deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "63",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "KMT2D",
+    "RB1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 15,
+  "patient_A": {
+   "age": "73",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T4b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "4Z",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "KMT2C",
+    "STAG2",
+    "CDKN1A"
+   ],
+   "copy_number": [
+    "E2F3 amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "47",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "GV",
+   "mutations": [
+    "KMT2D",
+    "FAT1"
+   ],
+   "copy_number": [
+    "RB1 deletion",
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 16,
+  "patient_A": {
+   "age": "84",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3a",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "CU",
+   "mutations": [
+    "ARID1A"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "45",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "GC",
+   "mutations": [
+    "PIK3CA",
+    "KMT2D",
+    "KMT2C",
+    "NF1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 17,
+  "patient_A": {
+   "age": "70",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "BT",
+   "mutations": [
+    "ARID1A",
+    "KMT2D",
+    "ERBB2",
+    "ATM",
+    "FBXW7",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "86",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T2b",
+   "pN": "N1",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "KDM6A",
+    "PIK3CA",
+    "KMT2D",
+    "KMT2C",
+    "STAG2",
+    "ATM"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 18,
+  "patient_A": {
+   "age": "79",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T4a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "KMT2D",
+    "RB1",
+    "ELF3",
+    "CDKN1A",
+    "BRCA2",
+    "ASXL2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "75",
+   "sex": "Female",
+   "stage": "Stage IV",
+   "pT": "T3b",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "XF",
+   "mutations": [
+    "TP53",
+    "KMT2D",
+    "KMT2C",
+    "CREBBP",
+    "FAT1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 19,
+  "patient_A": {
+   "age": "76",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3b",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "CU",
+   "mutations": [
+    "PIK3CA",
+    "FGFR3",
+    "STAG2",
+    "ELF3"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "83",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "GC",
+   "mutations": [
+    "KMT2D",
+    "CREBBP",
+    "FBXW7"
+   ],
+   "copy_number": [
+    "MDM2 amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 20,
+  "patient_A": {
+   "age": "85",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3",
+   "pN": "N2",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "TP53",
+    "ARID1A",
+    "RB1",
+    "STAG2",
+    "CREBBP"
+   ],
+   "copy_number": [
+    "RB1 deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "69",
+   "sex": "Male",
+   "stage": "[Not Available]",
+   "pT": "T2a",
+   "pN": "N2",
+   "histological_subtype": "Papillary",
+   "grade": "[Not Available]",
+   "hospital": "HQ",
+   "mutations": [
+    "ERBB3"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 21,
+  "patient_A": {
+   "age": "75",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "82",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2a",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "KMT2D",
+    "FAT1"
+   ],
+   "copy_number": [
+    "CCND1 amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 22,
+  "patient_A": {
+   "age": "72",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "PIK3CA",
+    "KMT2D",
+    "ERCC2",
+    "CDKN1A",
+    "FBXW7",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "E2F3 amplification",
+    "PPARG amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "78",
+   "sex": "Female",
+   "stage": "Stage III",
+   "pT": "T3",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "DK",
+   "mutations": [
+    "TP53",
+    "PIK3CA",
+    "KMT2D",
+    "RB1"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 23,
+  "patient_A": {
+   "age": "41",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "52",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "E7",
+   "mutations": [
+    "KDM6A"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 24,
+  "patient_A": {
+   "age": "55",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2a",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "4Z",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "PIK3CA",
+    "BRCA2",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "62",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3",
+   "pN": "N0",
+   "histological_subtype": "[Not Available]",
+   "grade": "High Grade",
+   "hospital": "BL",
+   "mutations": [
+    "TP53",
+    "ARID1A",
+    "RB1"
+   ],
+   "copy_number": [
+    "RB1 deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 25,
+  "patient_A": {
+   "age": "79",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3a",
+   "pN": "NX",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "4Z",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "KMT2D",
+    "ERBB3"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "70",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "NX",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "E7",
+   "mutations": [
+    "FGFR3",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 26,
+  "patient_A": {
+   "age": "81",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "Low Grade",
+   "hospital": "E7",
+   "mutations": [
+    "ERCC2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "74",
+   "sex": "Male",
+   "stage": "Stage IV",
+   "pT": "T3a",
+   "pN": "N2",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "FD",
+   "mutations": [
+    "ARID1A",
+    "ELF3",
+    "ERBB3"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 27,
+  "patient_A": {
+   "age": "56",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "[Not Available]",
+   "pN": "NX",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "LT",
+   "mutations": [
+    "TP53",
+    "FBXW7"
+   ],
+   "copy_number": [
+    "RB1 deletion"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "69",
+   "sex": "Female",
+   "stage": "Stage II",
+   "pT": "T2a",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "LT",
+   "mutations": [
+    "FGFR3",
+    "CREBBP"
+   ],
+   "copy_number": [
+    "CCND1 amplification"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 28,
+  "patient_A": {
+   "age": "51",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "[Not Available]",
+   "pN": "NX",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "G2",
+   "mutations": [
+    "TP53",
+    "KMT2C",
+    "ATM"
+   ],
+   "copy_number": [
+    "CCND1 amplification",
+    "PPARG amplification",
+    "MYC amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "61",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "[Not Available]",
+   "pN": "[Not Available]",
+   "histological_subtype": "Papillary",
+   "grade": "High Grade",
+   "hospital": "ZF",
+   "mutations": [
+    "TP53",
+    "PIK3CA",
+    "FGFR3",
+    "CREBBP",
+    "TSC1",
+    "CDKN1A",
+    "FAT1",
+    "ASXL2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 29,
+  "patient_A": {
+   "age": "55",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "KMT2C",
+    "EP300",
+    "FGFR3"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "59",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2",
+   "pN": "N0",
+   "histological_subtype": "Papillary",
+   "grade": "Low Grade",
+   "hospital": "CF",
+   "mutations": [
+    "TP53",
+    "KDM6A",
+    "FGFR3",
+    "STAG2"
+   ],
+   "copy_number": [],
+   "mutation_profiled": true
+  }
+ },
+ {
+  "card": 30,
+  "patient_A": {
+   "age": "83",
+   "sex": "Male",
+   "stage": "Stage II",
+   "pT": "T2b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "K4",
+   "mutations": [
+    "TP53"
+   ],
+   "copy_number": [
+    "CDKN2A deletion",
+    "RB1 deletion",
+    "E2F3 amplification",
+    "MYC amplification"
+   ],
+   "mutation_profiled": true
+  },
+  "patient_B": {
+   "age": "47",
+   "sex": "Male",
+   "stage": "Stage III",
+   "pT": "T3b",
+   "pN": "N0",
+   "histological_subtype": "Non-Papillary",
+   "grade": "High Grade",
+   "hospital": "XF",
+   "mutations": [
+    "PIK3CA",
+    "KMT2D",
+    "KMT2C",
+    "FGFR3",
+    "BRCA2"
+   ],
+   "copy_number": [
+    "CDKN2A deletion"
+   ],
+   "mutation_profiled": true
+  }
+ }
+]

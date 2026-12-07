@@ -1,0 +1,195 @@
+section,patient_key,organ,tech,n_spots_L,n_spots_R
+INT1,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 24,Kidney,Visium,530,502
+INT10,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 15,Kidney,Visium,987,984
+INT11,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 14,Kidney,Visium,701,699
+INT12,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 13,Kidney,Visium,726,724
+INT13,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 12,Kidney,Visium,2180,2179
+INT14,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 11,Kidney,Visium,2280,2279
+INT15,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 10,Kidney,Visium,2470,2470
+INT16,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 9,Kidney,Visium,1601,1601
+INT17,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 8,Kidney,Visium,1792,1792
+INT18,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 7,Kidney,Visium,2457,2457
+INT19,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 6,Kidney,Visium,2474,2474
+INT2,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 23,Kidney,Visium,1311,1230
+INT20,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 5,Kidney,Visium,2430,2430
+INT21,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 4,Kidney,Visium,2480,2480
+INT22,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 3,Kidney,Visium,1913,1913
+INT23,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 2,Kidney,Visium,2378,2377
+INT24,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 1,Kidney,Visium,2242,2241
+INT25,section:INT25,Prostate,Visium,1844,1843
+INT26,section:INT26,Prostate,Visium,1943,1942
+INT27,section:INT27,Prostate,Visium,2082,2082
+INT28,section:INT28,Prostate,Visium,1994,1994
+INT3,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 22,Kidney,Visium,990,983
+INT35,section:INT35,Prostate,Visium,1945,1944
+INT4,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 21,Kidney,Visium,629,626
+INT5,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 20,Kidney,Visium,582,576
+INT6,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 19,Kidney,Visium,837,830
+INT7,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 18,Kidney,Visium,1183,1178
+INT8,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 17,Kidney,Visium,965,959
+INT9,Tertiary lymphoid structures generate and propagate anti-tumor antibody-producing plasma cells in renal cell cancer|Patient 16,Kidney,Visium,848,843
+MEND139,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1871,1870
+MEND140,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,967,966
+MEND141,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,897,897
+MEND142,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1499,1498
+MEND143,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1907,1907
+MEND144,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,2037,2037
+MEND145,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,705,705
+MEND146,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,980,980
+MEND147,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1160,1160
+MEND148,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,812,812
+MEND149,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,926,925
+MEND150,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,875,875
+MEND151,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1299,1299
+MEND152,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,1540,1540
+MEND153,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 2,Prostate,Visium,886,885
+MEND154,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1367,1366
+MEND156,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1780,1767
+MEND157,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1609,1581
+MEND158,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1550,1542
+MEND159,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1928,1928
+MEND160,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,2037,2037
+MEND161,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1382,1381
+MEND162,Spatially resolved clonal copy number alterations in benign and malignant tissueJus|patient 1,Prostate,Visium,1259,1250
+MEND37,Human squamous cell carcinoma|Patient 1,Skin,Visium,1168,1166
+MEND38,Human squamous cell carcinoma|Patient 1,Skin,Visium,1366,1366
+MEND39,Human squamous cell carcinoma|Patient 1,Skin,Visium,1245,1244
+MEND40,Human squamous cell carcinoma|Patient 1,Skin,Visium,1392,1390
+MEND59,section:MEND59,Prostate,Visium,1916,1916
+MEND60,section:MEND60,Prostate,Visium,1976,1976
+MEND61,section:MEND61,Prostate,Visium,2124,2124
+MEND62,section:MEND62,Prostate,Visium,1825,1825
+MEND63,section:MEND63,Brain,Visium,711,711
+MEND64,section:MEND64,Brain,Visium,973,966
+MEND65,section:MEND65,Brain,Visium,654,647
+MEND66,section:MEND66,Brain,Visium,603,598
+MEND67,section:MEND67,Brain,Visium,849,849
+MEND68,section:MEND68,Brain,Visium,744,742
+MISC33,section:MISC33,Bowel,Visium,1693,1692
+MISC34,section:MISC34,Bowel,Visium,1853,1852
+MISC35,section:MISC35,Bowel,Visium,1763,1762
+MISC36,section:MISC36,Bowel,Visium,1738,1738
+MISC37,section:MISC37,Bowel,Visium,1776,1776
+MISC38,section:MISC38,Bowel,Visium,855,854
+MISC39,section:MISC39,Bowel,Visium,2032,2032
+MISC40,section:MISC40,Bowel,Visium,2051,2051
+MISC41,section:MISC41,Bowel,Visium,1819,1819
+MISC42,section:MISC42,Bowel,Visium,322,321
+MISC43,section:MISC43,Bowel,Visium,591,590
+MISC44,section:MISC44,Bowel,Visium,449,448
+MISC45,section:MISC45,Bowel,Visium,2054,2054
+MISC46,section:MISC46,Bowel,Visium,2254,2254
+MISC47,section:MISC47,Bowel,Visium,2402,2402
+MISC48,section:MISC48,Bowel,Visium,1793,1774
+MISC49,section:MISC49,Bowel,Visium,2290,2289
+MISC50,section:MISC50,Bowel,Visium,2144,2100
+MISC51,section:MISC51,Bowel,Visium,1525,1524
+MISC52,section:MISC52,Bowel,Visium,113,102
+MISC53,section:MISC53,Bowel,Visium,408,408
+MISC54,section:MISC54,Bowel,Visium,334,333
+MISC55,section:MISC55,Bowel,Visium,411,411
+MISC56,section:MISC56,Bowel,Visium,1707,1679
+MISC57,section:MISC57,Bowel,Visium,488,487
+MISC58,section:MISC58,Bowel,Visium,577,577
+MISC59,section:MISC59,Bowel,Visium,644,643
+MISC60,section:MISC60,Bowel,Visium,497,496
+MISC61,section:MISC61,Bowel,Visium,998,997
+MISC62,section:MISC62,Bowel,Visium,2065,2064
+MISC63,section:MISC63,Bowel,Visium,1732,1731
+MISC64,section:MISC64,Bowel,Visium,1279,1252
+MISC65,section:MISC65,Bowel,Visium,1647,1614
+MISC66,section:MISC66,Bowel,Visium,1973,1973
+MISC67,section:MISC67,Bowel,Visium,1277,1246
+MISC68,section:MISC68,Bowel,Visium,1354,1354
+MISC69,section:MISC69,Bowel,Visium,1830,1793
+MISC70,section:MISC70,Bowel,Visium,1951,1950
+MISC71,section:MISC71,Bowel,Visium,1492,1492
+MISC72,section:MISC72,Bowel,Visium,2184,2184
+MISC73,section:MISC73,Bowel,Visium,1943,1942
+NCBI1,section:NCBI1,Cervix,Visium,790,789
+NCBI2,section:NCBI2,Cervix,Visium,687,687
+NCBI569,section:NCBI569,Pancreas,Visium,1747,1746
+NCBI570,section:NCBI570,Pancreas,Visium,1607,1606
+NCBI571,section:NCBI571,Pancreas,Visium,1248,1247
+NCBI572,section:NCBI572,Pancreas,Visium,1895,1894
+NCBI600,"A new epithelial cell subpopulation predicts response to surgery, chemotherapy, and immunotherapy in bladder cancer|Patient 4",Bladder,Visium,399,399
+NCBI601,"A new epithelial cell subpopulation predicts response to surgery, chemotherapy, and immunotherapy in bladder cancer|Patient 3",Bladder,Visium,753,711
+NCBI602,"A new epithelial cell subpopulation predicts response to surgery, chemotherapy, and immunotherapy in bladder cancer|Patient 2",Bladder,Visium,495,481
+NCBI603,"A new epithelial cell subpopulation predicts response to surgery, chemotherapy, and immunotherapy in bladder cancer|Patient 1",Bladder,Visium,385,382
+NCBI628,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 928,Brain,Visium,625,624
+NCBI629,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 1513,Brain,Visium,1810,1809
+NCBI630,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 1239,Brain,Visium,1490,1467
+NCBI631,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 928,Brain,Visium,1017,1017
+NCBI632,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 1269,Brain,Visium,1387,1350
+NCBI633,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 1101,Brain,Visium,1493,1492
+NCBI634,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 848,Brain,Visium,924,908
+NCBI635,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 821,Brain,Visium,1494,1493
+NCBI636,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 723,Brain,Visium,814,793
+NCBI637,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 459,Brain,Visium,1351,1351
+NCBI638,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 812,Brain,Visium,1546,1513
+NCBI639,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 727,Brain,Visium,471,465
+NCBI640,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 723,Brain,Visium,977,976
+NCBI641,Spatial transcriptomics reveal unnresolved wound repair as potential driver of PFA Ependymoma progression|Patient 459,Brain,Visium,1117,1116
+NCBI642,Identification of TREM1+CD163+ myeloid cells as a deleterious immune subset in HCC [Spatial Transcriptomics]|Patient b,Liver,Visium,981,980
+NCBI643,Identification of TREM1+CD163+ myeloid cells as a deleterious immune subset in HCC [Spatial Transcriptomics]|Patient a,Liver,Visium,1126,1126
+NCBI681,Single cell profiling of primary and paired metastatic lymph node tumors in breast cancer patients|Patient 8,Lymph node,Visium,2277,2276
+NCBI682,Single cell profiling of primary and paired metastatic lymph node tumors in breast cancer patients|Patient 7,Lymph node,Visium,2430,2429
+NCBI683,Single cell profiling of primary and paired metastatic lymph node tumors in breast cancer patients|Patient 6,Lymph node,Visium,2219,2218
+NCBI684,Single cell profiling of primary and paired metastatic lymph node tumors in breast cancer patients|Patient 3,Lymph node,Visium,1527,1526
+NCBI771,section:NCBI771,Eye,Visium,1764,1761
+NCBI776,section:NCBI776,Breast,Visium,2487,2486
+NCBI854,Batf3-dendritic cells and 4-1BB-4-1BB ligand axis are required at the effector phase within the tumor microenvironment for PD-1-PD-L1 blockade efficacy|Patient 1,Bladder,Visium,349,348
+NCBI855,Batf3-dendritic cells and 4-1BB-4-1BB ligand axis are required at the effector phase within the tumor microenvironment for PD-1-PD-L1 blockade efficacy|Patient 10,Bladder,Visium,715,715
+TENX128,section:TENX128,Bowel,Visium HD,1081,1040
+TENX13,section:TENX13,Breast,Visium,1906,1903
+TENX14,section:TENX14,Breast,Visium,2008,2007
+TENX152,Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling|Patient 2,Bowel,Visium,2048,2048
+TENX154,Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling|Patient 5,Bowel,Visium HD,1069,1054
+TENX155,Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling|Patient 2,Bowel,Visium HD,1081,1036
+TENX156,Characterization of immune cell populations in the tumor microenvironment of colorectal cancer using high definition spatial profiling|Patient 1,Bowel,Visium HD,1030,1007
+TENX161,section:TENX161,Breast,Visium HD,1431,1378
+TENX162,section:TENX162,Breast,Visium HD,972,926
+TENX163,section:TENX163,Lung,Visium HD,1217,1214
+TENX168,section:TENX168,Lung,Visium HD,936,889
+TENX169,section:TENX169,Lung,Visium HD,916,889
+TENX170,section:TENX170,Lung,Visium HD,882,807
+TENX171,section:TENX171,Lung,Visium HD,852,823
+TENX174,section:TENX174,Prostate,Visium HD,1126,1123
+TENX180,section:TENX180,Breast,Visium HD,1219,1129
+TENX184,section:TENX184,Ovary,Visium HD,1001,916
+TENX185,section:TENX185,Ovary,Visium HD,1001,916
+TENX23,section:TENX23,Breast,Visium,2162,2161
+TENX24,section:TENX24,Breast,Visium,2162,2161
+TENX28,section:TENX28,Bowel,Visium,1567,1567
+TENX29,section:TENX29,Bowel,Visium,1567,1567
+TENX30,section:TENX30,Brain,Visium,1733,1720
+TENX31,section:TENX31,Brain,Visium,1733,1720
+TENX39,section:TENX39,Breast,Visium,1257,1256
+TENX40,section:TENX40,Prostate,Visium,2187,2184
+TENX46,section:TENX46,Prostate,Visium,1521,1521
+TENX49,section:TENX49,Bowel,Visium,1330,1327
+TENX50,section:TENX50,Cervix,Visium,1390,1389
+TENX51,section:TENX51,Ovary,Visium,1726,1723
+TENX53,section:TENX53,Breast,Visium,2417,2417
+TENX62,section:TENX62,Lung,Visium,1902,1897
+TENX65,section:TENX65,Ovary,Visium,2309,2309
+TENX68,section:TENX68,Breast,Visium,812,812
+TENX70,section:TENX70,Bowel,Visium,4481,4481
+TENX72,section:TENX72,Lung,Visium,3084,3083
+TENX73,section:TENX73,Brain,Visium,5429,5428
+TENX89,section:TENX89,Bowel,Visium,2969,2969
+TENX90,section:TENX90,Bowel,Visium,3021,3021
+TENX91,section:TENX91,Bowel,Visium,2972,2971
+TENX92,section:TENX92,Bowel,Visium,2984,2984
+ZEN36,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 7,Bowel,Visium,846,845
+ZEN38,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 5,Bowel,Visium,194,193
+ZEN39,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 4,Bowel,Visium,610,609
+ZEN40,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 7,Bowel,Visium,1064,1064
+ZEN42,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 5,Bowel,Visium,596,596
+ZEN43,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 4,Bowel,Visium,346,345
+ZEN44,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 3,Bowel,Visium,524,524
+ZEN45,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 3,Bowel,Visium,164,164
+ZEN46,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 2,Bowel,Visium,902,901
+ZEN47,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 2,Bowel,Visium,1159,1158
+ZEN48,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 1,Bowel,Visium,1193,1192
+ZEN49,Charting the Heterogeneity of Colorectal Cancer Consensus Molecular Subtypes using Spatial Transcriptomics: datasets|Patient 1,Bowel,Visium,1102,1101

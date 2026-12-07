@@ -1,0 +1,6 @@
+embedding,clinical,plus_embedding,gain_vs_random,share_vs_random,passes
+aligned_gene_rna_region,0.707,0.69,0.006,0.64,False
+aligned_gene_tissue,0.707,0.694,0.01,0.64,False
+gene,0.707,0.717,0.034,0.72,False
+slide_rna_region,0.707,0.686,0.002,0.48,False
+slide_tissue,0.707,0.671,-0.013,0.32,False

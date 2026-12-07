@@ -1,0 +1,269 @@
+pair,group,variant,scheme,pool,lift
+meth,centering,no centering,random,20,4.0
+meth,centering,no centering,random,76,15.12
+meth,centering,no centering,site,20,3.9999599999999997
+meth,centering,no centering,site,76,15.1
+meth,genes,top 1000,random,20,3.9961599999999997
+meth,genes,top 1000,random,76,15.036
+meth,genes,top 1000,site,20,3.9984800000000003
+meth,genes,top 1000,site,76,14.992
+meth,genes,top 5000,random,20,4.0
+meth,genes,top 5000,random,76,15.112
+meth,genes,top 5000,site,20,4.0
+meth,genes,top 5000,site,76,15.104
+meth,genes,top all,random,20,3.99544
+meth,genes,top all,random,76,15.092
+meth,genes,top all,site,20,3.9999599999999997
+meth,genes,top all,site,76,15.092
+meth,head,"one hidden layer, 128",random,20,3.99576
+meth,head,"one hidden layer, 128",random,76,14.94
+meth,head,"one hidden layer, 128",site,20,3.9947199999999996
+meth,head,"one hidden layer, 128",site,76,14.98
+meth,method,cca,random,20,3.9991199999999996
+meth,method,cca,random,76,15.1
+meth,method,cca,site,20,4.0
+meth,method,cca,site,76,15.092
+meth,method,comm,random,20,3.83968
+meth,method,comm,random,76,12.852
+meth,method,comm,site,20,3.82164
+meth,method,comm,site,76,12.876
+meth,method,procrustes,random,20,3.9920400000000003
+meth,method,procrustes,random,76,15.0
+meth,method,procrustes,site,20,3.99464
+meth,method,procrustes,site,76,15.02
+meth,method,shuffled,random,20,0.95864
+meth,method,shuffled,random,76,0.968
+meth,method,shuffled,site,20,0.98092
+meth,method,shuffled,site,76,0.9079999999999999
+meth,method,sotalign,random,20,3.9969200000000003
+meth,method,sotalign,random,76,14.995999999999999
+meth,method,sotalign,site,20,3.9932
+meth,method,sotalign,site,76,15.012
+meth,method,temi_style,random,20,3.99908
+meth,method,temi_style,random,76,15.083999999999998
+meth,method,temi_style,site,20,3.99792
+meth,method,temi_style,site,76,15.06
+meth,pca,PCA 128,random,20,3.99336
+meth,pca,PCA 128,random,76,15.0
+meth,pca,PCA 128,site,20,3.99792
+meth,pca,PCA 128,site,76,15.024
+meth,pca,PCA 16,random,20,3.98536
+meth,pca,PCA 16,random,76,14.624
+meth,pca,PCA 16,site,20,3.9827600000000003
+meth,pca,PCA 16,site,76,14.432
+meth,pca,PCA 32,random,20,3.99984
+meth,pca,PCA 32,random,76,15.08
+meth,pca,PCA 32,site,20,4.0
+meth,pca,PCA 32,site,76,15.107999999999999
+meth,reference,reference,random,20,3.9998
+meth,reference,reference,random,76,15.088
+meth,reference,reference,site,20,3.99512
+meth,reference,reference,site,76,15.056
+mirna,centering,no centering,random,20,3.9174
+mirna,centering,no centering,random,76,14.068
+mirna,centering,no centering,site,20,3.91912
+mirna,centering,no centering,site,76,14.088
+mirna,genes,top 1000,random,20,3.7752800000000004
+mirna,genes,top 1000,random,76,12.632
+mirna,genes,top 1000,site,20,3.85044
+mirna,genes,top 1000,site,76,12.964
+mirna,genes,top 5000,random,20,3.85404
+mirna,genes,top 5000,random,76,13.475999999999999
+mirna,genes,top 5000,site,20,3.89236
+mirna,genes,top 5000,site,76,13.784
+mirna,genes,top all,random,20,3.8983600000000003
+mirna,genes,top all,random,76,13.724
+mirna,genes,top all,site,20,3.88652
+mirna,genes,top all,site,76,13.808
+mirna,head,"one hidden layer, 128",random,20,3.6582799999999995
+mirna,head,"one hidden layer, 128",random,76,11.392000000000001
+mirna,head,"one hidden layer, 128",site,20,3.7711200000000002
+mirna,head,"one hidden layer, 128",site,76,11.96
+mirna,method,cca,random,20,3.8486000000000002
+mirna,method,cca,random,76,13.1
+mirna,method,cca,site,20,3.8674399999999998
+mirna,method,cca,site,76,13.032
+mirna,method,comm,random,20,3.0536000000000003
+mirna,method,comm,random,76,7.908
+mirna,method,comm,site,20,3.2247199999999996
+mirna,method,comm,site,76,8.576
+mirna,method,procrustes,random,20,3.67564
+mirna,method,procrustes,random,76,11.512
+mirna,method,procrustes,site,20,3.7851600000000003
+mirna,method,procrustes,site,76,12.176000000000002
+mirna,method,shuffled,random,20,0.983
+mirna,method,shuffled,random,76,1.016
+mirna,method,shuffled,site,20,0.98468
+mirna,method,shuffled,site,76,0.9
+mirna,method,sotalign,random,20,3.6862
+mirna,method,sotalign,random,76,11.687999999999999
+mirna,method,sotalign,site,20,3.7534000000000005
+mirna,method,sotalign,site,76,12.264000000000001
+mirna,method,temi_style,random,20,3.81788
+mirna,method,temi_style,random,76,13.004000000000001
+mirna,method,temi_style,site,20,3.8783600000000003
+mirna,method,temi_style,site,76,13.356
+mirna,pca,PCA 128,random,20,3.7171600000000002
+mirna,pca,PCA 128,random,76,11.752
+mirna,pca,PCA 128,site,20,3.6532
+mirna,pca,PCA 128,site,76,11.192
+mirna,pca,PCA 16,random,20,3.83676
+mirna,pca,PCA 16,random,76,11.74
+mirna,pca,PCA 16,site,20,3.8111599999999997
+mirna,pca,PCA 16,site,76,11.696
+mirna,pca,PCA 32,random,20,3.8538799999999998
+mirna,pca,PCA 32,random,76,13.124
+mirna,pca,PCA 32,site,20,3.8936
+mirna,pca,PCA 32,site,76,13.155999999999999
+mirna,reference,reference,random,20,3.81616
+mirna,reference,reference,random,76,13.048
+mirna,reference,reference,site,20,3.87316
+mirna,reference,reference,site,76,13.468
+slide_DX,centering,no centering,random,20,3.0266800000000003
+slide_DX,centering,no centering,random,76,7.024
+slide_DX,centering,no centering,site,20,2.91588
+slide_DX,centering,no centering,site,76,6.216
+slide_DX,encoder,conch,random,20,2.9202
+slide_DX,encoder,conch,random,76,6.764000000000001
+slide_DX,encoder,conch,site,20,2.60048
+slide_DX,encoder,conch,site,76,5.524
+slide_DX,encoder,conch_backbone,random,20,3.0313999999999997
+slide_DX,encoder,conch_backbone,random,76,7.0280000000000005
+slide_DX,encoder,conch_backbone,site,20,2.77128
+slide_DX,encoder,conch_backbone,site,76,6.0120000000000005
+slide_DX,encoder,keep,random,20,3.02988
+slide_DX,encoder,keep,random,76,7.5280000000000005
+slide_DX,encoder,keep,site,20,2.80212
+slide_DX,encoder,keep,site,76,6.38
+slide_DX,encoder,uni,random,20,3.0074799999999997
+slide_DX,encoder,uni,random,76,7.468000000000001
+slide_DX,encoder,uni,site,20,2.84736
+slide_DX,encoder,uni,site,76,6.396
+slide_DX,encoder,uni2h,random,20,2.97076
+slide_DX,encoder,uni2h,random,76,6.932
+slide_DX,encoder,uni2h,site,20,2.85908
+slide_DX,encoder,uni2h,site,76,6.0120000000000005
+slide_DX,genes,top 1000,random,20,3.00132
+slide_DX,genes,top 1000,random,76,7.348000000000001
+slide_DX,genes,top 1000,site,20,2.85772
+slide_DX,genes,top 1000,site,76,6.468
+slide_DX,genes,top 5000,random,20,3.2198400000000005
+slide_DX,genes,top 5000,random,76,8.276
+slide_DX,genes,top 5000,site,20,3.0441200000000004
+slide_DX,genes,top 5000,site,76,7.352
+slide_DX,genes,top all,random,20,3.20312
+slide_DX,genes,top all,random,76,8.3
+slide_DX,genes,top all,site,20,3.12084
+slide_DX,genes,top all,site,76,7.5760000000000005
+slide_DX,head,"one hidden layer, 128",random,20,2.72764
+slide_DX,head,"one hidden layer, 128",random,76,6.02
+slide_DX,head,"one hidden layer, 128",site,20,2.5586
+slide_DX,head,"one hidden layer, 128",site,76,5.228000000000001
+slide_DX,method,cca,random,20,3.0874400000000004
+slide_DX,method,cca,random,76,7.74
+slide_DX,method,cca,site,20,2.9276800000000005
+slide_DX,method,cca,site,76,6.984
+slide_DX,method,comm,random,20,2.08704
+slide_DX,method,comm,random,76,3.568
+slide_DX,method,comm,site,20,2.0246
+slide_DX,method,comm,site,76,3.548
+slide_DX,method,procrustes,random,20,2.8728000000000002
+slide_DX,method,procrustes,random,76,6.556
+slide_DX,method,procrustes,site,20,2.54084
+slide_DX,method,procrustes,site,76,5.4239999999999995
+slide_DX,method,shuffled,random,20,0.9565600000000001
+slide_DX,method,shuffled,random,76,0.848
+slide_DX,method,shuffled,site,20,1.01368
+slide_DX,method,shuffled,site,76,1.056
+slide_DX,method,sotalign,random,20,2.9639200000000003
+slide_DX,method,sotalign,random,76,7.176
+slide_DX,method,sotalign,site,20,2.7895600000000003
+slide_DX,method,sotalign,site,76,6.104
+slide_DX,method,temi_style,random,20,3.13524
+slide_DX,method,temi_style,random,76,8.16
+slide_DX,method,temi_style,site,20,2.9242000000000004
+slide_DX,method,temi_style,site,76,6.712000000000001
+slide_DX,pca,PCA 128,random,20,2.73964
+slide_DX,pca,PCA 128,random,76,6.024
+slide_DX,pca,PCA 128,site,20,2.32808
+slide_DX,pca,PCA 128,site,76,4.156000000000001
+slide_DX,pca,PCA 16,random,20,2.75216
+slide_DX,pca,PCA 16,random,76,5.96
+slide_DX,pca,PCA 16,site,20,2.6634
+slide_DX,pca,PCA 16,site,76,5.432
+slide_DX,pca,PCA 32,random,20,3.19332
+slide_DX,pca,PCA 32,random,76,8.052
+slide_DX,pca,PCA 32,site,20,3.1210000000000004
+slide_DX,pca,PCA 32,site,76,7.428000000000001
+slide_DX,reference,reference,random,20,3.13692
+slide_DX,reference,reference,random,76,8.068000000000001
+slide_DX,reference,reference,site,20,2.96252
+slide_DX,reference,reference,site,76,6.756
+slide_frozen,centering,no centering,random,20,3.6568799999999997
+slide_frozen,centering,no centering,random,76,10.675999999999998
+slide_frozen,centering,no centering,site,20,3.63584
+slide_frozen,centering,no centering,site,76,10.504000000000001
+slide_frozen,encoder,keep,random,20,3.55348
+slide_frozen,encoder,keep,random,76,10.424000000000001
+slide_frozen,encoder,keep,site,20,3.5151600000000003
+slide_frozen,encoder,keep,site,76,10.255999999999998
+slide_frozen,encoder,uni,random,20,3.6088800000000005
+slide_frozen,encoder,uni,random,76,10.832
+slide_frozen,encoder,uni,site,20,3.60844
+slide_frozen,encoder,uni,site,76,10.64
+slide_frozen,genes,top 1000,random,20,3.5682400000000003
+slide_frozen,genes,top 1000,random,76,10.516000000000002
+slide_frozen,genes,top 1000,site,20,3.55152
+slide_frozen,genes,top 1000,site,76,10.236
+slide_frozen,genes,top 5000,random,20,3.6674
+slide_frozen,genes,top 5000,random,76,11.324000000000002
+slide_frozen,genes,top 5000,site,20,3.6103199999999998
+slide_frozen,genes,top 5000,site,76,10.852
+slide_frozen,genes,top all,random,20,3.7106
+slide_frozen,genes,top all,random,76,11.66
+slide_frozen,genes,top all,site,20,3.70752
+slide_frozen,genes,top all,site,76,11.536
+slide_frozen,head,"one hidden layer, 128",random,20,3.3034000000000003
+slide_frozen,head,"one hidden layer, 128",random,76,8.408000000000001
+slide_frozen,head,"one hidden layer, 128",site,20,3.2916399999999997
+slide_frozen,head,"one hidden layer, 128",site,76,8.272
+slide_frozen,method,cca,random,20,3.6579600000000005
+slide_frozen,method,cca,random,76,11.196
+slide_frozen,method,cca,site,20,3.5868
+slide_frozen,method,cca,site,76,10.996000000000002
+slide_frozen,method,comm,random,20,2.51184
+slide_frozen,method,comm,random,76,4.872000000000001
+slide_frozen,method,comm,site,20,2.5155600000000002
+slide_frozen,method,comm,site,76,4.82
+slide_frozen,method,procrustes,random,20,3.32432
+slide_frozen,method,procrustes,random,76,8.588
+slide_frozen,method,procrustes,site,20,3.26836
+slide_frozen,method,procrustes,site,76,8.26
+slide_frozen,method,shuffled,random,20,0.98288
+slide_frozen,method,shuffled,random,76,0.992
+slide_frozen,method,shuffled,site,20,1.0202799999999999
+slide_frozen,method,shuffled,site,76,0.932
+slide_frozen,method,sotalign,random,20,3.5115999999999996
+slide_frozen,method,sotalign,random,76,9.76
+slide_frozen,method,sotalign,site,20,3.4764
+slide_frozen,method,sotalign,site,76,9.368
+slide_frozen,method,temi_style,random,20,3.63348
+slide_frozen,method,temi_style,random,76,10.972000000000001
+slide_frozen,method,temi_style,site,20,3.60312
+slide_frozen,method,temi_style,site,76,10.495999999999999
+slide_frozen,pca,PCA 128,random,20,3.19704
+slide_frozen,pca,PCA 128,random,76,7.996
+slide_frozen,pca,PCA 128,site,20,2.95608
+slide_frozen,pca,PCA 128,site,76,6.88
+slide_frozen,pca,PCA 16,random,20,3.4907999999999997
+slide_frozen,pca,PCA 16,random,76,9.116
+slide_frozen,pca,PCA 16,site,20,3.4805200000000003
+slide_frozen,pca,PCA 16,site,76,8.84
+slide_frozen,pca,PCA 32,random,20,3.6367200000000004
+slide_frozen,pca,PCA 32,random,76,10.864
+slide_frozen,pca,PCA 32,site,20,3.61156
+slide_frozen,pca,PCA 32,site,76,10.847999999999999
+slide_frozen,reference,reference,random,20,3.6576800000000005
+slide_frozen,reference,reference,random,76,11.06
+slide_frozen,reference,reference,site,20,3.6074
+slide_frozen,reference,reference,site,76,10.74

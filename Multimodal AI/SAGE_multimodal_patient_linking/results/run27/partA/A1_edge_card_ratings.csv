@@ -1,0 +1,31 @@
+card,rating,shared
+1,2,EP300 and ASXL2 mutations (KDM6A shared but common)
+2,0,nothing notable
+3,0,nothing notable (only KMT2D and common T3a N0 high-grade non-papillary)
+4,0,nothing notable
+5,0,nothing notable
+6,2,FGFR3 and CREBBP mutations (plus papillary T2b; KDM6A common)
+7,1,CDKN2A deletion (TP53 common)
+8,0,nothing notable
+9,0,nothing notable (both papillary but grades differ)
+10,1,FGFR3 mutation (both papillary)
+11,0,nothing notable (TP53 and KMT2D common)
+12,1,PPARG amplification (TP53 common)
+13,0,nothing notable (TP53 common)
+14,1,RB1 loss (deletion in A and mutation in B)
+15,0,nothing notable (KMT2D common; E2F3 amp vs RB1 del are related but not the same feature)
+16,0,nothing notable
+17,2,CDKN2A deletion and ATM mutation (KMT2D common)
+18,0,nothing notable (TP53 and KMT2D common)
+19,0,nothing notable
+20,0,nothing notable (papillary only)
+21,0,nothing notable (papillary but grades differ)
+22,0,nothing notable (TP53/PIK3CA/KMT2D common)
+23,1,papillary low grade (stage II T2 N0)
+24,0,nothing notable (TP53 common)
+25,0,nothing notable
+26,0,nothing notable
+27,0,nothing notable
+28,0,nothing notable (TP53 common)
+29,2,papillary low grade and FGFR3 mutation (TP53/KDM6A common)
+30,1,CDKN2A deletion
