@@ -136,6 +136,8 @@ SAGE_multimodal_patient_linking/
 ├── pipeline_phoenix/       main pipeline: notebooks 00–21b, run scripts run1–run28,
 │                           shared helper modules, Slurm job files (flat on purpose, see below)
 ├── cluster_scripts/ice/    GPU helper scripts used on PACE-ICE (segmentation, encoding, hand-over)
+├── data_download/         scripts that fetched raw TCGA-BLCA, CPTAC-LUAD and PTRC-HGSOC data
+├── data_export/           scripts that built the patient table and modality blocks for survival analysis
 ├── env/                    exported conda environments + pip freezes for every environment used
 └── results/                summary-level results (fold tables, summaries, verdicts, figures)
 ```
